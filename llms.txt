@@ -83,6 +83,7 @@ Conclusão: 2021
 
 ## Projetos
 
+- [nixos-switch](https://github.com/heprado/nixos-switch): NixOS no Nintendo Switch Lite, com kernel Linux 7.3, GPU em nouveau/Mesa e desktop Wayland por toque e controles; patches de kernel e Mesa (SD, vídeo, térmico, Wi-Fi, áudio) e shell, teclado virtual e mapeador de controles próprios (Nix, C, Rust)
 - [nexos](https://github.com/heprado/nexos): configurações NixOS declarativas, separadas por máquina e por usuário, com Hyprland, Noctalia e a paleta da Tama aplicada em todos os apps (Nix)
 - [noctalia-monitor-settings](https://github.com/heprado/noctalia-monitor-settings): plugin do Noctalia para configurar monitores, com arranjo das telas num canvas, resolução, taxa de atualização, escala e controle DDC/CI via ddcutil (QML, Quickshell)
 - [asus-b150m-pro-gaming-ptt-enabler](https://github.com/heprado/asus-b150m-pro-gaming-ptt-enabler): habilita o Intel PTT (TPM 2.0) na placa-mãe ASUS B150M Pro Gaming para rodar o Windows 11 sem módulo TPM dedicado (Python)

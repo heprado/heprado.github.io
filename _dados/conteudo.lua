@@ -67,6 +67,12 @@ return {
   -- nome, url: o título e o link; descricao: um parágrafo; tags: rótulos.
   projetos = {
     {
+      nome = "nixos-switch",
+      url = "https://github.com/heprado/nixos-switch",
+      descricao = "NixOS no Nintendo Switch Lite: kernel Linux 7.3, GPU com nouveau/Mesa e um desktop Wayland usado no toque e nos controles do console. Patches de kernel e Mesa para SD, vídeo, térmico, Wi-Fi e áudio, além de shell, teclado virtual e mapeador de controles próprios.",
+      tags = { "Nix", "Kernel Linux", "C", "Rust" },
+    },
+    {
       nome = "nexos",
       url = "https://github.com/heprado/nexos",
       descricao = "Configurações NixOS declarativas, separadas por máquina e por usuário. Hyprland, Noctalia e uma paleta de cores única (a da Tama) aplicada em todos os apps.",
