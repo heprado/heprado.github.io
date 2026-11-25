@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!-- Página gerada por gerar.lua a partir de _modelos/trilha.tpl e de
+     _dados/trilha-datacenter.json: não edite este .html, edite o modelo
+     (ou o JSON do plano). -->
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>Dia 1 — Camada física do DC (Cisco e Huawei): óptica (SFP+/SFP28/QSFP28/QSFP-DD/OSFP), fibra MMF OM3/OM4/OM5 vs SMF OS2, LC vs MPO e polaridade, DAC/AOC, breakout, FEC, DOM e link budget, airflow e fontes | Trilha Datacenter | Henrique Prado</title>
+        <meta name="description" content="Trilha Datacenter de Henrique Prado: Dia 1 — Camada física do DC (Cisco e Huawei): óptica (SFP+/SFP28/QSFP28/QSFP-DD/OSFP), fibra MMF OM3/OM4/OM5 vs SMF OS2, LC vs MPO e polaridade, DAC/AOC, breakout, FEC, DOM e link budget, airflow e fontes (Semana 1: construir o fabric NX-OS + CloudEngine).">
+        <meta name="author" content="Henrique Prado">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="color-scheme" content="light dark">
+        <meta name="theme-color" content="#EAEAEA" media="(prefers-color-scheme: light)">
+        <meta name="theme-color" content="#171A21" media="(prefers-color-scheme: dark)">
+        <link rel="icon" href="../icones/nefer.svg" type="image/svg+xml">
+        <link rel="icon" href="../icones/favicon-32.png" type="image/png" sizes="32x32">
+        <link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+        <link rel="stylesheet" href="../styles.css">
+    </head>
+    <body class="trilha">
+        <!-- Botão de tema: o checkbox inverte o modo do sistema (CSS :has). -->
+        <input type="checkbox" id="tema" class="tema-input" aria-label="Alternar modo claro/escuro">
+        <!-- Botão de fundo: o checkbox inverte o padrão (ligado, ou desligado
+             para quem pede menos movimento no sistema). -->
+        <input type="checkbox" id="sem-fundo" class="tema-input" aria-label="Ligar/desligar o fundo de datacenter">
+
+        <!-- Cena do parallax: o fundo de datacenter fica numa camada atrás,
+             rolando na metade da velocidade do conteúdo (só CSS). -->
+        <div class="cena">
+        <div class="fundo" aria-hidden="true"></div>
+        <div class="pagina">
+            <header class="topo">
+                <!-- Hieróglifo nfr (F35 de Gardiner), vetorizado do PNG da wikihiero. -->
+                <a class="marca" href="../index.html#sobre" aria-label="heprado, início" title="heprado">
+                    <svg viewBox="0 0 240 760" aria-hidden="true">
+                        <g transform="translate(0,760) scale(0.1,-0.1)">
+                            <path d="M998 7163 c-4 -600 27 -555 -398 -563 -364 -7 -395 -22 -395 -200 0 -178 31 -193 395 -200 314 -6 335 -11 374 -86 29 -53 39 -2306 11 -2400 -19 -65 -50 -91 -153 -128 -109 -39 -127 -51 -186 -122 -30 -36 -84 -90 -120 -120 -36 -30 -66 -59 -66 -64 0 -5 -42 -51 -94 -103 -82 -83 -96 -101 -115 -159 -46 -140 -103 -196 -224 -222 l-27 -6 0 -979 0 -979 47 -11 c101 -25 198 -142 351 -421 40 -74 94 -161 118 -192 53 -68 83 -131 84 -175 l0 -33 605 0 605 0 0 29 c0 40 35 87 105 141 84 64 229 281 273 406 61 173 100 228 173 243 l34 7 0 978 0 979 -50 12 c-74 19 -130 84 -183 211 l-43 100 -207 211 c-216 219 -226 227 -344 269 -103 37 -134 63 -153 128 -28 94 -18 2347 11 2400 39 75 60 80 374 86 364 7 395 22 395 200 0 178 -31 193 -395 200 -425 8 -394 -37 -398 563 l-3 437 -199 0 -199 0 -3 -437z m397 -4123 c202 -20 319 -113 405 -324 24 -57 48 -95 91 -141 68 -72 80 -101 108 -257 21 -116 36 -168 91 -322 53 -149 43 -289 -35 -491 l-58 -150 -8 -145 c-12 -233 -55 -308 -169 -297 -143 13 -202 84 -221 270 -13 124 -30 159 -105 211 -35 25 -76 67 -101 103 -106 151 -274 140 -445 -30 -132 -131 -130 -128 -139 -267 -12 -186 -52 -246 -161 -238 -113 8 -164 74 -182 236 -11 90 -20 123 -55 199 -62 135 -85 505 -45 718 8 44 23 130 34 190 32 187 38 204 109 280 26 28 63 79 81 114 42 79 238 283 295 307 91 38 314 53 510 34z m-72 -1860 c32 -37 47 -107 47 -214 0 -45 7 -127 15 -182 45 -298 -27 -496 -201 -551 -146 -46 -204 64 -204 384 1 382 33 497 159 561 87 44 149 45 184 2z"/>
+                            <path d="M1129 2590 c-63 -11 -105 -34 -170 -94 -31 -28 -81 -73 -112 -99 -115 -98 -167 -268 -100 -327 81 -72 164 -64 248 25 111 117 243 119 368 5 67 -60 106 -80 159 -80 218 1 214 215 -10 428 -139 133 -236 169 -383 142z"/>
+                        </g>
+                    </svg>
+                </a>
+                <nav class="abas-nav" aria-label="Seções">
+                    <a href="../index.html#sobre" class="nav-sobre">Sobre mim</a>
+                    <a href="../index.html#experiencias" class="nav-experiencias">Experiências</a>
+                    <a href="../index.html#projetos" class="nav-projetos">Projetos</a>
+                    <a href="../index.html#anotacoes" class="nav-anotacoes">Anotações</a>
+                    <a href="../index.html#diversoes" class="nav-diversoes">Diversões</a>
+                    <a href="../index.html#pensamentos" class="nav-pensamentos">Pensamentos</a>
+                    <button type="button" class="nav-mais" popovertarget="nav-mais-lista">Mais<span aria-hidden="true"> ▾</span></button>
+                    <div id="nav-mais-lista" class="nav-mais-lista" popover>
+                        <a href="../index.html#sobre" class="nav-sobre">Sobre mim</a>
+                        <a href="../index.html#experiencias" class="nav-experiencias">Experiências</a>
+                        <a href="../index.html#projetos" class="nav-projetos">Projetos</a>
+                        <a href="../index.html#anotacoes" class="nav-anotacoes">Anotações</a>
+                        <a href="../index.html#diversoes" class="nav-diversoes">Diversões</a>
+                        <a href="../index.html#pensamentos" class="nav-pensamentos">Pensamentos</a>
+                    </div>
+                </nav>
+                <label for="sem-fundo" class="tema-botao fundo-botao" title="Ligar/desligar o fundo de datacenter">
+                    <span class="icone-fundo" aria-hidden="true">▦</span>
+                    <span class="fundo-texto"></span>
+                </label>
+                <label for="tema" class="tema-botao" title="Alternar modo claro/escuro">
+                    <span class="icone-sol" aria-hidden="true">☀</span>
+                    <span class="icone-lua" aria-hidden="true">☾</span>
+                    <span class="tema-texto"></span>
+                </label>
+            </header>
+
+            <main class="abas">
+                <article class="nota-conteudo">
+                    <p class="trilha"><a href="../index.html#projetos">Projetos</a> / <a href="index.html">Trilha Datacenter</a> / Semana 1: construir o fabric NX-OS + CloudEngine</p>
+                    <h1>Dia 1 — Camada física do DC (Cisco e Huawei): óptica (SFP+/SFP28/QSFP28/QSFP-DD/OSFP), fibra MMF OM3/OM4/OM5 vs SMF OS2, LC vs MPO e polaridade, DAC/AOC, breakout, FEC, DOM e link budget, airflow e fontes</h1>
+                    <div class="cartao nota-corpo">
+<div class="callout callout-abstract">
+<p><strong>Onde isto se encaixa</strong></p>
+<p>Com o físico na cabeça, dá para desenhar o lab sabendo o que cada
+cabo seria no rack de verdade</p>
+</div>
+<h2 id="velocidade-form-factor-e-lanes">Velocidade, form factor e
+lanes</h2>
+<p>Antes de puxar qualquer cabo, vale entender o que as siglas dos
+transceivers querem dizer. Elas parecem aleatórias, mas seguem um padrão
+que, uma vez que você enxerga, não esquece mais.</p>
+<p>Toda a lógica gira em torno de <strong>lanes</strong>. Cada lane é um
+caminho que carrega uma fatia da velocidade total. O “Q” de
+<strong>QSFP</strong> vem de quad: são quatro lanes dentro do mesmo
+módulo. O <strong>DD</strong> (double density) dobra a conta para oito
+lanes. Um módulo sem letra, como o SFP, tem uma lane só.</p>
+<p>A velocidade de cada lane depende da modulação. No começo era
+<strong>NRZ</strong>, um bit por símbolo. Para dobrar a taxa sem subir a
+frequência, veio o <strong>PAM4</strong>, que manda dois bits por
+símbolo. É por isso que uma lane saltou de 25G para 50G e depois para
+100G.</p>
+<p>Juntando as duas ideias — número de lanes vezes velocidade por lane —
+você monta qualquer transceiver de cabeça:</p>
+<ul>
+<li><code>SFP+</code>: 1 lane de 10G = <strong>10G</strong></li>
+<li><code>SFP28</code>: 1 lane de 25G = <strong>25G</strong></li>
+<li><code>QSFP+</code>: 4 lanes de 10G = <strong>40G</strong></li>
+<li><code>QSFP28</code>: 4 lanes de 25G = <strong>100G</strong></li>
+<li><code>QSFP56</code>: 4 lanes de 50G PAM4 =
+<strong>200G</strong></li>
+<li><code>QSFP-DD</code> e <code>OSFP</code>: 8 lanes de 50G =
+<strong>400G</strong>, ou 8 de 100G = <strong>800G</strong></li>
+</ul>
+<p>Um detalhe que confunde todo mundo no início: o número no nome (o 28,
+o 56) é a velocidade <strong>por lane</strong>, não a total.
+QSFP<strong>28</strong> são quatro lanes de 25G, e não 28G no fio.</p>
+<h2 id="mídia-multimodo-ou-monomodo">Mídia: multimodo ou monomodo</h2>
+<p>Escolhido o transceiver, a próxima pergunta é por qual fibra ele vai
+falar. E isso se resume a uma palavra: <strong>distância</strong>.</p>
+<p>A fibra <strong>multimodo</strong> (as famílias OM3, OM4, OM5) tem
+núcleo mais grosso e usa um laser barato de 850 nm, onde a luz viaja em
+vários modos ao mesmo tempo. É ótima e econômica para distâncias curtas,
+mas o sinal se degrada rápido: um <code>25GBASE-SR</code> ou
+<code>100GBASE-SR4</code> chega a uns <strong>70 m em OM3</strong> e
+<strong>100 m em OM4</strong>. É a fibra do dia a dia dentro de uma
+sala.</p>
+<p>A fibra <strong>monomodo</strong> (a OS2) tem núcleo fino, deixa
+passar um único modo de luz e usa laser mais caro, de 1310 ou 1550 nm.
+Em troca, vai longe. Os padrões se diferenciam pelo alcance que
+miram:</p>
+<ul>
+<li><strong>DR</strong> (data center reach): 500 m</li>
+<li><strong>FR</strong> (far reach): 2 km</li>
+<li><strong>LR</strong> (long reach): 10 km</li>
+</ul>
+<p>Uma forma prática de fixar isso é pensar em cada link que você vai
+montar e decidir que óptica usaria no mundo real:</p>
+<ul>
+<li><strong>Leaf para servidor</strong>, dentro do rack: 25G SR,
+multimodo e barato.</li>
+<li><strong>Leaf para spine</strong>, na mesma sala: 100G SR4,
+multimodo.</li>
+<li><strong>Entre prédios</strong>: 100G LR4, monomodo, porque já passou
+dos 100 m.</li>
+</ul>
+<h2 id="conectores-lc-ou-mpo">Conectores: LC ou MPO</h2>
+<p>O conector na ponta da fibra conta uma história sobre como aquele
+link funciona por dentro.</p>
+<p>O <strong>LC duplex</strong> é o conector de sempre: duas fibras, uma
+para transmitir e outra para receber. Ele serve todos os padrões que
+mandam o sinal inteiro por um par só, como <code>SR</code> e
+<code>LR</code>. O <code>LR4</code> também usa LC, de um jeito esperto:
+ele multiplexa quatro comprimentos de onda dentro do mesmo par, como
+quatro conversas em frequências diferentes na mesma linha.</p>
+<p>O <strong>MPO-12</strong> aparece quando o padrão usa <strong>óptica
+paralela</strong>: em vez de multiplexar, ele manda cada lane por uma
+fibra física separada. Um <code>100G-SR4</code> ou <code>400G-DR4</code>
+usa 8 das 12 fibras do conector — quatro para transmitir, quatro para
+receber — e deixa as quatro do meio sem uso.</p>
+<p>E aqui mora uma armadilha clássica de troubleshooting físico: a
+<strong>polaridade</strong>. Num link ponto a ponto de óptica paralela,
+o tronco precisa ser do <strong>tipo B</strong>, em que a posição 1 de
+uma ponta cruza para a 12 da outra, garantindo que cada transmissor
+encontre o receptor do outro lado. Se a polaridade estiver trocada, o
+link não sobe — mesmo com as duas ópticas perfeitas e limpas. É o tipo
+de defeito que faz você perder horas olhando configuração quando o
+problema está no cabo.</p>
+<h2 id="cobre-e-cabos-ativos-dac-e-aoc">Cobre e cabos ativos: DAC e
+AOC</h2>
+<p>Nem todo link precisa de fibra e transceiver separados. Para
+distâncias curtas existem cabos que já vêm com as pontas integradas, e
+costumam ser a escolha mais barata e eficiente.</p>
+<p>O <strong>DAC</strong> (direct attach copper, aquele twinax grosso) é
+cobre puro com os conectores soldados nas pontas. Não tem óptica
+nenhuma, então é o mais barato e o de <strong>menor latência</strong>
+que existe. O problema é o alcance: a 25G ou 100G ele só vai uns
+<strong>3 a 5 metros</strong>. Na prática, é o cabo que liga os
+servidores ao switch no topo do próprio rack, o <strong>ToR</strong>
+(top of rack).</p>
+<p>O <strong>AOC</strong> (active optical cable) resolve a distância: é
+um cabo com a óptica já embutida e selada nas duas pontas, ligadas por
+fibra. Ele cobre dezenas de metros entre racks, sem você precisar
+manusear conector ou transceiver separado.</p>
+<p>Para fixar, desenhe no papel um rack ToR: os servidores descendo em
+DAC até o switch no topo, e os uplinks desse switch saindo em óptica
+para as spines. Esse desenho é o tijolo de todo data center.</p>
+<h2 id="breakout-uma-porta-vira-quatro">Breakout: uma porta vira
+quatro</h2>
+<p>Uma porta de switch moderna costuma ser rápida demais para um único
+servidor, e seria desperdício ligar um servidor de 25G numa porta de
+100G. O <strong>breakout</strong> resolve isso quebrando uma porta
+física em várias lógicas.</p>
+<p>Como um <code>QSFP28</code> de 100G é, por dentro, quatro lanes de
+25G, dá para abrir essa porta em <strong>quatro interfaces independentes
+de 25G</strong>, usando um cabo breakout: um DAC ou AOC que vai de 1
+para 4, ou um MPO que explode em quatro LC.</p>
+<p>No <strong>NX-OS</strong>, você declara o breakout na porta:</p>
+<pre><code>interface breakout module 1 port 49 map 25g-4x</code></pre>
+<p>No <strong>CloudEngine</strong> o comando é outro, e em alguns
+modelos ele exige um reboot para a mudança valer — vale conferir no seu
+modelo e versão:</p>
+<pre><code>port split dimension interface 100GE1/0/1 split-type 4*25GE</code></pre>
+<p>Depois do breakout, aquela porta única passa a aparecer na
+configuração como quatro interfaces 25GE separadas, cada uma com a sua
+própria config.</p>
+<h2 id="fec-consertando-erros-na-própria-física">FEC: consertando erros
+na própria física</h2>
+<p>A partir de 25G, a velocidade é tão alta que o sinal chega com erros
+de bit. Não por defeito, mas por física mesmo. Para lidar com isso entra
+o <strong>FEC</strong> (forward error correction), que adiciona
+informação redundante para o receptor consertar os erros sozinho, sem
+pedir retransmissão. Dessas velocidades em diante, o FEC deixa de ser
+opcional e vira parte da própria camada física.</p>
+<p>O detalhe importante é que existem <strong>tipos</strong> de FEC, e
+eles precisam combinar nas duas pontas:</p>
+<ul>
+<li><code>25G SR</code> e <code>100G SR4</code> exigem o
+<strong>RS-FEC</strong> (Reed-Solomon, as cláusulas 91 e 108 do
+padrão).</li>
+<li>Alguns DAC de 25G curtos usam um FEC mais leve, o
+<strong>FC-FEC</strong> (cláusula 74), ou dispensam FEC.</li>
+</ul>
+<p>E é aqui que mora o perigo: se um lado estiver com um tipo de FEC e o
+outro com outro, ou sem nenhum, o <strong>link simplesmente não
+sobe</strong>. Nos dois mundos você controla isso na interface:</p>
+<ul>
+<li>NX-OS: <code>fec rs-fec</code> ou <code>fec auto</code></li>
+<li>CloudEngine: <code>port fec mode rsfec</code></li>
+</ul>
+<p>Guarde isto para o troubleshooting: quando um link de 25G ou 100G não
+sobe e as ópticas estão certas, <strong>olhe o FEC e a autonegociação
+antes de culpar o cabo</strong>. É uma das causas mais comuns e das mais
+esquecidas.</p>
+<h2 id="domddm-perguntando-ao-transceiver-como-ele-está">DOM/DDM:
+perguntando ao transceiver como ele está</h2>
+<p>Todo transceiver moderno tem sensores embutidos que contam o próprio
+estado de saúde. É o <strong>DOM/DDM</strong> (digital optical
+monitoring). Em vez de adivinhar, você pergunta ao módulo a potência que
+ele transmite e recebe (em dBm), além de temperatura, tensão e corrente
+de bias do laser.</p>
+<p>Os comandos:</p>
+<ul>
+<li>NX-OS:
+<code>show interface ethernet1/1 transceiver details</code></li>
+<li>CloudEngine: <code>display interface transceiver verbose</code></li>
+</ul>
+<p>O número que mais importa no dia a dia é a <strong>potência de
+recepção (Rx)</strong>. Se ela estiver <strong>abaixo da
+sensibilidade</strong> do módulo, o sinal que chega é fraco demais, e a
+causa quase sempre é física: um conector sujo, uma fibra dobrada ou
+enroscada, ou distância demais para aquela óptica. A regra de ouro é
+<strong>limpar o conector antes de sair trocando a óptica</strong>; na
+maioria das vezes resolve.</p>
+<p>Um aviso para o lab: o N9Kv e o CloudEngine virtuais não têm óptica
+de verdade, então o DOM não mostra nada útil neles. Este é um passo para
+entender agora no papel e praticar quando você puser a mão num switch
+físico.</p>
+<h2 id="link-budget-prever-se-o-link-fecha">Link budget: prever se o
+link fecha</h2>
+<p>Antes de instalar um link longo, dá para calcular no papel se ele vai
+funcionar. Isso é o <strong>link budget</strong>, o orçamento de
+potência do enlace.</p>
+<p>A ideia é simples: você tem uma quantidade de sinal para gastar, o
+<strong>orçamento</strong>, e cada trecho do caminho consome um pedaço,
+as <strong>perdas</strong>. Se ainda sobra sinal no fim, o link fecha. O
+que sobra chama-se <strong>margem</strong>.</p>
+<h2 id="a-fórmula">A fórmula</h2>
+<pre><code>margem = orçamento − perdas
+
+orçamento = Tx_mín − Rx_sens     (o quanto você tem)
+perdas    = fibra + conectores   (o quanto o caminho come)</code></pre>
+<h2 id="um-exemplo-completo">Um exemplo completo</h2>
+<p>Um transceiver que transmite no mínimo a <strong>−2 dBm</strong>,
+para um receptor que enxerga até <strong>−12 dBm</strong>:</p>
+<pre><code>orçamento = (−2) − (−12) = 10 dB</code></pre>
+<p>O caminho tem 2 km de fibra monomodo e 4 conectores:</p>
+<pre><code>fibra        2 km × 0,40 dB/km  =  0,8 dB
+conectores   4    × 0,50 dB      =  2,0 dB
+                         perdas  =  2,8 dB</code></pre>
+<p>Juntando tudo:</p>
+<pre><code>margem = 10 − 2,8 = 7,2 dB</code></pre>
+<p>Uma margem de 7 dB é bem folgada: sobra espaço para a fibra
+envelhecer e para a sujeira que chega com o tempo. Como regra de bolso,
+margem abaixo de uns 2–3 dB já é motivo de preocupação.</p>
+<h2 id="seu-exercício">Seu exercício</h2>
+<p>Refaça a conta para um link mais apertado — <strong>10 km de fibra a
+0,35 dB/km e 6 conectores</strong> — e descubra quanto sobra de
+margem.</p>
+<p>Dica: o orçamento continua 10 dB; só as perdas mudam.</p>
+<pre><code>fibra        10 km × 0,35 dB/km  =  ? dB
+conectores    6    × 0,50 dB      =  ? dB
+                          perdas  =  ? dB
+
+margem = 10 − perdas = ? dB</code></pre>
+<h2 id="chassi-e-rack-o-ar-é-quem-manda">Chassi e rack: o ar é quem
+manda</h2>
+<p>Por último, o que sustenta tudo: o equipamento dentro do rack. E aqui
+o erro mais comum nem é de rede, é de <strong>ar</strong>.</p>
+<p>Todo switch empurra ar num sentido fixo, marcado nas ventoinhas e nas
+fontes, em geral por cor. O <strong>port-side intake</strong> puxa o ar
+pelo lado das portas; o <strong>port-side exhaust</strong> sopra para o
+lado das portas. O data center organiza os racks em corredor frio e
+corredor quente justamente para o ar fluir sempre na mesma direção. Se
+você montar um switch com o airflow invertido em relação aos vizinhos,
+ele vai aspirar o ar quente que os outros expeliram e se cozinhar. Nunca
+misture sentidos no mesmo rack.</p>
+<p>Na alimentação, duas siglas valem distinguir:</p>
+<ul>
+<li><strong>N+1</strong>: uma fonte a mais do que o necessário. Se uma
+falha, as outras seguram.</li>
+<li><strong>N+N</strong>: alimentação totalmente redundante, em geral de
+dois ramais de energia independentes (o A e o B).</li>
+</ul>
+<p>E o cabeamento depende de onde fica o switch:</p>
+<ul>
+<li><strong>ToR</strong> (top of rack): um switch no topo de cada rack,
+com cabos curtos para os servidores dali.</li>
+<li><strong>EoR/MoR</strong> (end ou middle of row): um switch maior no
+fim ou no meio da fileira, com cabos mais longos vindos de vários
+racks.</li>
+</ul>
+<p>Completam o físico as portas que você vai usar quando nada mais
+funciona: o <strong>console</strong> e a <strong>gerência
+out-of-band</strong>, que dão acesso ao equipamento mesmo com a rede de
+produção fora do ar.</p>
+<h2 id="referências">Referências</h2>
+<ul>
+<li><a
+href="https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable">Wikipedia:
+Small Form-factor Pluggable (SFP, SFP28, QSFP)</a></li>
+<li><a
+href="https://en.wikipedia.org/wiki/Multi-mode_optical_fiber">Wikipedia:
+Multi-mode optical fiber (OM1–OM5, alcances)</a></li>
+<li><a
+href="https://en.wikipedia.org/wiki/Single-mode_optical_fiber">Wikipedia:
+Single-mode optical fiber</a></li>
+<li><a
+href="https://en.wikipedia.org/wiki/25_Gigabit_Ethernet">Wikipedia: 25
+Gigabit Ethernet (25GBASE-SR, FEC)</a></li>
+<li><a
+href="https://en.wikipedia.org/wiki/100_Gigabit_Ethernet">Wikipedia: 100
+Gigabit Ethernet (SR4, LR4, DR, FR)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Terabit_Ethernet">Wikipedia:
+Terabit Ethernet (200G/400G/800G)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Twinaxial_cabling">Wikipedia:
+Twinaxial cabling (DAC)</a></li>
+<li><a
+href="https://en.wikipedia.org/wiki/Optical_power_budget">Wikipedia:
+Link budget</a></li>
+<li><a href="https://tmgmatrix.cisco.com/">Cisco Optics Compatibility
+Matrix (que óptica cada Nexus aceita)</a></li>
+</ul>
+<section class="quiz">
+<h2>Quiz</h2>
+<p><strong>1.</strong> Um link 100GBASE-SR4 usa um conector MPO-12. Quantas fibras transportam sinal?</p>
+<ul class="quiz-opcoes">
+<li>a) 8 (4 Tx + 4 Rx)</li>
+<li>b) 12 (todas)</li>
+<li>c) 2 (um par, como no LC)</li>
+<li>d) 4 (uma por lane)</li>
+</ul>
+<details class="callout callout-success quiz-resposta">
+<summary><strong>Resposta</strong></summary>
+<p><strong>a)</strong> 8 (4 Tx + 4 Rx)</p>
+<p>SR4 é óptica paralela: 4 lanes de 25G em cada sentido, uma fibra por lane, ou seja, 4 Tx + 4 Rx. As 4 fibras do meio do MPO-12 ficam sem uso.</p>
+</details>
+<p><strong>2.</strong> Um link 25G entre um switch e um servidor não sobe. As duas ópticas são SR, compatíveis, o Rx está normal e a fibra é nova. Qual é a causa mais provável?</p>
+<ul class="quiz-opcoes">
+<li>a) MTU diferente nas duas pontas</li>
+<li>b) FEC diferente nas duas pontas (ex.: RS-FEC de um lado, sem FEC do outro)</li>
+<li>c) VLAN nativa diferente</li>
+<li>d) Spanning tree bloqueando a porta</li>
+</ul>
+<details class="callout callout-success quiz-resposta">
+<summary><strong>Resposta</strong></summary>
+<p><strong>b)</strong> FEC diferente nas duas pontas (ex.: RS-FEC de um lado, sem FEC do outro)</p>
+<p>A 25G o FEC faz parte da camada física: com modos diferentes o link nem sobe. MTU, VLAN e STP só aparecem depois que o link está up.</p>
+</details>
+<p><strong>3.</strong> Tx mínimo −2 dBm, sensibilidade −12 dBm, 2 km de SMF a 0,4 dB/km e 4 conectores de 0,5 dB. Qual é a margem do link?</p>
+<ul class="quiz-opcoes">
+<li>a) 2,8 dB</li>
+<li>b) 10 dB</li>
+<li>c) 7,2 dB</li>
+<li>d) 8 dB</li>
+</ul>
+<details class="callout callout-success quiz-resposta">
+<summary><strong>Resposta</strong></summary>
+<p><strong>c)</strong> 7,2 dB</p>
+<p>Orçamento = −2 − (−12) = 10 dB. Perdas = 0,8 (fibra) + 2,0 (conectores) = 2,8 dB. Margem = 10 − 2,8 = 7,2 dB.</p>
+</details>
+<p><strong>4.</strong> Você precisa ligar a 100G dois switches em racks a 15 m de distância, sem patch panel. O que serve?</p>
+<ul class="quiz-opcoes">
+<li>a) Cabo Cat6a</li>
+<li>b) Qualquer um: a 100G a distância não importa</li>
+<li>c) DAC passivo de 15 m</li>
+<li>d) AOC (ou óptica + fibra) de 15 m</li>
+</ul>
+<details class="callout callout-success quiz-resposta">
+<summary><strong>Resposta</strong></summary>
+<p><strong>d)</strong> AOC (ou óptica + fibra) de 15 m</p>
+<p>DAC passivo a 25G por lane alcança só ~3–5 m. Acima disso o caminho é AOC ou óptica com fibra.</p>
+</details>
+<p><strong>5.</strong> Um switch port-side exhaust é instalado num rack em que a frente dos equipamentos fica voltada para o corredor frio. O que acontece?</p>
+<ul class="quiz-opcoes">
+<li>a) Ele aspira o ar quente do corredor quente e sopra no corredor frio, aquecendo a si e aos vizinhos</li>
+<li>b) Ele desliga as portas por segurança imediatamente</li>
+<li>c) Só a fonte esquenta, as portas não</li>
+<li>d) Nada: o airflow é só uma recomendação</li>
+</ul>
+<details class="callout callout-success quiz-resposta">
+<summary><strong>Resposta</strong></summary>
+<p><strong>a)</strong> Ele aspira o ar quente do corredor quente e sopra no corredor frio, aquecendo a si e aos vizinhos</p>
+<p>O sentido do airflow precisa casar com a orientação do equipamento no rack. Ao contrário, ele recircula ar quente. Fans e fontes têm o sentido marcado; não misture.</p>
+</details>
+</section>
+                    </div>
+<nav class="trilha-nav">
+<a class="proximo" href="dccor-hcip-dia-2.html">Dia 2 →</a>
+</nav>
+                </article>
+            </main>
+
+            <footer class="rodape">
+                <nav class="redes" aria-label="Redes sociais">
+                    <a href="https://github.com/heprado" aria-label="GitHub" title="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/heprado" aria-label="LinkedIn" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://x.com/hepraga" aria-label="X (Twitter)" title="X (Twitter)">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                    </a>
+                    <a href="https://www.last.fm/user/tidebinder" aria-label="Last.fm" title="Last.fm">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.584 17.21l-.88-2.392s-1.43 1.594-3.573 1.594c-1.897 0-3.244-1.649-3.244-4.288 0-3.382 1.704-4.591 3.381-4.591 2.42 0 3.189 1.567 3.849 3.574l.88 2.749c.88 2.666 2.529 4.81 7.285 4.81 3.409 0 5.718-1.044 5.718-3.793 0-2.227-1.265-3.381-3.63-3.931l-1.758-.385c-1.21-.275-1.567-.77-1.567-1.595 0-.934.742-1.484 1.952-1.484 1.32 0 2.034.495 2.144 1.677l2.749-.33c-.22-2.474-1.924-3.492-4.729-3.492-2.474 0-4.893.935-4.893 3.932 0 1.87.907 3.051 3.189 3.601l1.87.44c1.402.33 1.869.907 1.869 1.704 0 1.017-.99 1.43-2.86 1.43-2.776 0-3.93-1.457-4.59-3.464l-.907-2.75c-1.155-3.573-2.997-4.893-6.653-4.893C2.144 5.333 0 7.89 0 12.233c0 4.18 2.144 6.434 5.993 6.434 3.106 0 4.591-1.457 4.591-1.457z"/></svg>
+                    </a>
+                </nav>
+            </footer>
+        </div>
+        </div>
+    </body>
+</html>

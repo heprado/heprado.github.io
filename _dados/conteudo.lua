@@ -67,6 +67,12 @@ return {
   -- nome, url: o título e o link; descricao: um parágrafo; tags: rótulos.
   projetos = {
     {
+      nome = "Trilha Datacenter",
+      url = "trilha-datacenter/index.html",
+      descricao = "Trilha de estudos de datacenter unindo Cisco CCNP (DCCOR 350-601 e DCNAUTO 300-635) e Huawei HCIP-DCN (H12-893): da camada física ao VXLAN/EVPN, passando por automação, computação e storage. Cada dia é uma página em prosa didática, com labs e um quiz no fim.",
+      tags = { "Cisco", "Huawei", "VXLAN/EVPN", "Automação", "Estudos" },
+    },
+    {
       nome = "nixos-switch",
       url = "https://github.com/heprado/nixos-switch",
       descricao = "NixOS no Nintendo Switch Lite: kernel Linux 7.3, GPU com nouveau/Mesa e um desktop Wayland usado no toque e nos controles do console. Patches de kernel e Mesa para SD, vídeo, térmico, Wi-Fi e áudio, além de shell, teclado virtual e mapeador de controles próprios.",
