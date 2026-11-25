@@ -125,66 +125,71 @@ What Is NETCONF?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Por qual interface o provider Terraform nxos fala com o switch?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Por qual interface o provider Terraform nxos fala com o switch?</p>
 <ul class="quiz-opcoes">
-<li>a) NETCONF</li>
-<li>b) NX-API REST (DME)</li>
-<li>c) SNMP</li>
-<li>d) SSH + CLI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> NETCONF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> NX-API REST (DME)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> SSH + CLI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> NX-API REST (DME)</p>
-<p>O provider usa a NX-API REST, baseada no modelo de objetos DME.</p>
-</details>
-<p><strong>2.</strong> Num resource module do Ansible, o que faz o state 'overridden'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O provider usa a NX-API REST, baseada no modelo de objetos DME.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Num resource module do Ansible, o que faz o state 'overridden'?</p>
 <ul class="quiz-opcoes">
-<li>a) Faz merge com a config existente</li>
-<li>b) Substitui toda a config daquele recurso no device, removendo o que não foi declarado</li>
-<li>c) Remove só os itens declarados</li>
-<li>d) Só coleta os fatos</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Faz merge com a config existente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Substitui toda a config daquele recurso no device, removendo o que não foi declarado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Remove só os itens declarados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só coleta os fatos</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Substitui toda a config daquele recurso no device, removendo o que não foi declarado</p>
-<p>overridden deixa o recurso exatamente como declarado. replaced substitui só os itens listados, e merged apenas adiciona.</p>
-</details>
-<p><strong>3.</strong> Quando o POAP é disparado?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">overridden deixa o recurso exatamente como declarado. replaced substitui só os itens listados, e merged apenas adiciona.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Quando o POAP é disparado?</p>
 <ul class="quiz-opcoes">
-<li>a) Em todo boot</li>
-<li>b) Quando o switch boota sem startup-config</li>
-<li>c) Quando um script EEM o chama</li>
-<li>d) Só quando o NDFC pede</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Em todo boot</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Quando o switch boota sem startup-config</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Quando um script EEM o chama</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só quando o NDFC pede</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Quando o switch boota sem startup-config</p>
-<p>Sem startup-config, o switch entra em modo POAP, busca o DHCP e baixa o script de provisionamento.</p>
-</details>
-<p><strong>4.</strong> Por padrão, o NETCONF roda sobre qual transporte e porta?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Sem startup-config, o switch entra em modo POAP, busca o DHCP e baixa o script de provisionamento.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>4.</strong> Por padrão, o NETCONF roda sobre qual transporte e porta?</p>
 <ul class="quiz-opcoes">
-<li>a) Telnet na 23</li>
-<li>b) gRPC na 57400</li>
-<li>c) HTTPS na 443</li>
-<li>d) SSH na 830</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Telnet na 23</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> gRPC na 57400</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> HTTPS na 443</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> SSH na 830</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> SSH na 830</p>
-<p>O NETCONF é um subsistema SSH na porta 830 (RFC 6242). O RESTCONF é que usa HTTPS.</p>
-</details>
-<p><strong>5.</strong> Na sessão NETCONF, onde o cliente descobre os modelos YANG e recursos que o CE suporta?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NETCONF é um subsistema SSH na porta 830 (RFC 6242). O RESTCONF é que usa HTTPS.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>5.</strong> Na sessão NETCONF, onde o cliente descobre os modelos YANG e recursos que o CE suporta?</p>
 <ul class="quiz-opcoes">
-<li>a) Nas capabilities trocadas na mensagem hello</li>
-<li>b) No <code>display version</code></li>
-<li>c) Num arquivo no TFTP</li>
-<li>d) No banner de login</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Nas capabilities trocadas na mensagem hello</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> No <code>display version</code></button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Num arquivo no TFTP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> No banner de login</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Nas capabilities trocadas na mensagem hello</p>
-<p>No início da sessão, cliente e servidor trocam hello com as capabilities: versões de NETCONF, datastores (candidate, por exemplo) e módulos YANG.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No início da sessão, cliente e servidor trocam hello com as capabilities: versões de NETCONF, datastores (candidate, por exemplo) e módulos YANG.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -212,5 +217,6 @@ What Is NETCONF?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

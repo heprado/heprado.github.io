@@ -99,42 +99,45 @@ ACI Design Guide</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Como é o mapeamento típico no ACI em network-centric mode?</p>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>1.</strong> Como é o mapeamento típico no ACI em network-centric mode?</p>
 <ul class="quiz-opcoes">
-<li>a) 1 tenant por VLAN</li>
-<li>b) Sem BDs</li>
-<li>c) Vários EPGs por BD com contratos finos</li>
-<li>d) 1 VLAN = 1 EPG = 1 BD</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 1 tenant por VLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Sem BDs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Vários EPGs por BD com contratos finos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 1 VLAN = 1 EPG = 1 BD</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> 1 VLAN = 1 EPG = 1 BD</p>
-<p>O network-centric mode replica o modelo tradicional de VLANs, facilitando a migração.</p>
-</details>
-<p><strong>2.</strong> O que faz uma VRF em modo 'unenforced'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O network-centric mode replica o modelo tradicional de VLANs, facilitando a migração.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que faz uma VRF em modo 'unenforced'?</p>
 <ul class="quiz-opcoes">
-<li>a) Bloqueia todo o tráfego</li>
-<li>b) Permite o tráfego entre EPGs sem contratos</li>
-<li>c) Desliga o roteamento</li>
-<li>d) Exige vzAny</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Bloqueia todo o tráfego</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Permite o tráfego entre EPGs sem contratos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Desliga o roteamento</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Exige vzAny</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Permite o tráfego entre EPGs sem contratos</p>
-<p>Ela desabilita a aplicação de política na VRF, o que é comum no network-centric mode.</p>
-</details>
-<p><strong>3.</strong> Com qual interface os módulos cisco.aci falam?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Ela desabilita a aplicação de política na VRF, o que é comum no network-centric mode.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Com qual interface os módulos cisco.aci falam?</p>
 <ul class="quiz-opcoes">
-<li>a) SSH nos leafs</li>
-<li>b) A API REST do APIC</li>
-<li>c) SNMP</li>
-<li>d) NETCONF nas spines</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> SSH nos leafs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> A API REST do APIC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> NETCONF nas spines</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> A API REST do APIC</p>
-<p>Todos os módulos usam a REST API do APIC, que cria objetos no MIT.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Todos os módulos usam a REST API do APIC, que cria objetos no MIT.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ ACI Design Guide</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

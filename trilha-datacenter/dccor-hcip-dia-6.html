@@ -139,90 +139,97 @@ Live BRKDCN-2007 (limitações de MACsec)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> No symmetric IRB, o tráfego roteado entre sub-redes é encapsulado com qual VNI?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> No symmetric IRB, o tráfego roteado entre sub-redes é encapsulado com qual VNI?</p>
 <ul class="quiz-opcoes">
-<li>a) O L2VNI do destino</li>
-<li>b) O L3VNI da VRF</li>
-<li>c) VNI 0</li>
-<li>d) O L2VNI da origem</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O L2VNI do destino</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O L3VNI da VRF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VNI 0</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O L2VNI da origem</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O L3VNI da VRF</p>
-<p>No symmetric IRB, o leaf de entrada e o de saída roteiam, e o trânsito usa o L3VNI associado à VRF.</p>
-</details>
-<p><strong>2.</strong> O que a rota EVPN tipo 5 anuncia?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No symmetric IRB, o leaf de entrada e o de saída roteiam, e o trânsito usa o L3VNI associado à VRF.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> O que a rota EVPN tipo 5 anuncia?</p>
 <ul class="quiz-opcoes">
-<li>a) Grupos multicast</li>
-<li>b) Ethernet Segments</li>
-<li>c) Prefixos IP</li>
-<li>d) MAC de hosts</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Grupos multicast</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Ethernet Segments</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Prefixos IP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> MAC de hosts</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Prefixos IP</p>
-<p>A tipo 5 (IP Prefix) leva prefixos IP, por exemplo rotas externas aprendidas no border leaf.</p>
-</details>
-<p><strong>3.</strong> Com suppress-arp ativo, como o leaf trata um ARP request de um host local?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A tipo 5 (IP Prefix) leva prefixos IP, por exemplo rotas externas aprendidas no border leaf.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Com suppress-arp ativo, como o leaf trata um ARP request de um host local?</p>
 <ul class="quiz-opcoes">
-<li>a) Faz flood para todos os VTEPs</li>
-<li>b) Responde localmente usando os bindings MAC/IP aprendidos via EVPN</li>
-<li>c) Descarta o ARP</li>
-<li>d) Envia o ARP para a spine</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Faz flood para todos os VTEPs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Responde localmente usando os bindings MAC/IP aprendidos via EVPN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Descarta o ARP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Envia o ARP para a spine</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Responde localmente usando os bindings MAC/IP aprendidos via EVPN</p>
-<p>O leaf responde com base no cache montado a partir das rotas tipo 2, o que reduz o flood de BUM.</p>
-</details>
-<p><strong>4.</strong> Em vPC com VXLAN, como os dois peers se apresentam aos VTEPs remotos?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O leaf responde com base no cache montado a partir das rotas tipo 2, o que reduz o flood de BUM.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> Em vPC com VXLAN, como os dois peers se apresentam aos VTEPs remotos?</p>
 <ul class="quiz-opcoes">
-<li>a) Cada peer com seu IP próprio de VTEP</li>
-<li>b) Com um IP de VTEP comum (anycast, endereço secundário na loopback do NVE)</li>
-<li>c) Pelo IP do peer-keepalive</li>
-<li>d) Pelo IP da SVI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Cada peer com seu IP próprio de VTEP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Com um IP de VTEP comum (anycast, endereço secundário na loopback do NVE)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Pelo IP do peer-keepalive</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Pelo IP da SVI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Com um IP de VTEP comum (anycast, endereço secundário na loopback do NVE)</p>
-<p>Os peers compartilham um endereço secundário na loopback de source do NVE. Os remotos veem um único VTEP lógico e fazem ECMP até ele.</p>
-</details>
-<p><strong>5.</strong> No CE, o que define a L3VNI usada no IRB simétrico?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os peers compartilham um endereço secundário na loopback de source do NVE. Os remotos veem um único VTEP lógico e fazem ECMP até ele.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>5.</strong> No CE, o que define a L3VNI usada no IRB simétrico?</p>
 <ul class="quiz-opcoes">
-<li>a) O RD da VPN instance</li>
-<li>b) A interface Vbdif</li>
-<li>c) <code>vxlan vni</code> dentro do bridge domain</li>
-<li>d) <code>vxlan vni</code> dentro da VPN instance</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O RD da VPN instance</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> A interface Vbdif</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> <code>vxlan vni</code> dentro do bridge domain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> <code>vxlan vni</code> dentro da VPN instance</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> <code>vxlan vni</code> dentro da VPN instance</p>
-<p>A VNI dentro da VPN instance é a L3VNI: no IRB simétrico o tráfego roteado entre subnets cruza o fabric com ela. A VNI do bridge domain é a L2VNI.</p>
-</details>
-<p><strong>6.</strong> Para que serve <code>arp collect host enable</code> numa Vbdif?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A VNI dentro da VPN instance é a L3VNI: no IRB simétrico o tráfego roteado entre subnets cruza o fabric com ela. A VNI do bridge domain é a L2VNI.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>6.</strong> Para que serve <code>arp collect host enable</code> numa Vbdif?</p>
 <ul class="quiz-opcoes">
-<li>a) Gerar rotas EVPN tipo 2 com MAC/IP a partir das entradas ARP aprendidas</li>
-<li>b) Habilitar proxy-ARP para a internet</li>
-<li>c) Bloquear ARP gratuito</li>
-<li>d) Limpar a tabela ARP periodicamente</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Gerar rotas EVPN tipo 2 com MAC/IP a partir das entradas ARP aprendidas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Habilitar proxy-ARP para a internet</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Bloquear ARP gratuito</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Limpar a tabela ARP periodicamente</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Gerar rotas EVPN tipo 2 com MAC/IP a partir das entradas ARP aprendidas</p>
-<p>Com ele o leaf anuncia MAC+IP do host (rota tipo 2 com IP), o que alimenta o roteamento de host e a supressão de ARP nos outros VTEPs.</p>
-</details>
-<p><strong>7.</strong> Como os dois membros de um par M-LAG aparecem para o resto do fabric VXLAN?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com ele o leaf anuncia MAC+IP do host (rota tipo 2 com IP), o que alimenta o roteamento de host e a supressão de ARP nos outros VTEPs.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>7.</strong> Como os dois membros de um par M-LAG aparecem para o resto do fabric VXLAN?</p>
 <ul class="quiz-opcoes">
-<li>a) Cada um com seu próprio VTEP, e o host escolhe</li>
-<li>b) Com um VTEP de IP compartilhado entre os dois</li>
-<li>c) Só o master tem VTEP</li>
-<li>d) Como dois RRs</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Cada um com seu próprio VTEP, e o host escolhe</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Com um VTEP de IP compartilhado entre os dois</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só o master tem VTEP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Como dois RRs</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Com um VTEP de IP compartilhado entre os dois</p>
-<p>Os membros usam o mesmo IP de VTEP, como o anycast VTEP do vPC: os outros leafs veem um destino só e fazem ECMP no underlay até qualquer um dos dois.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os membros usam o mesmo IP de VTEP, como o anycast VTEP do vPC: os outros leafs veem um destino só e fazem ECMP no underlay até qualquer um dos dois.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -250,5 +257,6 @@ Live BRKDCN-2007 (limitações de MACsec)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

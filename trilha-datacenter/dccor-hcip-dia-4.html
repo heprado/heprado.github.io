@@ -133,66 +133,71 @@ What Is BGP?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Por que configurar os links spine-leaf como 'ip ospf network point-to-point'?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Por que configurar os links spine-leaf como 'ip ospf network point-to-point'?</p>
 <ul class="quiz-opcoes">
-<li>a) Porque é obrigatório para BFD</li>
-<li>b) Para habilitar autenticação</li>
-<li>c) Para dispensar a eleição de DR/BDR e acelerar a adjacência</li>
-<li>d) Para permitir multicast</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Porque é obrigatório para BFD</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Para habilitar autenticação</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Para dispensar a eleição de DR/BDR e acelerar a adjacência</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Para permitir multicast</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Para dispensar a eleição de DR/BDR e acelerar a adjacência</p>
-<p>Em enlaces ponto a ponto não há DR/BDR nem LSA tipo 2, então a adjacência sobe mais rápido e o LSDB fica menor.</p>
-</details>
-<p><strong>2.</strong> No NX-OS, como se definem os membros de um Anycast-RP sem MSDP?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Em enlaces ponto a ponto não há DR/BDR nem LSA tipo 2, então a adjacência sobe mais rápido e o LSDB fica menor.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> No NX-OS, como se definem os membros de um Anycast-RP sem MSDP?</p>
 <ul class="quiz-opcoes">
-<li>a) ip pim rp-candidate</li>
-<li>b) ip pim anycast-rp &lt;endereço anycast&gt; &lt;endereço do membro&gt;</li>
-<li>c) ip msdp peer</li>
-<li>d) ip pim bsr-candidate</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> ip pim rp-candidate</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> ip pim anycast-rp &lt;endereço anycast&gt; &lt;endereço do membro&gt;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> ip msdp peer</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> ip pim bsr-candidate</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> ip pim anycast-rp &lt;endereço anycast&gt; &lt;endereço do membro&gt;</p>
-<p>O NX-OS implementa Anycast-RP (RFC 4610) com ip pim anycast-rp, listando cada membro do conjunto. MSDP é uma alternativa.</p>
-</details>
-<p><strong>3.</strong> Qual é o papel do BFD junto ao OSPF?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NX-OS implementa Anycast-RP (RFC 4610) com ip pim anycast-rp, listando cada membro do conjunto. MSDP é uma alternativa.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é o papel do BFD junto ao OSPF?</p>
 <ul class="quiz-opcoes">
-<li>a) Balancear carga entre caminhos ECMP</li>
-<li>b) Resumir rotas entre áreas</li>
-<li>c) Autenticar os pacotes OSPF</li>
-<li>d) Detectar falhas de enlace rapidamente e avisar o OSPF</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Balancear carga entre caminhos ECMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Resumir rotas entre áreas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Autenticar os pacotes OSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Detectar falhas de enlace rapidamente e avisar o OSPF</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Detectar falhas de enlace rapidamente e avisar o OSPF</p>
-<p>O BFD faz detecção de falha em subsegundos e notifica o protocolo cliente (OSPF), que derruba a adjacência sem esperar o dead timer.</p>
-</details>
-<p><strong>4.</strong> N9Kv e CE formam adjacência OSPF num link P2P, mas faltam rotas. Um lado está como point-to-point e o outro como broadcast. O que fazer?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O BFD faz detecção de falha em subsegundos e notifica o protocolo cliente (OSPF), que derruba a adjacência sem esperar o dead timer.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>4.</strong> N9Kv e CE formam adjacência OSPF num link P2P, mas faltam rotas. Um lado está como point-to-point e o outro como broadcast. O que fazer?</p>
 <ul class="quiz-opcoes">
-<li>a) Desligar a autenticação</li>
-<li>b) Aumentar o hello interval</li>
-<li>c) Configurar o mesmo network type (p2p) nos dois lados</li>
-<li>d) Trocar a área para 1</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Desligar a autenticação</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Aumentar o hello interval</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Configurar o mesmo network type (p2p) nos dois lados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Trocar a área para 1</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Configurar o mesmo network type (p2p) nos dois lados</p>
-<p>Com tipos diferentes, os dois lados descrevem o link de forma diferente nas LSAs (p2p vs rede de trânsito com DR), e o SPF pode descartar o caminho. Os dois lados precisam estar com o mesmo tipo.</p>
-</details>
-<p><strong>5.</strong> O host manda quadros de 1500 bytes pelo VXLAN sobre um underlay IPv4. Qual é o MTU mínimo do underlay?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com tipos diferentes, os dois lados descrevem o link de forma diferente nas LSAs (p2p vs rede de trânsito com DR), e o SPF pode descartar o caminho. Os dois lados precisam estar com o mesmo tipo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>5.</strong> O host manda quadros de 1500 bytes pelo VXLAN sobre um underlay IPv4. Qual é o MTU mínimo do underlay?</p>
 <ul class="quiz-opcoes">
-<li>a) 9000</li>
-<li>b) 1500</li>
-<li>c) 1518</li>
-<li>d) 1550</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 9000</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 1500</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 1518</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 1550</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> 1550</p>
-<p>VXLAN sobre IPv4 acrescenta 50 bytes (Ethernet interno 14 + IP 20 + UDP 8 + VXLAN 8), então 1500 + 50 = 1550. Na prática se usa jumbo para sobrar folga.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">VXLAN sobre IPv4 acrescenta 50 bytes (Ethernet interno 14 + IP 20 + UDP 8 + VXLAN 8), então 1500 + 50 = 1550. Na prática se usa jumbo para sobrar folga.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -220,5 +225,6 @@ What Is BGP?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

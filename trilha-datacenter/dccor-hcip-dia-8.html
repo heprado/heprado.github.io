@@ -135,78 +135,84 @@ What Is NetStream?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Na telemetria do NX-OS, qual objeto define quais dados são coletados?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Na telemetria do NX-OS, qual objeto define quais dados são coletados?</p>
 <ul class="quiz-opcoes">
-<li>a) telemetry profile</li>
-<li>b) destination-group</li>
-<li>c) sensor-group</li>
-<li>d) subscription</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> telemetry profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> destination-group</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> sensor-group</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> subscription</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> sensor-group</p>
-<p>O sensor-group lista os paths (DME/YANG), o destination-group diz para onde enviar, e a subscription liga os dois com o intervalo.</p>
-</details>
-<p><strong>2.</strong> Qual é a diferença principal entre ERSPAN e SPAN local?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O sensor-group lista os paths (DME/YANG), o destination-group diz para onde enviar, e a subscription liga os dois com o intervalo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a diferença principal entre ERSPAN e SPAN local?</p>
 <ul class="quiz-opcoes">
-<li>a) O ERSPAN não copia pacotes</li>
-<li>b) O ERSPAN encapsula a cópia em GRE para um destino remoto via L3</li>
-<li>c) O ERSPAN só funciona em VLANs</li>
-<li>d) O ERSPAN exige NetFlow</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O ERSPAN não copia pacotes</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O ERSPAN encapsula a cópia em GRE para um destino remoto via L3</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O ERSPAN só funciona em VLANs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O ERSPAN exige NetFlow</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O ERSPAN encapsula a cópia em GRE para um destino remoto via L3</p>
-<p>O ERSPAN encapsula o tráfego espelhado em GRE e o roteia até um analisador em outro lugar da rede.</p>
-</details>
-<p><strong>3.</strong> Qual é a ordem de configuração do NetFlow no NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O ERSPAN encapsula o tráfego espelhado em GRE e o roteia até um analisador em outro lugar da rede.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a ordem de configuração do NetFlow no NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) sampler → monitor → record</li>
-<li>b) monitor → record → exporter</li>
-<li>c) record e exporter → monitor → aplicar o monitor na interface</li>
-<li>d) exporter → interface → record</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> sampler → monitor → record</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> monitor → record → exporter</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> record e exporter → monitor → aplicar o monitor na interface</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> exporter → interface → record</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> record e exporter → monitor → aplicar o monitor na interface</p>
-<p>O flow record define os campos, o exporter define o destino, o monitor junta os dois e então é aplicado na interface ou VLAN.</p>
-</details>
-<p><strong>4.</strong> Numa assinatura gNMI Subscribe feita pelo coletor, que modelo de telemetria está sendo usado?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O flow record define os campos, o exporter define o destino, o monitor junta os dois e então é aplicado na interface ou VLAN.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> Numa assinatura gNMI Subscribe feita pelo coletor, que modelo de telemetria está sendo usado?</p>
 <ul class="quiz-opcoes">
-<li>a) Dial-out</li>
-<li>b) Dial-in</li>
-<li>c) SNMP polling</li>
-<li>d) Syslog</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Dial-out</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Dial-in</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> SNMP polling</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Syslog</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Dial-in</p>
-<p>Dial-in: o coletor abre a sessão até o switch. No dial-out, o switch inicia a conexão até o coletor.</p>
-</details>
-<p><strong>5.</strong> Qual produto Huawei cumpre o papel do Nexus Dashboard Insights (análise e assurance do fabric)?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Dial-in: o coletor abre a sessão até o switch. No dial-out, o switch inicia a conexão até o coletor.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>5.</strong> Qual produto Huawei cumpre o papel do Nexus Dashboard Insights (análise e assurance do fabric)?</p>
 <ul class="quiz-opcoes">
-<li>a) CloudEngine OPS</li>
-<li>b) iMaster NCE-Fabric</li>
-<li>c) iMaster NCE-FabricInsight</li>
-<li>d) eSight</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> CloudEngine OPS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> iMaster NCE-Fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> iMaster NCE-FabricInsight</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> eSight</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> iMaster NCE-FabricInsight</p>
-<p>O NCE-Fabric é o controlador que provisiona o fabric (o papel do APIC/NDFC). O FabricInsight é a análise: telemetria, fluxos, saúde e localização de falhas.</p>
-</details>
-<p><strong>6.</strong> Qual é a vantagem central da telemetria por streaming sobre o SNMP polling?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NCE-Fabric é o controlador que provisiona o fabric (o papel do APIC/NDFC). O FabricInsight é a análise: telemetria, fluxos, saúde e localização de falhas.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>6.</strong> Qual é a vantagem central da telemetria por streaming sobre o SNMP polling?</p>
 <ul class="quiz-opcoes">
-<li>a) Não precisa de rede de gerência</li>
-<li>b) Funciona sem configuração</li>
-<li>c) Usa UDP 161</li>
-<li>d) O equipamento empurra os dados em intervalos curtos e com modelos YANG, sem o coletor ter que perguntar</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Não precisa de rede de gerência</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Funciona sem configuração</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Usa UDP 161</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O equipamento empurra os dados em intervalos curtos e com modelos YANG, sem o coletor ter que perguntar</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> O equipamento empurra os dados em intervalos curtos e com modelos YANG, sem o coletor ter que perguntar</p>
-<p>No streaming o dispositivo publica (push) com granularidade de segundos e dados estruturados. No SNMP o coletor faz polling, o que limita frequência e escala.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No streaming o dispositivo publica (push) com granularidade de segundos e dados estruturados. No SNMP o coletor faz polling, o que limita frequência e escala.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -234,5 +240,6 @@ What Is NetStream?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

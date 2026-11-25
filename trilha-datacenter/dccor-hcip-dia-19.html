@@ -82,42 +82,45 @@ com LAN + SAN + boot.</p>
 que errou.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual política garante que um server pool só receba blades com requisitos mínimos (CPU, memória)?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Qual política garante que um server pool só receba blades com requisitos mínimos (CPU, memória)?</p>
 <ul class="quiz-opcoes">
-<li>a) Boot policy</li>
-<li>b) Server pool qualification policy</li>
-<li>c) Maintenance policy</li>
-<li>d) Power policy</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Boot policy</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Server pool qualification policy</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Maintenance policy</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Power policy</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Server pool qualification policy</p>
-<p>A qualification policy filtra quais servidores entram automaticamente no pool.</p>
-</details>
-<p><strong>2.</strong> Um template 'initial' é alterado. O que acontece com os profiles criados a partir dele?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A qualification policy filtra quais servidores entram automaticamente no pool.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Um template 'initial' é alterado. O que acontece com os profiles criados a partir dele?</p>
 <ul class="quiz-opcoes">
-<li>a) São atualizados</li>
-<li>b) Não recebem a mudança</li>
-<li>c) São apagados</li>
-<li>d) Reiniciam</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> São atualizados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não recebem a mudança</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> São apagados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Reiniciam</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Não recebem a mudança</p>
-<p>Os profiles de um template initial ficam independentes depois de criados.</p>
-</details>
-<p><strong>3.</strong> Que tipo de pool define o identificador único de BIOS do servidor?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os profiles de um template initial ficam independentes depois de criados.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Que tipo de pool define o identificador único de BIOS do servidor?</p>
 <ul class="quiz-opcoes">
-<li>a) MAC pool</li>
-<li>b) UUID suffix pool</li>
-<li>c) IP pool</li>
-<li>d) WWNN pool</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> MAC pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> UUID suffix pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> IP pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> WWNN pool</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> UUID suffix pool</p>
-<p>O UUID pool fornece o identificador do servidor lógico (SMBIOS UUID).</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O UUID pool fornece o identificador do servidor lógico (SMBIOS UUID).</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -145,5 +148,6 @@ que errou.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

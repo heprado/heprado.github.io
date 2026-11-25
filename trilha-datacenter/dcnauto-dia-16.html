@@ -99,42 +99,45 @@ NX-API CLI reference</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Por que usar saída estruturada ('| json') em scripts de health check em vez de regex?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Por que usar saída estruturada ('| json') em scripts de health check em vez de regex?</p>
 <ul class="quiz-opcoes">
-<li>a) O JSON é mais rápido no switch</li>
-<li>b) É mais bonito</li>
-<li>c) A estrutura é estável e parseável, e quebra menos entre versões</li>
-<li>d) A regex é proibida</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O JSON é mais rápido no switch</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> É mais bonito</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> A estrutura é estável e parseável, e quebra menos entre versões</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A regex é proibida</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> A estrutura é estável e parseável, e quebra menos entre versões</p>
-<p>Saídas estruturadas evitam a fragilidade de parsear texto livre.</p>
-</details>
-<p><strong>2.</strong> Qual é o prefixo da API REST do NDFC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Saídas estruturadas evitam a fragilidade de parsear texto livre.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é o prefixo da API REST do NDFC?</p>
 <ul class="quiz-opcoes">
-<li>a) /restconf/data</li>
-<li>b) /ins</li>
-<li>c) /api/mo</li>
-<li>d) /appcenter/cisco/ndfc/api/v1/...</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> /restconf/data</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> /ins</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> /api/mo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> /appcenter/cisco/ndfc/api/v1/...</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> /appcenter/cisco/ndfc/api/v1/...</p>
-<p>Os endpoints do NDFC ficam em /appcenter/cisco/ndfc/api/v1 (lan-fabric, configtemplate etc.).</p>
-</details>
-<p><strong>3.</strong> No NDFC, o que é uma policy?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os endpoints do NDFC ficam em /appcenter/cisco/ndfc/api/v1 (lan-fabric, configtemplate etc.).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> No NDFC, o que é uma policy?</p>
 <ul class="quiz-opcoes">
-<li>a) Uma ACL</li>
-<li>b) Um perfil de usuário</li>
-<li>c) Um contrato ACI</li>
-<li>d) Uma instância de template aplicada a um switch com parâmetros</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Uma ACL</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Um perfil de usuário</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um contrato ACI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Uma instância de template aplicada a um switch com parâmetros</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Uma instância de template aplicada a um switch com parâmetros</p>
-<p>Templates definem a config parametrizada, e as policies aplicam esses templates a switches com valores concretos.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Templates definem a config parametrizada, e as policies aplicam esses templates a switches com valores concretos.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ NX-API CLI reference</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

@@ -103,54 +103,58 @@ Suite (docs)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual destes não é um RPC do gNMI?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual destes não é um RPC do gNMI?</p>
 <ul class="quiz-opcoes">
-<li>a) Commit</li>
-<li>b) Capabilities</li>
-<li>c) Get</li>
-<li>d) Subscribe</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Commit</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Capabilities</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Get</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Subscribe</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Commit</p>
-<p>O gNMI tem Capabilities, Get, Set e Subscribe. Commit é coisa do NETCONF.</p>
-</details>
-<p><strong>2.</strong> Qual é o transporte do gNMI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O gNMI tem Capabilities, Get, Set e Subscribe. Commit é coisa do NETCONF.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é o transporte do gNMI?</p>
 <ul class="quiz-opcoes">
-<li>a) Syslog</li>
-<li>b) SSH</li>
-<li>c) gRPC sobre HTTP/2</li>
-<li>d) SNMP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Syslog</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> SSH</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> gRPC sobre HTTP/2</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> SNMP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> gRPC sobre HTTP/2</p>
-<p>O gNMI é um serviço gRPC, que roda sobre HTTP/2 com Protocol Buffers.</p>
-</details>
-<p><strong>3.</strong> Para que serve o gNOI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O gNMI é um serviço gRPC, que roda sobre HTTP/2 com Protocol Buffers.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Para que serve o gNOI?</p>
 <ul class="quiz-opcoes">
-<li>a) Configuração</li>
-<li>b) Operações como reboot, arquivos, certificados e ping</li>
-<li>c) Telemetria</li>
-<li>d) Descoberta de topologia</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Configuração</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Operações como reboot, arquivos, certificados e ping</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Telemetria</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Descoberta de topologia</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Operações como reboot, arquivos, certificados e ping</p>
-<p>O gNOI agrupa serviços operacionais (System, File, Cert...) e complementa o gNMI.</p>
-</details>
-<p><strong>4.</strong> Quais são os modos de uma subscrição gNMI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O gNOI agrupa serviços operacionais (System, File, Cert...) e complementa o gNMI.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>4.</strong> Quais são os modos de uma subscrição gNMI?</p>
 <ul class="quiz-opcoes">
-<li>a) FULL e DELTA</li>
-<li>b) PUSH e PULL</li>
-<li>c) STREAM, ONCE e POLL</li>
-<li>d) SYNC e ASYNC</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> FULL e DELTA</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> PUSH e PULL</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> STREAM, ONCE e POLL</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> SYNC e ASYNC</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> STREAM, ONCE e POLL</p>
-<p>O modo STREAM pode ser SAMPLE ou ON_CHANGE.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O modo STREAM pode ser SAMPLE ou ON_CHANGE.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -178,5 +182,6 @@ Suite (docs)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

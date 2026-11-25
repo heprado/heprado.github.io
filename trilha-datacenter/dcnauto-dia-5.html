@@ -100,42 +100,45 @@ Guest Shell</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é o lease mínimo de DHCP recomendado para o POAP?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é o lease mínimo de DHCP recomendado para o POAP?</p>
 <ul class="quiz-opcoes">
-<li>a) 3600 s</li>
-<li>b) 86400 s</li>
-<li>c) 60 s</li>
-<li>d) 600 s</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 3600 s</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 86400 s</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 60 s</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 600 s</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> 3600 s</p>
-<p>A Cisco indica lease mínimo de 3600 segundos para o processo POAP completar.</p>
-</details>
-<p><strong>2.</strong> O que o DHCP entrega ao switch no POAP?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A Cisco indica lease mínimo de 3600 segundos para o processo POAP completar.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que o DHCP entrega ao switch no POAP?</p>
 <ul class="quiz-opcoes">
-<li>a) A configuração final</li>
-<li>b) Endereço temporário e a localização do script (servidor e bootfile)</li>
-<li>c) A imagem NX-OS</li>
-<li>d) A licença</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> A configuração final</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Endereço temporário e a localização do script (servidor e bootfile)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> A imagem NX-OS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A licença</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Endereço temporário e a localização do script (servidor e bootfile)</p>
-<p>O DHCP só faz o bootstrap. A configuração final vem do script.</p>
-</details>
-<p><strong>3.</strong> Como o script POAP é validado antes de rodar?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O DHCP só faz o bootstrap. A configuração final vem do script.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Como o script POAP é validado antes de rodar?</p>
 <ul class="quiz-opcoes">
-<li>a) Pelo checksum MD5 contido no script</li>
-<li>b) Pelo NDFC</li>
-<li>c) Não é validado</li>
-<li>d) Por assinatura GPG</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pelo checksum MD5 contido no script</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Pelo NDFC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Não é validado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Por assinatura GPG</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Pelo checksum MD5 contido no script</p>
-<p>O script de referência da Cisco traz o MD5, que o switch verifica antes de executar.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O script de referência da Cisco traz o MD5, que o switch verifica antes de executar.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -163,5 +166,6 @@ Guest Shell</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

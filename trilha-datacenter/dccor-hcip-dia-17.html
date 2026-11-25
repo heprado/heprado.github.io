@@ -101,42 +101,45 @@ cisco.ucs: service profile templates</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que um service profile template do tipo 'updating' faz quando é alterado?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O que um service profile template do tipo 'updating' faz quando é alterado?</p>
 <ul class="quiz-opcoes">
-<li>a) Propaga a mudança para todos os service profiles vinculados</li>
-<li>b) Cria profiles novos</li>
-<li>c) Exige recriar os profiles</li>
-<li>d) Nada com os profiles existentes</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Propaga a mudança para todos os service profiles vinculados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Cria profiles novos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Exige recriar os profiles</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nada com os profiles existentes</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Propaga a mudança para todos os service profiles vinculados</p>
-<p>Um template updating mantém os profiles sincronizados. Um initial só serve para criá-los.</p>
-</details>
-<p><strong>2.</strong> O que torna o servidor 'stateless' no UCS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Um template updating mantém os profiles sincronizados. Um initial só serve para criá-los.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> O que torna o servidor 'stateless' no UCS?</p>
 <ul class="quiz-opcoes">
-<li>a) O service profile abstrai identidades (UUID, MAC, WWN) e políticas, que podem mudar de blade</li>
-<li>b) O boot por PXE</li>
-<li>c) O uso de VMs</li>
-<li>d) Discos sem RAID</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O service profile abstrai identidades (UUID, MAC, WWN) e políticas, que podem mudar de blade</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O boot por PXE</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O uso de VMs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Discos sem RAID</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O service profile abstrai identidades (UUID, MAC, WWN) e políticas, que podem mudar de blade</p>
-<p>A identidade fica no profile, não no hardware. Na troca de blade, o profile é associado a outra e mantém MACs e WWNs.</p>
-</details>
-<p><strong>3.</strong> Para que serve uma maintenance policy 'user-ack'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A identidade fica no profile, não no hardware. Na troca de blade, o profile é associado a outra e mantém MACs e WWNs.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Para que serve uma maintenance policy 'user-ack'?</p>
 <ul class="quiz-opcoes">
-<li>a) Fazer mudanças disruptivas aguardarem confirmação do administrador</li>
-<li>b) Agendar backups</li>
-<li>c) Atualizar firmware</li>
-<li>d) Aplicar mudanças imediatamente</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Fazer mudanças disruptivas aguardarem confirmação do administrador</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Agendar backups</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Atualizar firmware</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Aplicar mudanças imediatamente</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Fazer mudanças disruptivas aguardarem confirmação do administrador</p>
-<p>Com user-ack, mudanças que exigem reboot ficam como pending activity até alguém confirmar.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com user-ack, mudanças que exigem reboot ficam como pending activity até alguém confirmar.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -164,5 +167,6 @@ cisco.ucs: service profile templates</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

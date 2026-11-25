@@ -80,42 +80,45 @@
 <p>Refaça com ↻ Nova rodada as perguntas dos dias em que errou.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual ferramenta da Cisco gera payloads NETCONF, RESTCONF, gNMI e gRPC a partir de modelos YANG?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual ferramenta da Cisco gera payloads NETCONF, RESTCONF, gNMI e gRPC a partir de modelos YANG?</p>
 <ul class="quiz-opcoes">
-<li>a) YANG Suite</li>
-<li>b) NetBox</li>
-<li>c) Terraform</li>
-<li>d) pyATS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> YANG Suite</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> NetBox</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Terraform</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> pyATS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> YANG Suite</p>
-<p>O YANG Suite carrega modelos, monta e envia requisições, e ainda recebe telemetria dial-out.</p>
-</details>
-<p><strong>2.</strong> Qual feature habilita o gNMI no NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O YANG Suite carrega modelos, monta e envia requisições, e ainda recebe telemetria dial-out.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Qual feature habilita o gNMI no NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) feature grpc</li>
-<li>b) feature nxapi</li>
-<li>c) feature telemetry</li>
-<li>d) feature netconf</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> feature grpc</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> feature nxapi</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> feature telemetry</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> feature netconf</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> feature grpc</p>
-<p>feature grpc habilita o servidor gRPC/gNMI. feature telemetry é usada na telemetria dial-out.</p>
-</details>
-<p><strong>3.</strong> Qual é a ordem correta de abstração?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">feature grpc habilita o servidor gRPC/gNMI. feature telemetry é usada na telemetria dial-out.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a ordem correta de abstração?</p>
 <ul class="quiz-opcoes">
-<li>a) CLI → YANG → SNMP</li>
-<li>b) Modelo → CLI → JSON</li>
-<li>c) Modelo YANG → protocolo (NETCONF/gNMI) → codificação (XML/JSON/proto)</li>
-<li>d) Protocolo → modelo → CLI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> CLI → YANG → SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Modelo → CLI → JSON</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Modelo YANG → protocolo (NETCONF/gNMI) → codificação (XML/JSON/proto)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Protocolo → modelo → CLI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Modelo YANG → protocolo (NETCONF/gNMI) → codificação (XML/JSON/proto)</p>
-<p>O modelo define os dados, o protocolo transporta as operações e a codificação serializa a mensagem.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O modelo define os dados, o protocolo transporta as operações e a codificação serializa a mensagem.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -143,5 +146,6 @@
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

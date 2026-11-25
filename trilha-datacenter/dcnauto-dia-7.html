@@ -96,42 +96,45 @@ NX-OS DevOps (Python + YAML)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a sintaxe para aplicar um filtro no Jinja2?</p>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a sintaxe para aplicar um filtro no Jinja2?</p>
 <ul class="quiz-opcoes">
-<li>a) {% filter var %}</li>
-<li>b) {{ filter(var) }} apenas</li>
-<li>c) {{ var.filter }}</li>
-<li>d) {{ var | filter }}</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> {% filter var %}</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> {{ filter(var) }} apenas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> {{ var.filter }}</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> {{ var | filter }}</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> {{ var | filter }}</p>
-<p>Filtros usam o pipe e podem ser encadeados, por exemplo {{ lista | join(',') | upper }}.</p>
-</details>
-<p><strong>2.</strong> O que o hífen em '{%- ... -%}' faz?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Filtros usam o pipe e podem ser encadeados, por exemplo {{ lista | join(',') | upper }}.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que o hífen em '{%- ... -%}' faz?</p>
 <ul class="quiz-opcoes">
-<li>a) Comenta o bloco</li>
-<li>b) Remove o espaço em branco antes e depois da tag</li>
-<li>c) Escapa HTML</li>
-<li>d) Inverte a condição</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Comenta o bloco</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Remove o espaço em branco antes e depois da tag</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Escapa HTML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Inverte a condição</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Remove o espaço em branco antes e depois da tag</p>
-<p>É o controle manual de whitespace. Não pode haver espaço entre a tag e o hífen.</p>
-</details>
-<p><strong>3.</strong> Num '{% for %}' sobre uma lista vazia com bloco '{% else %}', o que acontece?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">É o controle manual de whitespace. Não pode haver espaço entre a tag e o hífen.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Num '{% for %}' sobre uma lista vazia com bloco '{% else %}', o que acontece?</p>
 <ul class="quiz-opcoes">
-<li>a) O bloco else é renderizado</li>
-<li>b) Nada é renderizado</li>
-<li>c) O loop roda uma vez</li>
-<li>d) Erro</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O bloco else é renderizado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Nada é renderizado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O loop roda uma vez</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Erro</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O bloco else é renderizado</p>
-<p>No Jinja, o else do for roda quando a sequência está vazia.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No Jinja, o else do for roda quando a sequência está vazia.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -159,5 +162,6 @@ NX-OS DevOps (Python + YAML)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

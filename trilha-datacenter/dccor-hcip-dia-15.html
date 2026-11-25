@@ -111,54 +111,58 @@ coleção cisco.aci</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Com resolution immediacy 'Pre-provision', quando a política vai para o leaf?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Com resolution immediacy 'Pre-provision', quando a política vai para o leaf?</p>
 <ul class="quiz-opcoes">
-<li>a) Só quando uma VM liga</li>
-<li>b) Independentemente do vizinho LLDP/CDP do hipervisor</li>
-<li>c) Só após o primeiro pacote</li>
-<li>d) Nunca automaticamente</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só quando uma VM liga</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Independentemente do vizinho LLDP/CDP do hipervisor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só após o primeiro pacote</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nunca automaticamente</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Independentemente do vizinho LLDP/CDP do hipervisor</p>
-<p>Pre-provision empurra a política sem depender da adjacência LLDP/CDP com o host. É útil para redes de infraestrutura ou quando há um switch intermediário.</p>
-</details>
-<p><strong>2.</strong> Com deployment immediacy 'On Demand', quando a política é programada no hardware (policy CAM)?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Pre-provision empurra a política sem depender da adjacência LLDP/CDP com o host. É útil para redes de infraestrutura ou quando há um switch intermediário.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Com deployment immediacy 'On Demand', quando a política é programada no hardware (policy CAM)?</p>
 <ul class="quiz-opcoes">
-<li>a) Ao chegar o primeiro pacote pelo data path</li>
-<li>b) No próximo reload</li>
-<li>c) Ao criar o contrato</li>
-<li>d) Assim que é baixada</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ao chegar o primeiro pacote pelo data path</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> No próximo reload</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Ao criar o contrato</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Assim que é baixada</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Ao chegar o primeiro pacote pelo data path</p>
-<p>On Demand economiza recursos do leaf: só programa ao ver tráfego. Immediate programa assim que a política é baixada.</p>
-</details>
-<p><strong>3.</strong> Num VMM domain com VMware vDS, o que o APIC cria no vCenter?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">On Demand economiza recursos do leaf: só programa ao ver tráfego. Immediate programa assim que a política é baixada.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> Num VMM domain com VMware vDS, o que o APIC cria no vCenter?</p>
 <ul class="quiz-opcoes">
-<li>a) Uma VM por EPG</li>
-<li>b) Nada, é tudo manual</li>
-<li>c) Um vSwitch padrão por host</li>
-<li>d) Um vDS e um port-group para cada EPG associado ao domain</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Uma VM por EPG</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Nada, é tudo manual</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um vSwitch padrão por host</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Um vDS e um port-group para cada EPG associado ao domain</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Um vDS e um port-group para cada EPG associado ao domain</p>
-<p>O APIC cria o vDS e publica cada EPG associado ao VMM domain como um port-group.</p>
-</details>
-<p><strong>4.</strong> Como o NCE-Fabric recebe do OpenStack as redes que precisa criar no fabric?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O APIC cria o vDS e publica cada EPG associado ao VMM domain como um port-group.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> Como o NCE-Fabric recebe do OpenStack as redes que precisa criar no fabric?</p>
 <ul class="quiz-opcoes">
-<li>a) Pelo plugin do Neutron (ML2), que repassa redes, subnets e routers ao controlador</li>
-<li>b) Por e-mail ao operador</li>
-<li>c) O OpenStack configura os CE direto por Telnet</li>
-<li>d) Por SNMP trap</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pelo plugin do Neutron (ML2), que repassa redes, subnets e routers ao controlador</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Por e-mail ao operador</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O OpenStack configura os CE direto por Telnet</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Por SNMP trap</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Pelo plugin do Neutron (ML2), que repassa redes, subnets e routers ao controlador</p>
-<p>O Neutron chama o driver/plugin do controlador, que traduz rede/subnet/router do OpenStack em logical switch/router no fabric.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O Neutron chama o driver/plugin do controlador, que traduz rede/subnet/router do OpenStack em logical switch/router no fabric.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -186,5 +190,6 @@ coleção cisco.aci</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

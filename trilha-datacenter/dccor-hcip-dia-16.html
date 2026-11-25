@@ -103,42 +103,45 @@ QoS no UCS (PDF)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Em end-host mode, como o Fabric Interconnect se comporta perante a LAN upstream?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Em end-host mode, como o Fabric Interconnect se comporta perante a LAN upstream?</p>
 <ul class="quiz-opcoes">
-<li>a) Roda STP como um switch comum</li>
-<li>b) Aparece como um host com várias placas e não roda STP</li>
-<li>c) Vira root bridge</li>
-<li>d) Faz bridge entre uplinks</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Roda STP como um switch comum</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Aparece como um host com várias placas e não roda STP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Vira root bridge</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Faz bridge entre uplinks</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Aparece como um host com várias placas e não roda STP</p>
-<p>Em end-host mode, o FI não roda STP e evita loops: os uplinks não encaminham entre si.</p>
-</details>
-<p><strong>2.</strong> O que acontece ao mudar o Ethernet switching mode do FI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Em end-host mode, o FI não roda STP e evita loops: os uplinks não encaminham entre si.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> O que acontece ao mudar o Ethernet switching mode do FI?</p>
 <ul class="quiz-opcoes">
-<li>a) Só os uplinks reiniciam</li>
-<li>b) Nada, é imediato</li>
-<li>c) O UCSM desloga e o FI é reiniciado</li>
-<li>d) Só as blades reiniciam</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só os uplinks reiniciam</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Nada, é imediato</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O UCSM desloga e o FI é reiniciado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só as blades reiniciam</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> O UCSM desloga e o FI é reiniciado</p>
-<p>Trocar o modo (end-host ou switch) reinicia o Fabric Interconnect.</p>
-</details>
-<p><strong>3.</strong> Em end-host mode, como um vNIC é associado a um uplink?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Trocar o modo (end-host ou switch) reinicia o Fabric Interconnect.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Em end-host mode, como um vNIC é associado a um uplink?</p>
 <ul class="quiz-opcoes">
-<li>a) Por LACP do host</li>
-<li>b) Por STP</li>
-<li>c) Por pinning (dinâmico ou estático por pin group)</li>
-<li>d) Por ECMP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Por LACP do host</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Por STP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Por pinning (dinâmico ou estático por pin group)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Por ECMP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Por pinning (dinâmico ou estático por pin group)</p>
-<p>Cada vNIC é pinado a um uplink. Com hard pinning, se o uplink cai, o vNIC não é re-pinado e fica down.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Cada vNIC é pinado a um uplink. Com hard pinning, se o uplink cai, o vNIC não é re-pinado e fica down.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -166,5 +169,6 @@ QoS no UCS (PDF)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

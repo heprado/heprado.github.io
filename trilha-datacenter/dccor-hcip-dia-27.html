@@ -119,66 +119,71 @@ RDMA over Converged Ethernet (RoCE)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Sobre qual transporte o RoCEv2 roda?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Sobre qual transporte o RoCEv2 roda?</p>
 <ul class="quiz-opcoes">
-<li>a) Ethernet L2 puro</li>
-<li>b) UDP/IP (porta 4791), sendo roteável</li>
-<li>c) TCP</li>
-<li>d) InfiniBand nativo</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ethernet L2 puro</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> UDP/IP (porta 4791), sendo roteável</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> TCP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> InfiniBand nativo</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> UDP/IP (porta 4791), sendo roteável</p>
-<p>O RoCEv2 encapsula o transporte RDMA em UDP/IP, por isso atravessa L3. O RoCEv1 era só L2.</p>
-</details>
-<p><strong>2.</strong> O que o PFC (802.1Qbb) faz?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O RoCEv2 encapsula o transporte RDMA em UDP/IP, por isso atravessa L3. O RoCEv1 era só L2.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que o PFC (802.1Qbb) faz?</p>
 <ul class="quiz-opcoes">
-<li>a) Pausa o enlace inteiro</li>
-<li>b) Pausa apenas uma classe de prioridade</li>
-<li>c) Marca pacotes com ECN</li>
-<li>d) Faz o balanceamento de carga</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pausa o enlace inteiro</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Pausa apenas uma classe de prioridade</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Marca pacotes com ECN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Faz o balanceamento de carga</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Pausa apenas uma classe de prioridade</p>
-<p>O PFC pausa por classe, mantendo lossless só o tráfego que precisa (RoCE) sem travar o resto.</p>
-</details>
-<p><strong>3.</strong> Qual é o papel do ECN no DCQCN?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O PFC pausa por classe, mantendo lossless só o tráfego que precisa (RoCE) sem travar o resto.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é o papel do ECN no DCQCN?</p>
 <ul class="quiz-opcoes">
-<li>a) Pausar a porta</li>
-<li>b) Descartar pacotes antes do buffer encher</li>
-<li>c) Marcar pacotes sob congestionamento, para o receptor avisar o emissor (CNP) reduzir a taxa</li>
-<li>d) Criptografar o tráfego</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pausar a porta</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Descartar pacotes antes do buffer encher</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Marcar pacotes sob congestionamento, para o receptor avisar o emissor (CNP) reduzir a taxa</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Criptografar o tráfego</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Marcar pacotes sob congestionamento, para o receptor avisar o emissor (CNP) reduzir a taxa</p>
-<p>O ECN reage antes do PFC: o emissor desacelera e o PFC fica como última linha de defesa.</p>
-</details>
-<p><strong>4.</strong> Qual destes não é uma das 5 características essenciais do NIST SP 800-145?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O ECN reage antes do PFC: o emissor desacelera e o PFC fica como última linha de defesa.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> Qual destes não é uma das 5 características essenciais do NIST SP 800-145?</p>
 <ul class="quiz-opcoes">
-<li>a) Alta disponibilidade garantida por SLA</li>
-<li>b) On-demand self-service</li>
-<li>c) Rapid elasticity</li>
-<li>d) Measured service</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Alta disponibilidade garantida por SLA</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> On-demand self-service</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Rapid elasticity</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Measured service</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Alta disponibilidade garantida por SLA</p>
-<p>As 5 características são: on-demand self-service, broad network access, resource pooling, rapid elasticity e measured service.</p>
-</details>
-<p><strong>5.</strong> Em RoCEv2, para que serve o PFC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">As 5 características são: on-demand self-service, broad network access, resource pooling, rapid elasticity e measured service.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>5.</strong> Em RoCEv2, para que serve o PFC?</p>
 <ul class="quiz-opcoes">
-<li>a) Criptografar o tráfego RDMA</li>
-<li>b) Pausar só a prioridade congestionada (802.1p) para evitar descarte, sem parar as outras classes</li>
-<li>c) Balancear ECMP</li>
-<li>d) Comprimir os quadros</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Criptografar o tráfego RDMA</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Pausar só a prioridade congestionada (802.1p) para evitar descarte, sem parar as outras classes</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Balancear ECMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Comprimir os quadros</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Pausar só a prioridade congestionada (802.1p) para evitar descarte, sem parar as outras classes</p>
-<p>O PFC (802.1Qbb) pausa por classe de prioridade. O RDMA sofre muito com perda, então a fila dele fica sem descarte enquanto as outras classes seguem normais.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O PFC (802.1Qbb) pausa por classe de prioridade. O RDMA sofre muito com perda, então a fila dele fica sem descarte enquanto as outras classes seguem normais.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -206,5 +211,6 @@ RDMA over Converged Ethernet (RoCE)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

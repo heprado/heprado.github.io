@@ -85,30 +85,32 @@ On-Demand Library</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual RPC do gNMI é usado para telemetria contínua?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual RPC do gNMI é usado para telemetria contínua?</p>
 <ul class="quiz-opcoes">
-<li>a) Subscribe</li>
-<li>b) Capabilities</li>
-<li>c) Get</li>
-<li>d) Set</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Subscribe</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Capabilities</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Get</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Set</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Subscribe</p>
-<p>O Subscribe em modo STREAM entrega dados continuamente (sample ou on-change).</p>
-</details>
-<p><strong>2.</strong> Qual state do Ansible remove do device a configuração não declarada daquele recurso?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O Subscribe em modo STREAM entrega dados continuamente (sample ou on-change).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual state do Ansible remove do device a configuração não declarada daquele recurso?</p>
 <ul class="quiz-opcoes">
-<li>a) gathered</li>
-<li>b) merged</li>
-<li>c) replaced</li>
-<li>d) overridden</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> gathered</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> merged</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> replaced</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> overridden</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> overridden</p>
-<p>overridden faz o recurso ficar exatamente igual ao declarado.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">overridden faz o recurso ficar exatamente igual ao declarado.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -136,5 +138,6 @@ On-Demand Library</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

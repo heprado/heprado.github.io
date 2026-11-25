@@ -103,54 +103,58 @@ MDS Interop Guide (domain ID preferred vs static)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é o formato do FCID?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é o formato do FCID?</p>
 <ul class="quiz-opcoes">
-<li>a) 32 bits como IPv4</li>
-<li>b) 48 bits como um MAC</li>
-<li>c) 24 bits: domain, area e port (8 bits cada)</li>
-<li>d) 64 bits como o WWN</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 32 bits como IPv4</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 48 bits como um MAC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 24 bits: domain, area e port (8 bits cada)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 64 bits como o WWN</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> 24 bits: domain, area e port (8 bits cada)</p>
-<p>O FCID tem 24 bits: Domain ID (switch), Area e Port.</p>
-</details>
-<p><strong>2.</strong> Qual login registra o N_Port no fabric e obtém o FCID?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O FCID tem 24 bits: Domain ID (switch), Area e Port.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Qual login registra o N_Port no fabric e obtém o FCID?</p>
 <ul class="quiz-opcoes">
-<li>a) FLOGI</li>
-<li>b) PRLI</li>
-<li>c) FDISC</li>
-<li>d) PLOGI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> FLOGI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> PRLI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> FDISC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> PLOGI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> FLOGI</p>
-<p>FLOGI é o login no fabric. PLOGI é entre portas (initiator e target), e PRLI estabelece o processo (FCP).</p>
-</details>
-<p><strong>3.</strong> Com domain ID 'static', o que acontece se o principal switch não conceder o ID pedido?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">FLOGI é o login no fabric. PLOGI é entre portas (initiator e target), e PRLI estabelece o processo (FCP).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Com domain ID 'static', o que acontece se o principal switch não conceder o ID pedido?</p>
 <ul class="quiz-opcoes">
-<li>a) O switch aceita outro ID</li>
-<li>b) O switch não entra no fabric</li>
-<li>c) O fabric reinicia</li>
-<li>d) O ID vira 0</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O switch aceita outro ID</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O switch não entra no fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O fabric reinicia</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O ID vira 0</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O switch não entra no fabric</p>
-<p>Com static, o switch só entra com o ID pedido. Com preferred, ele aceita outro ID se for preciso.</p>
-</details>
-<p><strong>4.</strong> O que é uma porta TE no MDS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com static, o switch só entra com o ID pedido. Com preferred, ele aceita outro ID se for preciso.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> O que é uma porta TE no MDS?</p>
 <ul class="quiz-opcoes">
-<li>a) Um E_Port com trunking que carrega várias VSANs (EISL)</li>
-<li>b) Uma porta de gerência</li>
-<li>c) Uma porta FCoE</li>
-<li>d) Uma porta de host</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um E_Port com trunking que carrega várias VSANs (EISL)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Uma porta de gerência</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Uma porta FCoE</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Uma porta de host</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Um E_Port com trunking que carrega várias VSANs (EISL)</p>
-<p>TE (Trunking E_Port) transporta várias VSANs pelo mesmo ISL com o cabeçalho EISL.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">TE (Trunking E_Port) transporta várias VSANs pelo mesmo ISL com o cabeçalho EISL.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -178,5 +182,6 @@ MDS Interop Guide (domain ID preferred vs static)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

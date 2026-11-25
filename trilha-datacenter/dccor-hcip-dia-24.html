@@ -101,42 +101,45 @@ Platform Emulator (downloads)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual backup do UCSM é um snapshot binário para disaster recovery e não pode ser importado?</p>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>1.</strong> Qual backup do UCSM é um snapshot binário para disaster recovery e não pode ser importado?</p>
 <ul class="quiz-opcoes">
-<li>a) Logical configuration</li>
-<li>b) System configuration</li>
-<li>c) All configuration</li>
-<li>d) Full state</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Logical configuration</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> System configuration</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> All configuration</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Full state</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Full state</p>
-<p>O full state é binário, serve para restaurar o sistema inteiro e exige a mesma versão de software.</p>
-</details>
-<p><strong>2.</strong> O que o backup 'all configuration' contém?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O full state é binário, serve para restaurar o sistema inteiro e exige a mesma versão de software.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> O que o backup 'all configuration' contém?</p>
 <ul class="quiz-opcoes">
-<li>a) As configurações de sistema e lógicas, em XML importável</li>
-<li>b) A imagem do firmware</li>
-<li>c) Os logs</li>
-<li>d) Só os usuários</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> As configurações de sistema e lógicas, em XML importável</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> A imagem do firmware</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Os logs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só os usuários</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> As configurações de sistema e lógicas, em XML importável</p>
-<p>O all configuration junta system e logical em XML e pode ser importado (merge ou replace).</p>
-</details>
-<p><strong>3.</strong> Como o firmware dos componentes de um servidor é aplicado no UCSM?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O all configuration junta system e logical em XML e pode ser importado (merge ou replace).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Como o firmware dos componentes de um servidor é aplicado no UCSM?</p>
 <ul class="quiz-opcoes">
-<li>a) Manualmente em cada blade</li>
-<li>b) Via host firmware package referenciado no service profile</li>
-<li>c) Pelo CIMC standalone</li>
-<li>d) Por PXE</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Manualmente em cada blade</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Via host firmware package referenciado no service profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Pelo CIMC standalone</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Por PXE</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Via host firmware package referenciado no service profile</p>
-<p>O host firmware package define as versões de BIOS, adaptador etc., e o profile as aplica no servidor associado.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O host firmware package define as versões de BIOS, adaptador etc., e o profile as aplica no servidor associado.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -164,5 +167,6 @@ Platform Emulator (downloads)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

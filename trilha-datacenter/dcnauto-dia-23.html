@@ -79,30 +79,32 @@
 <p>Corrija e revise os erros por domínio.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Em qual datastore do NETCONF as edições ficam antes do commit?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Em qual datastore do NETCONF as edições ficam antes do commit?</p>
 <ul class="quiz-opcoes">
-<li>a) candidate</li>
-<li>b) intended</li>
-<li>c) running</li>
-<li>d) startup</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> candidate</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> intended</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> running</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> startup</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> candidate</p>
-<p>O candidate recebe os edit-config, e o commit os promove para o running.</p>
-</details>
-<p><strong>2.</strong> Qual princípio de GitOps implica detectar e corrigir drift automaticamente?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O candidate recebe os edit-config, e o commit os promove para o running.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> Qual princípio de GitOps implica detectar e corrigir drift automaticamente?</p>
 <ul class="quiz-opcoes">
-<li>a) Declarativo</li>
-<li>b) Versionado</li>
-<li>c) Reconciliado continuamente</li>
-<li>d) Imutável</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Declarativo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Versionado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Reconciliado continuamente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Imutável</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Reconciliado continuamente</p>
-<p>Os agentes comparam o estado real com o desejado o tempo todo e corrigem as diferenças.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os agentes comparam o estado real com o desejado o tempo todo e corrigem as diferenças.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -130,5 +132,6 @@
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

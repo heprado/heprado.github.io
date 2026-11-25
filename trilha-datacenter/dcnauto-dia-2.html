@@ -101,42 +101,45 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual destes não é um formato de mensagem do NX-API CLI?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual destes não é um formato de mensagem do NX-API CLI?</p>
 <ul class="quiz-opcoes">
-<li>a) JSON</li>
-<li>b) XML</li>
-<li>c) YAML</li>
-<li>d) JSON-RPC</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> JSON</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> XML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> YAML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> JSON-RPC</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> YAML</p>
-<p>O NX-API CLI aceita JSON-RPC, JSON e XML.</p>
-</details>
-<p><strong>2.</strong> No NX-API REST (DME), onde se autentica para obter o token de sessão?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NX-API CLI aceita JSON-RPC, JSON e XML.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> No NX-API REST (DME), onde se autentica para obter o token de sessão?</p>
 <ul class="quiz-opcoes">
-<li>a) /restconf/data</li>
-<li>b) /api/v1/token</li>
-<li>c) /api/aaaLogin.json</li>
-<li>d) /ins</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> /restconf/data</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> /api/v1/token</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> /api/aaaLogin.json</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> /ins</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> /api/aaaLogin.json</p>
-<p>O aaaLogin devolve o token usado como cookie nas chamadas seguintes. /ins é o endpoint do NX-API CLI.</p>
-</details>
-<p><strong>3.</strong> O que diferencia o NX-API REST do NX-API CLI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O aaaLogin devolve o token usado como cookie nas chamadas seguintes. /ins é o endpoint do NX-API CLI.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> O que diferencia o NX-API REST do NX-API CLI?</p>
 <ul class="quiz-opcoes">
-<li>a) O REST manipula objetos do modelo DME; o CLI envia comandos de CLI pela API</li>
-<li>b) O REST só faz show</li>
-<li>c) O CLI usa NETCONF</li>
-<li>d) Nada</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O REST manipula objetos do modelo DME; o CLI envia comandos de CLI pela API</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O REST só faz show</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O CLI usa NETCONF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nada</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O REST manipula objetos do modelo DME; o CLI envia comandos de CLI pela API</p>
-<p>O REST/DME trabalha com objetos (por exemplo, sys/intf), o que facilita a idempotência. O CLI encapsula comandos.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O REST/DME trabalha com objetos (por exemplo, sys/intf), o que facilita a idempotência. O CLI encapsula comandos.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -164,5 +167,6 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

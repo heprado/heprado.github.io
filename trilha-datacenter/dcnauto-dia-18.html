@@ -81,30 +81,32 @@ repo.</p>
 <p>Refaça com ↻ Nova rodada as perguntas dos dias em que errou.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a ordem lógica de um pipeline de rede?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a ordem lógica de um pipeline de rede?</p>
 <ul class="quiz-opcoes">
-<li>a) Render → produção → lab</li>
-<li>b) Deploy em produção → lint → teste</li>
-<li>c) Lint → render → deploy no lab → validação (pyATS) → deploy em produção</li>
-<li>d) Teste → commit → lint</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Render → produção → lab</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Deploy em produção → lint → teste</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Lint → render → deploy no lab → validação (pyATS) → deploy em produção</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Teste → commit → lint</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Lint → render → deploy no lab → validação (pyATS) → deploy em produção</p>
-<p>O pipeline falha cedo e barato antes de tocar a produção.</p>
-</details>
-<p><strong>2.</strong> Onde fica o estado pretendido no pipeline das semanas 7–8?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O pipeline falha cedo e barato antes de tocar a produção.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Onde fica o estado pretendido no pipeline das semanas 7–8?</p>
 <ul class="quiz-opcoes">
-<li>a) No NetBox (source of truth) e no git</li>
-<li>b) No pyATS</li>
-<li>c) No coletor de telemetria</li>
-<li>d) No switch</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> No NetBox (source of truth) e no git</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> No pyATS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> No coletor de telemetria</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> No switch</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> No NetBox (source of truth) e no git</p>
-<p>O NetBox e o git definem o desejado. O switch é o estado real e a telemetria o observa.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NetBox e o git definem o desejado. O switch é o estado real e a telemetria o observa.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -132,5 +134,6 @@ repo.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

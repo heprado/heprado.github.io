@@ -129,66 +129,71 @@ What Is CloudFabric?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Nas access policies do ACI, qual objeto liga o domain (e o VLAN pool) às interfaces?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Nas access policies do ACI, qual objeto liga o domain (e o VLAN pool) às interfaces?</p>
 <ul class="quiz-opcoes">
-<li>a) Switch profile</li>
-<li>b) AAEP (Attachable Access Entity Profile)</li>
-<li>c) Interface profile</li>
-<li>d) Tenant</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Switch profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> AAEP (Attachable Access Entity Profile)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Interface profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Tenant</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> AAEP (Attachable Access Entity Profile)</p>
-<p>O AAEP referencia os domains, e o interface policy group referencia o AAEP. Com isso o ACI sabe quais VLANs são válidas em cada porta.</p>
-</details>
-<p><strong>2.</strong> Qual destes valores não pode ser alterado depois da inicialização do APIC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O AAEP referencia os domains, e o interface policy group referencia o AAEP. Com isso o ACI sabe quais VLANs são válidas em cada porta.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Qual destes valores não pode ser alterado depois da inicialização do APIC?</p>
 <ul class="quiz-opcoes">
-<li>a) TEP pool</li>
-<li>b) Senha do admin</li>
-<li>c) VLAN pool de um domain</li>
-<li>d) Nome do tenant</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> TEP pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Senha do admin</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VLAN pool de um domain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nome do tenant</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> TEP pool</p>
-<p>TEP pool, infra VLAN e o pool de GIPo são definidos no setup inicial e não podem mudar sem reconstruir o fabric.</p>
-</details>
-<p><strong>3.</strong> Como o leaf é descoberto inicialmente no ACI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">TEP pool, infra VLAN e o pool de GIPo são definidos no setup inicial e não podem mudar sem reconstruir o fabric.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Como o leaf é descoberto inicialmente no ACI?</p>
 <ul class="quiz-opcoes">
-<li>a) Por LLDP com o APIC e DHCP na infra VLAN (endereço do TEP pool)</li>
-<li>b) Por BGP</li>
-<li>c) Por CDP e TFTP</li>
-<li>d) Por cadastro manual do IP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Por LLDP com o APIC e DHCP na infra VLAN (endereço do TEP pool)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Por BGP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Por CDP e TFTP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Por cadastro manual do IP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Por LLDP com o APIC e DHCP na infra VLAN (endereço do TEP pool)</p>
-<p>O APIC anuncia a infra VLAN via LLDP, o leaf pede DHCP nela e recebe um endereço do TEP pool depois de ser registrado.</p>
-</details>
-<p><strong>4.</strong> Qual frase compara corretamente ACI e CloudFabric/NCE-Fabric?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O APIC anuncia a infra VLAN via LLDP, o leaf pede DHCP nela e recebe um endereço do TEP pool depois de ser registrado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> Qual frase compara corretamente ACI e CloudFabric/NCE-Fabric?</p>
 <ul class="quiz-opcoes">
-<li>a) Os dois usam OSPF como plano de controle do overlay</li>
-<li>b) O NCE-Fabric configura VXLAN com BGP EVPN padrão nos CE; o ACI usa protocolos internos próprios (IS-IS, COOP) dentro do fabric</li>
-<li>c) O ACI não usa VXLAN</li>
-<li>d) O NCE-Fabric só funciona com host overlay</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Os dois usam OSPF como plano de controle do overlay</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O NCE-Fabric configura VXLAN com BGP EVPN padrão nos CE; o ACI usa protocolos internos próprios (IS-IS, COOP) dentro do fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O ACI não usa VXLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O NCE-Fabric só funciona com host overlay</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O NCE-Fabric configura VXLAN com BGP EVPN padrão nos CE; o ACI usa protocolos internos próprios (IS-IS, COOP) dentro do fabric</p>
-<p>O ACI encapsula em VXLAN mas usa IS-IS e COOP internos, com política pelo APIC. O NCE-Fabric automatiza EVPN padrão, que você consegue ler e depurar com display bgp evpn.</p>
-</details>
-<p><strong>5.</strong> No cenário network overlay, onde fica o VTEP?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O ACI encapsula em VXLAN mas usa IS-IS e COOP internos, com política pelo APIC. O NCE-Fabric automatiza EVPN padrão, que você consegue ler e depurar com display bgp evpn.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>5.</strong> No cenário network overlay, onde fica o VTEP?</p>
 <ul class="quiz-opcoes">
-<li>a) No controlador</li>
-<li>b) No vSwitch do hypervisor</li>
-<li>c) Nos switches leaf físicos</li>
-<li>d) No firewall</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> No controlador</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> No vSwitch do hypervisor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Nos switches leaf físicos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> No firewall</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Nos switches leaf físicos</p>
-<p>Network overlay: os leafs físicos encapsulam e desencapsulam. No host overlay o VTEP fica no vSwitch e o fabric físico só vê IP.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Network overlay: os leafs físicos encapsulam e desencapsulam. No host overlay o VTEP fica no vSwitch e o fabric físico só vê IP.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -216,5 +221,6 @@ What Is CloudFabric?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

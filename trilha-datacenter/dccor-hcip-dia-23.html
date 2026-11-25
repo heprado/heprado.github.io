@@ -104,42 +104,45 @@ Redbook: Cisco MDS SAN (segurança)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Em qual protocolo o sistema de arquivos fica no servidor ou array de storage?</p>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>1.</strong> Em qual protocolo o sistema de arquivos fica no servidor ou array de storage?</p>
 <ul class="quiz-opcoes">
-<li>a) FCoE</li>
-<li>b) iSCSI</li>
-<li>c) Fibre Channel</li>
-<li>d) NFS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> FCoE</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> iSCSI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Fibre Channel</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> NFS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> NFS</p>
-<p>O NFS é de arquivo. iSCSI, FC e FCoE entregam blocos, e o cliente formata com o file system dele.</p>
-</details>
-<p><strong>2.</strong> O que o fabric binding valida?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NFS é de arquivo. iSCSI, FC e FCoE entregam blocos, e o cliente formata com o file system dele.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> O que o fabric binding valida?</p>
 <ul class="quiz-opcoes">
-<li>a) O sWWN (e domain) dos switches nos ISLs, por VSAN</li>
-<li>b) O MAC de gerência</li>
-<li>c) A senha do admin</li>
-<li>d) O pWWN dos hosts em cada porta</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O sWWN (e domain) dos switches nos ISLs, por VSAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O MAC de gerência</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> A senha do admin</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O pWWN dos hosts em cada porta</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O sWWN (e domain) dos switches nos ISLs, por VSAN</p>
-<p>O fabric binding restringe quais switches podem formar ISL em cada VSAN.</p>
-</details>
-<p><strong>3.</strong> O que o port security do MDS amarra?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O fabric binding restringe quais switches podem formar ISL em cada VSAN.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> O que o port security do MDS amarra?</p>
 <ul class="quiz-opcoes">
-<li>a) VLANs a portas</li>
-<li>b) Zonas a VSANs</li>
-<li>c) VSANs a switches</li>
-<li>d) WWNs de dispositivos a interfaces específicas</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> VLANs a portas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Zonas a VSANs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VSANs a switches</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> WWNs de dispositivos a interfaces específicas</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> WWNs de dispositivos a interfaces específicas</p>
-<p>O port security protege contra WWN spoofing ao fixar quais WWNs podem logar em cada porta.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O port security protege contra WWN spoofing ao fixar quais WWNs podem logar em cada porta.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -167,5 +170,6 @@ Redbook: Cisco MDS SAN (segurança)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

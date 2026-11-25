@@ -153,66 +153,71 @@ href="https://github.com/srl-labs/vrnetlab/tree/master/huawei/huawei_vrp">vrnetl
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> No NX-OS, qual role padrão permite apenas comandos de leitura (show)?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> No NX-OS, qual role padrão permite apenas comandos de leitura (show)?</p>
 <ul class="quiz-opcoes">
-<li>a) san-admin</li>
-<li>b) network-admin</li>
-<li>c) network-operator</li>
-<li>d) dev-ops</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> san-admin</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> network-admin</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> network-operator</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> dev-ops</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> network-operator</p>
-<p>network-operator é a role read-only. O NX-OS usa RBAC com roles, e não os privilege levels do IOS.</p>
-</details>
-<p><strong>2.</strong> Qual é o tipo de rollback padrão no NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">network-operator é a role read-only. O NX-OS usa RBAC com roles, e não os privilege levels do IOS.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é o tipo de rollback padrão no NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) stop-at-first-failure</li>
-<li>b) atomic</li>
-<li>c) verbose</li>
-<li>d) best-effort</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> stop-at-first-failure</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> atomic</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> verbose</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> best-effort</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> atomic</p>
-<p>Atomic é o padrão: o rollback só é aplicado se não ocorrer nenhum erro.</p>
-</details>
-<p><strong>3.</strong> Qual comando mostra o que vai mudar antes de executar um rollback?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Atomic é o padrão: o rollback só é aplicado se não ocorrer nenhum erro.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Qual comando mostra o que vai mudar antes de executar um rollback?</p>
 <ul class="quiz-opcoes">
-<li>a) show checkpoint summary</li>
-<li>b) show diff rollback-patch running-config checkpoint &lt;nome&gt;</li>
-<li>c) show rollback log exec</li>
-<li>d) show running-config diff</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> show checkpoint summary</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> show diff rollback-patch running-config checkpoint &lt;nome&gt;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> show rollback log exec</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> show running-config diff</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> show diff rollback-patch running-config checkpoint &lt;nome&gt;</p>
-<p>show diff rollback-patch compara o running-config com o checkpoint e mostra o patch que seria aplicado.</p>
-</details>
-<p><strong>4.</strong> No CloudEngine você digitou várias linhas em system-view e saiu sem rodar commit. O que acontece com a configuração?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">show diff rollback-patch compara o running-config com o checkpoint e mostra o patch que seria aplicado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> No CloudEngine você digitou várias linhas em system-view e saiu sem rodar commit. O que acontece com a configuração?</p>
 <ul class="quiz-opcoes">
-<li>a) Já está aplicada, o commit só grava na flash</li>
-<li>b) Fica como candidata e não é aplicada; o sistema pergunta se você quer fazer commit</li>
-<li>c) É aplicada e salva no startup automaticamente</li>
-<li>d) É descartada sem aviso</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Já está aplicada, o commit só grava na flash</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Fica como candidata e não é aplicada; o sistema pergunta se você quer fazer commit</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> É aplicada e salva no startup automaticamente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> É descartada sem aviso</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Fica como candidata e não é aplicada; o sistema pergunta se você quer fazer commit</p>
-<p>O CE usa configuração em duas etapas: o que você digita fica na candidata até o commit. É diferente do NX-OS, onde cada linha vale na hora (o checkpoint é que guarda um ponto de retorno).</p>
-</details>
-<p><strong>5.</strong> Qual recurso do CE equivale ao checkpoint + rollback do NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O CE usa configuração em duas etapas: o que você digita fica na candidata até o commit. É diferente do NX-OS, onde cada linha vale na hora (o checkpoint é que guarda um ponto de retorno).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>5.</strong> Qual recurso do CE equivale ao checkpoint + rollback do NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) undo de cada comando</li>
-<li>b) save + startup saved-configuration</li>
-<li>c) rollback configuration para um commit-id do histórico de commits</li>
-<li>d) reset saved-configuration</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> undo de cada comando</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> save + startup saved-configuration</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> rollback configuration para um commit-id do histórico de commits</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> reset saved-configuration</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> rollback configuration para um commit-id do histórico de commits</p>
-<p>Cada commit gera um ponto no histórico (<code>display configuration commit list</code>), e o rollback volta a configuração para um deles.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Cada commit gera um ponto no histórico (<code>display configuration commit list</code>), e o rollback volta a configuração para um deles.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -240,5 +245,6 @@ href="https://github.com/srl-labs/vrnetlab/tree/master/huawei/huawei_vrp">vrnetl
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

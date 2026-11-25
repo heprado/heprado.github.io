@@ -98,42 +98,45 @@ REST API</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é o papel do NetBox numa automação de rede?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é o papel do NetBox numa automação de rede?</p>
 <ul class="quiz-opcoes">
-<li>a) Coletor de telemetria</li>
-<li>b) Source of truth do estado pretendido (intended state)</li>
-<li>c) Controlador SDN</li>
-<li>d) Servidor TACACS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Coletor de telemetria</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Source of truth do estado pretendido (intended state)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Controlador SDN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Servidor TACACS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Source of truth do estado pretendido (intended state)</p>
-<p>O NetBox documenta o que a rede deve ser, e a automação gera as configs a partir dele.</p>
-</details>
-<p><strong>2.</strong> Como a API REST do NetBox autentica clientes?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NetBox documenta o que a rede deve ser, e a automação gera as configs a partir dele.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Como a API REST do NetBox autentica clientes?</p>
 <ul class="quiz-opcoes">
-<li>a) Com certificado SNMP</li>
-<li>b) Com SSH</li>
-<li>c) Sem autenticação</li>
-<li>d) Com token de API no cabeçalho Authorization</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Com certificado SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Com SSH</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Sem autenticação</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Com token de API no cabeçalho Authorization</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Com token de API no cabeçalho Authorization</p>
-<p>Os tokens são criados por usuário e enviados no cabeçalho HTTP Authorization.</p>
-</details>
-<p><strong>3.</strong> No pynetbox, em qual app ficam os devices?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os tokens são criados por usuário e enviados no cabeçalho HTTP Authorization.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> No pynetbox, em qual app ficam os devices?</p>
 <ul class="quiz-opcoes">
-<li>a) nb.ipam.devices</li>
-<li>b) nb.dcim.devices</li>
-<li>c) nb.circuits.devices</li>
-<li>d) nb.tenancy.devices</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> nb.ipam.devices</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> nb.dcim.devices</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> nb.circuits.devices</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> nb.tenancy.devices</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> nb.dcim.devices</p>
-<p>dcim (Data Center Infrastructure Management) contém sites, racks, devices e interfaces. ipam contém prefixos, IPs, VLANs e VRFs.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">dcim (Data Center Infrastructure Management) contém sites, racks, devices e interfaces. ipam contém prefixos, IPs, VLANs e VRFs.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -161,5 +164,6 @@ REST API</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

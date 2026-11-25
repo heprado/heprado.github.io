@@ -348,66 +348,71 @@ Matrix (que óptica cada Nexus aceita)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Um link 100GBASE-SR4 usa um conector MPO-12. Quantas fibras transportam sinal?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Um link 100GBASE-SR4 usa um conector MPO-12. Quantas fibras transportam sinal?</p>
 <ul class="quiz-opcoes">
-<li>a) 8 (4 Tx + 4 Rx)</li>
-<li>b) 12 (todas)</li>
-<li>c) 2 (um par, como no LC)</li>
-<li>d) 4 (uma por lane)</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 8 (4 Tx + 4 Rx)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 12 (todas)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 2 (um par, como no LC)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 4 (uma por lane)</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> 8 (4 Tx + 4 Rx)</p>
-<p>SR4 é óptica paralela: 4 lanes de 25G em cada sentido, uma fibra por lane, ou seja, 4 Tx + 4 Rx. As 4 fibras do meio do MPO-12 ficam sem uso.</p>
-</details>
-<p><strong>2.</strong> Um link 25G entre um switch e um servidor não sobe. As duas ópticas são SR, compatíveis, o Rx está normal e a fibra é nova. Qual é a causa mais provável?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">SR4 é óptica paralela: 4 lanes de 25G em cada sentido, uma fibra por lane, ou seja, 4 Tx + 4 Rx. As 4 fibras do meio do MPO-12 ficam sem uso.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Um link 25G entre um switch e um servidor não sobe. As duas ópticas são SR, compatíveis, o Rx está normal e a fibra é nova. Qual é a causa mais provável?</p>
 <ul class="quiz-opcoes">
-<li>a) MTU diferente nas duas pontas</li>
-<li>b) FEC diferente nas duas pontas (ex.: RS-FEC de um lado, sem FEC do outro)</li>
-<li>c) VLAN nativa diferente</li>
-<li>d) Spanning tree bloqueando a porta</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> MTU diferente nas duas pontas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> FEC diferente nas duas pontas (ex.: RS-FEC de um lado, sem FEC do outro)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VLAN nativa diferente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Spanning tree bloqueando a porta</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> FEC diferente nas duas pontas (ex.: RS-FEC de um lado, sem FEC do outro)</p>
-<p>A 25G o FEC faz parte da camada física: com modos diferentes o link nem sobe. MTU, VLAN e STP só aparecem depois que o link está up.</p>
-</details>
-<p><strong>3.</strong> Tx mínimo −2 dBm, sensibilidade −12 dBm, 2 km de SMF a 0,4 dB/km e 4 conectores de 0,5 dB. Qual é a margem do link?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A 25G o FEC faz parte da camada física: com modos diferentes o link nem sobe. MTU, VLAN e STP só aparecem depois que o link está up.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Tx mínimo −2 dBm, sensibilidade −12 dBm, 2 km de SMF a 0,4 dB/km e 4 conectores de 0,5 dB. Qual é a margem do link?</p>
 <ul class="quiz-opcoes">
-<li>a) 2,8 dB</li>
-<li>b) 10 dB</li>
-<li>c) 7,2 dB</li>
-<li>d) 8 dB</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 2,8 dB</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 10 dB</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 7,2 dB</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 8 dB</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> 7,2 dB</p>
-<p>Orçamento = −2 − (−12) = 10 dB. Perdas = 0,8 (fibra) + 2,0 (conectores) = 2,8 dB. Margem = 10 − 2,8 = 7,2 dB.</p>
-</details>
-<p><strong>4.</strong> Você precisa ligar a 100G dois switches em racks a 15 m de distância, sem patch panel. O que serve?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Orçamento = −2 − (−12) = 10 dB. Perdas = 0,8 (fibra) + 2,0 (conectores) = 2,8 dB. Margem = 10 − 2,8 = 7,2 dB.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>4.</strong> Você precisa ligar a 100G dois switches em racks a 15 m de distância, sem patch panel. O que serve?</p>
 <ul class="quiz-opcoes">
-<li>a) Cabo Cat6a</li>
-<li>b) Qualquer um: a 100G a distância não importa</li>
-<li>c) DAC passivo de 15 m</li>
-<li>d) AOC (ou óptica + fibra) de 15 m</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Cabo Cat6a</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Qualquer um: a 100G a distância não importa</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> DAC passivo de 15 m</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> AOC (ou óptica + fibra) de 15 m</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> AOC (ou óptica + fibra) de 15 m</p>
-<p>DAC passivo a 25G por lane alcança só ~3–5 m. Acima disso o caminho é AOC ou óptica com fibra.</p>
-</details>
-<p><strong>5.</strong> Um switch port-side exhaust é instalado num rack em que a frente dos equipamentos fica voltada para o corredor frio. O que acontece?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">DAC passivo a 25G por lane alcança só ~3–5 m. Acima disso o caminho é AOC ou óptica com fibra.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>5.</strong> Um switch port-side exhaust é instalado num rack em que a frente dos equipamentos fica voltada para o corredor frio. O que acontece?</p>
 <ul class="quiz-opcoes">
-<li>a) Ele aspira o ar quente do corredor quente e sopra no corredor frio, aquecendo a si e aos vizinhos</li>
-<li>b) Ele desliga as portas por segurança imediatamente</li>
-<li>c) Só a fonte esquenta, as portas não</li>
-<li>d) Nada: o airflow é só uma recomendação</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ele aspira o ar quente do corredor quente e sopra no corredor frio, aquecendo a si e aos vizinhos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Ele desliga as portas por segurança imediatamente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só a fonte esquenta, as portas não</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nada: o airflow é só uma recomendação</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Ele aspira o ar quente do corredor quente e sopra no corredor frio, aquecendo a si e aos vizinhos</p>
-<p>O sentido do airflow precisa casar com a orientação do equipamento no rack. Ao contrário, ele recircula ar quente. Fans e fontes têm o sentido marcado; não misture.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O sentido do airflow precisa casar com a orientação do equipamento no rack. Ao contrário, ele recircula ar quente. Fans e fontes têm o sentido marcado; não misture.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -434,5 +439,6 @@ Matrix (que óptica cada Nexus aceita)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

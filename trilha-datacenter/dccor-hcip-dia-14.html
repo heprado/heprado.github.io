@@ -114,66 +114,71 @@ ACI Design Guide</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Dois EPGs na mesma VRF (enforced) e sem contrato conseguem se comunicar?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Dois EPGs na mesma VRF (enforced) e sem contrato conseguem se comunicar?</p>
 <ul class="quiz-opcoes">
-<li>a) Sim, sempre</li>
-<li>b) Não: o ACI é allow-list, e sem contrato há deny implícito</li>
-<li>c) Só via L2</li>
-<li>d) Só se estiverem no mesmo BD</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Sim, sempre</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não: o ACI é allow-list, e sem contrato há deny implícito</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só via L2</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só se estiverem no mesmo BD</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Não: o ACI é allow-list, e sem contrato há deny implícito</p>
-<p>Entre EPGs, o tráfego depende de contrato. Dentro do mesmo EPG, a comunicação é permitida por padrão.</p>
-</details>
-<p><strong>2.</strong> O que o vzAny representa?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Entre EPGs, o tráfego depende de contrato. Dentro do mesmo EPG, a comunicação é permitida por padrão.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> O que o vzAny representa?</p>
 <ul class="quiz-opcoes">
-<li>a) Todos os BDs do fabric</li>
-<li>b) Todos os contratos</li>
-<li>c) Todos os tenants</li>
-<li>d) Todos os EPGs de uma VRF</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Todos os BDs do fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Todos os contratos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Todos os tenants</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Todos os EPGs de uma VRF</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Todos os EPGs de uma VRF</p>
-<p>vzAny é a coleção de todos os EPGs de uma VRF. Ele aplica um contrato a todos de uma vez e economiza TCAM.</p>
-</details>
-<p><strong>3.</strong> Por quais critérios um uSeg EPG classifica endpoints?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">vzAny é a coleção de todos os EPGs de uma VRF. Ele aplica um contrato a todos de uma vez e economiza TCAM.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Por quais critérios um uSeg EPG classifica endpoints?</p>
 <ul class="quiz-opcoes">
-<li>a) Atributos como IP, MAC ou atributos de VM (nome, SO...)</li>
-<li>b) Apenas a porta física</li>
-<li>c) Apenas a sub-rede do BD</li>
-<li>d) Apenas VLAN</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Atributos como IP, MAC ou atributos de VM (nome, SO...)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Apenas a porta física</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Apenas a sub-rede do BD</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Apenas VLAN</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Atributos como IP, MAC ou atributos de VM (nome, SO...)</p>
-<p>O uSeg EPG classifica por atributos de rede (IP, MAC) ou de VM. É a base da microsegmentação.</p>
-</details>
-<p><strong>4.</strong> Num contrato para o serviço web, qual EPG é o provider?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O uSeg EPG classifica por atributos de rede (IP, MAC) ou de VM. É a base da microsegmentação.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>4.</strong> Num contrato para o serviço web, qual EPG é o provider?</p>
 <ul class="quiz-opcoes">
-<li>a) O vzAny</li>
-<li>b) O EPG de gerência</li>
-<li>c) Os clientes que acessam o web</li>
-<li>d) Os servidores web que oferecem o serviço</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O vzAny</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O EPG de gerência</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Os clientes que acessam o web</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Os servidores web que oferecem o serviço</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Os servidores web que oferecem o serviço</p>
-<p>Quem oferece o serviço provê o contrato, e quem o acessa consome.</p>
-</details>
-<p><strong>5.</strong> No modelo lógico do NCE-Fabric, o que corresponde a um bridge domain do ACI (L2VNI + subnet)?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Quem oferece o serviço provê o contrato, e quem o acessa consome.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>5.</strong> No modelo lógico do NCE-Fabric, o que corresponde a um bridge domain do ACI (L2VNI + subnet)?</p>
 <ul class="quiz-opcoes">
-<li>a) VPC</li>
-<li>b) Tenant</li>
-<li>c) Logical router</li>
-<li>d) Logical switch</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> VPC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Tenant</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Logical router</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Logical switch</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Logical switch</p>
-<p>O logical switch é o domínio L2 (bridge domain + VNI). O logical router/VPC corresponde à VRF.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O logical switch é o domínio L2 (bridge domain + VNI). O logical router/VPC corresponde à VRF.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -201,5 +206,6 @@ ACI Design Guide</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

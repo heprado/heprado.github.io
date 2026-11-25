@@ -88,42 +88,45 @@ exame 350-601 DCCOR</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual comando indica se um upgrade de NX-OS pode ser feito via ISSU?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual comando indica se um upgrade de NX-OS pode ser feito via ISSU?</p>
 <ul class="quiz-opcoes">
-<li>a) show install all impact nxos bootflash:&lt;imagem&gt;</li>
-<li>b) show module</li>
-<li>c) show boot</li>
-<li>d) show version</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> show install all impact nxos bootflash:&lt;imagem&gt;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> show module</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> show boot</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> show version</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> show install all impact nxos bootflash:&lt;imagem&gt;</p>
-<p>A saída mostra o impacto por módulo e o tipo de upgrade (disruptivo ou não).</p>
-</details>
-<p><strong>2.</strong> Qual é o benefício principal do vzAny?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A saída mostra o impacto por módulo e o tipo de upgrade (disruptivo ou não).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é o benefício principal do vzAny?</p>
 <ul class="quiz-opcoes">
-<li>a) Aplicar um contrato a todos os EPGs da VRF de uma vez, economizando TCAM</li>
-<li>b) Eliminar os BDs</li>
-<li>c) Substituir o L3Out</li>
-<li>d) Criar tenants mais rápido</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Aplicar um contrato a todos os EPGs da VRF de uma vez, economizando TCAM</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Eliminar os BDs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Substituir o L3Out</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Criar tenants mais rápido</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Aplicar um contrato a todos os EPGs da VRF de uma vez, economizando TCAM</p>
-<p>Em vez de N×N contratos, um só vale para a VRF inteira.</p>
-</details>
-<p><strong>3.</strong> Qual é a melhor combinação para RoCEv2 sem perdas?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Em vez de N×N contratos, um só vale para a VRF inteira.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a melhor combinação para RoCEv2 sem perdas?</p>
 <ul class="quiz-opcoes">
-<li>a) Só PFC</li>
-<li>b) Só ECN</li>
-<li>c) ECN para reagir cedo e PFC como proteção contra perda</li>
-<li>d) LACP e STP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só PFC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Só ECN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> ECN para reagir cedo e PFC como proteção contra perda</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> LACP e STP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> ECN para reagir cedo e PFC como proteção contra perda</p>
-<p>O blueprint de AI/ML da Cisco recomenda usar ECN e PFC juntos.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O blueprint de AI/ML da Cisco recomenda usar ECN e PFC juntos.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -151,5 +154,6 @@ exame 350-601 DCCOR</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

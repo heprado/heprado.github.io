@@ -107,42 +107,45 @@ terminologia</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que a DPU do N9300 Smart Switch faz no caso de uso do Hypershield?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> O que a DPU do N9300 Smart Switch faz no caso de uso do Hypershield?</p>
 <ul class="quiz-opcoes">
-<li>a) Roteia BGP</li>
-<li>b) Aplica segmentação e firewall stateful L3/L4 em line rate no próprio switch</li>
-<li>c) Substitui o ASIC de switching</li>
-<li>d) Faz NAT de IPv6 só para gerência</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Roteia BGP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Aplica segmentação e firewall stateful L3/L4 em line rate no próprio switch</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Substitui o ASIC de switching</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Faz NAT de IPv6 só para gerência</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Aplica segmentação e firewall stateful L3/L4 em line rate no próprio switch</p>
-<p>A DPU AMD funciona como ponto de enforcement do Hypershield. O switching continua no Silicon One.</p>
-</details>
-<p><strong>2.</strong> Como os switches do Nexus Hyperfabric são operados?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A DPU AMD funciona como ponto de enforcement do Hypershield. O switching continua no Silicon One.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Como os switches do Nexus Hyperfabric são operados?</p>
 <ul class="quiz-opcoes">
-<li>a) Pela CLI do NX-OS</li>
-<li>b) Pela nuvem (portal e controlador cloud), sem CLI</li>
-<li>c) Só pelo APIC</li>
-<li>d) Pelo NDFC on-prem</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pela CLI do NX-OS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Pela nuvem (portal e controlador cloud), sem CLI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só pelo APIC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Pelo NDFC on-prem</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Pela nuvem (portal e controlador cloud), sem CLI</p>
-<p>O Hyperfabric é fabric-as-a-service: o bootstrap e a administração são feitos pelo serviço na nuvem.</p>
-</details>
-<p><strong>3.</strong> O que a ferramenta de design do Hyperfabric gera?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O Hyperfabric é fabric-as-a-service: o bootstrap e a administração são feitos pelo serviço na nuvem.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> O que a ferramenta de design do Hyperfabric gera?</p>
 <ul class="quiz-opcoes">
-<li>a) Um blueprint do fabric, o plano de cabeamento e a lista de materiais (BOM)</li>
-<li>b) Configs NX-OS em texto</li>
-<li>c) Playbooks Ansible</li>
-<li>d) Só um diagrama</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um blueprint do fabric, o plano de cabeamento e a lista de materiais (BOM)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Configs NX-OS em texto</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Playbooks Ansible</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só um diagrama</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Um blueprint do fabric, o plano de cabeamento e a lista de materiais (BOM)</p>
-<p>O design validado gera o blueprint, o cabling plan e a BOM, que guiam o onboarding.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O design validado gera o blueprint, o cabling plan e a BOM, que guiam o onboarding.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -170,5 +173,6 @@ terminologia</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

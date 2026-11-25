@@ -103,42 +103,45 @@ OpenConfig YANG no NX-OS</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Para cobrir mais recursos do NX-OS, qual tipo de modelo YANG a Cisco recomenda?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Para cobrir mais recursos do NX-OS, qual tipo de modelo YANG a Cisco recomenda?</p>
 <ul class="quiz-opcoes">
-<li>a) IETF</li>
-<li>b) Nativo do NX-OS (device YANG)</li>
-<li>c) MIB SNMP</li>
-<li>d) OpenConfig</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> IETF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Nativo do NX-OS (device YANG)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> MIB SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> OpenConfig</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Nativo do NX-OS (device YANG)</p>
-<p>Os modelos nativos cobrem quase todos os recursos. OpenConfig e IETF são mais portáveis, porém mais limitados.</p>
-</details>
-<p><strong>2.</strong> O que faz o comando 'pyang -f tree modulo.yang'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os modelos nativos cobrem quase todos os recursos. OpenConfig e IETF são mais portáveis, porém mais limitados.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> O que faz o comando 'pyang -f tree modulo.yang'?</p>
 <ul class="quiz-opcoes">
-<li>a) Envia o modelo ao switch</li>
-<li>b) Valida um XML</li>
-<li>c) Mostra a árvore de nós do módulo de forma legível</li>
-<li>d) Converte para JSON Schema</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Envia o modelo ao switch</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Valida um XML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Mostra a árvore de nós do módulo de forma legível</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Converte para JSON Schema</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Mostra a árvore de nós do módulo de forma legível</p>
-<p>O formato tree lista containers, lists, leafs, tipos e se são config (rw) ou estado (ro).</p>
-</details>
-<p><strong>3.</strong> Em YANG, qual nó representa várias entradas identificadas por uma chave?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O formato tree lista containers, lists, leafs, tipos e se são config (rw) ou estado (ro).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Em YANG, qual nó representa várias entradas identificadas por uma chave?</p>
 <ul class="quiz-opcoes">
-<li>a) list</li>
-<li>b) leaf-list</li>
-<li>c) container</li>
-<li>d) leaf</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> list</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> leaf-list</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> container</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> leaf</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> list</p>
-<p>list tem key e várias instâncias, por exemplo interfaces por nome. leaf-list é uma lista de valores simples.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">list tem key e várias instâncias, por exemplo interfaces por nome. leaf-list é uma lista de valores simples.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -166,5 +169,6 @@ OpenConfig YANG no NX-OS</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

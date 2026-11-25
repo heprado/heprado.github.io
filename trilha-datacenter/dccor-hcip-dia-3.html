@@ -142,90 +142,97 @@ What Is CSS (Cluster Switch System)?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual recurso de vPC faz um peer encaminhar pacotes enviados ao MAC de roteador do outro peer?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual recurso de vPC faz um peer encaminhar pacotes enviados ao MAC de roteador do outro peer?</p>
 <ul class="quiz-opcoes">
-<li>a) ip arp synchronize</li>
-<li>b) peer-switch</li>
-<li>c) peer-gateway</li>
-<li>d) auto-recovery</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> ip arp synchronize</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> peer-switch</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> peer-gateway</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> auto-recovery</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> peer-gateway</p>
-<p>peer-gateway deixa cada peer rotear quadros destinados ao MAC do outro, evitando que o tráfego atravesse o peer-link.</p>
-</details>
-<p><strong>2.</strong> Para que serve o peer-switch no vPC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">peer-gateway deixa cada peer rotear quadros destinados ao MAC do outro, evitando que o tráfego atravesse o peer-link.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> Para que serve o peer-switch no vPC?</p>
 <ul class="quiz-opcoes">
-<li>a) Eleger o peer primário</li>
-<li>b) Sincronizar a tabela ARP entre os peers</li>
-<li>c) Fazer os dois peers aparecerem como uma única root bridge do STP</li>
-<li>d) Recuperar as portas vPC quando os dois peers reiniciam</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Eleger o peer primário</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Sincronizar a tabela ARP entre os peers</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Fazer os dois peers aparecerem como uma única root bridge do STP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Recuperar as portas vPC quando os dois peers reiniciam</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Fazer os dois peers aparecerem como uma única root bridge do STP</p>
-<p>Com peer-switch, os dois peers usam o mesmo bridge ID e se apresentam como uma única root, o que evita reconvergência do STP numa falha.</p>
-</details>
-<p><strong>3.</strong> O peer-link cai, mas o peer-keepalive continua ativo. O que acontece?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com peer-switch, os dois peers usam o mesmo bridge ID e se apresentam como uma única root, o que evita reconvergência do STP numa falha.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> O peer-link cai, mas o peer-keepalive continua ativo. O que acontece?</p>
 <ul class="quiz-opcoes">
-<li>a) O primário suspende as portas vPC</li>
-<li>b) O secundário suspende as portas vPC e as SVIs</li>
-<li>c) Os dois peers suspendem todas as portas</li>
-<li>d) Os dois peers continuam encaminhando normalmente</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O primário suspende as portas vPC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O secundário suspende as portas vPC e as SVIs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Os dois peers suspendem todas as portas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Os dois peers continuam encaminhando normalmente</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O secundário suspende as portas vPC e as SVIs</p>
-<p>O keepalive confirma que o primário está vivo, então o secundário suspende as portas vPC para evitar dual-active.</p>
-</details>
-<p><strong>4.</strong> DAI e IP Source Guard validam o tráfego usando qual fonte de informação?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O keepalive confirma que o primário está vivo, então o secundário suspende as portas vPC para evitar dual-active.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> DAI e IP Source Guard validam o tráfego usando qual fonte de informação?</p>
 <ul class="quiz-opcoes">
-<li>a) Tabela de binding do DHCP snooping</li>
-<li>b) Tabela MAC</li>
-<li>c) Tabela de rotas</li>
-<li>d) Tabela ARP do switch</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Tabela de binding do DHCP snooping</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Tabela MAC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Tabela de rotas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Tabela ARP do switch</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Tabela de binding do DHCP snooping</p>
-<p>Os dois usam a binding table construída pelo DHCP snooping. Para hosts estáticos, usa-se binding manual ou ARP ACL.</p>
-</details>
-<p><strong>5.</strong> Qual é a diferença fundamental entre um stack (iStack/CSS) e um par M-LAG?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os dois usam a binding table construída pelo DHCP snooping. Para hosts estáticos, usa-se binding manual ou ARP ACL.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>5.</strong> Qual é a diferença fundamental entre um stack (iStack/CSS) e um par M-LAG?</p>
 <ul class="quiz-opcoes">
-<li>a) O M-LAG só funciona com 3 ou mais switches</li>
-<li>b) Não há diferença, são nomes comerciais</li>
-<li>c) O stack suporta LACP e o M-LAG não</li>
-<li>d) O stack tem um único plano de controle; o M-LAG mantém dois planos de controle independentes</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O M-LAG só funciona com 3 ou mais switches</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não há diferença, são nomes comerciais</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O stack suporta LACP e o M-LAG não</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O stack tem um único plano de controle; o M-LAG mantém dois planos de controle independentes</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> O stack tem um único plano de controle; o M-LAG mantém dois planos de controle independentes</p>
-<p>No stack os switches viram um só (um control plane). No M-LAG cada switch continua independente e eles só sincronizam o estado das interfaces M-LAG, o que permite upgrade e manutenção um de cada vez.</p>
-</details>
-<p><strong>6.</strong> Num par M-LAG, o peer-link cai mas o heartbeat do DFS group continua ok. O que o membro backup faz?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No stack os switches viram um só (um control plane). No M-LAG cada switch continua independente e eles só sincronizam o estado das interfaces M-LAG, o que permite upgrade e manutenção um de cada vez.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>6.</strong> Num par M-LAG, o peer-link cai mas o heartbeat do DFS group continua ok. O que o membro backup faz?</p>
 <ul class="quiz-opcoes">
-<li>a) Derruba suas interfaces M-LAG para evitar dual-active e loop</li>
-<li>b) Reinicia o switch</li>
-<li>c) Converte as interfaces M-LAG em portas de acesso comuns</li>
-<li>d) Assume como master e mantém tudo up</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Derruba suas interfaces M-LAG para evitar dual-active e loop</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Reinicia o switch</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Converte as interfaces M-LAG em portas de acesso comuns</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Assume como master e mantém tudo up</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Derruba suas interfaces M-LAG para evitar dual-active e loop</p>
-<p>Com o heartbeat ok, o backup sabe que o outro está vivo, então desliga suas portas M-LAG e o tráfego segue pelo master. É o mesmo comportamento do vPC secundário quando o peer-link cai.</p>
-</details>
-<p><strong>7.</strong> No M-LAG da Huawei, o que faz o papel do vPC peer-keepalive?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com o heartbeat ok, o backup sabe que o outro está vivo, então desliga suas portas M-LAG e o tráfego segue pelo master. É o mesmo comportamento do vPC secundário quando o peer-link cai.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>7.</strong> No M-LAG da Huawei, o que faz o papel do vPC peer-keepalive?</p>
 <ul class="quiz-opcoes">
-<li>a) O peer-link</li>
-<li>b) O heartbeat do DFS group (pelo source ip configurado)</li>
-<li>c) O LACP da Eth-Trunk do servidor</li>
-<li>d) O BFD do underlay</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O peer-link</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O heartbeat do DFS group (pelo source ip configurado)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O LACP da Eth-Trunk do servidor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O BFD do underlay</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O heartbeat do DFS group (pelo source ip configurado)</p>
-<p>O heartbeat do DFS group detecta se o outro membro está vivo por um caminho separado do peer-link. É o mesmo princípio do peer-keepalive do vPC.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O heartbeat do DFS group detecta se o outro membro está vivo por um caminho separado do peer-link. É o mesmo princípio do peer-keepalive do vPC.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -253,5 +260,6 @@ What Is CSS (Cluster Switch System)?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

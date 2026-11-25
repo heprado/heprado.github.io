@@ -82,42 +82,45 @@ original.</p>
 que errou.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual comando lista os dispositivos registrados no name server de toda a VSAN?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual comando lista os dispositivos registrados no name server de toda a VSAN?</p>
 <ul class="quiz-opcoes">
-<li>a) show fcdomain</li>
-<li>b) show flogi database</li>
-<li>c) show fcns database</li>
-<li>d) show zone active</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> show fcdomain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> show flogi database</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> show fcns database</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> show zone active</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> show fcns database</p>
-<p>show flogi database mostra só os logins locais do switch. O FCNS mostra o fabric inteiro.</p>
-</details>
-<p><strong>2.</strong> Qual comando ativa um zoneset?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">show flogi database mostra só os logins locais do switch. O FCNS mostra o fabric inteiro.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Qual comando ativa um zoneset?</p>
 <ul class="quiz-opcoes">
-<li>a) zoneset activate name &lt;nome&gt; vsan &lt;n&gt;</li>
-<li>b) zoneset enable</li>
-<li>c) zone apply</li>
-<li>d) zone commit</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> zoneset activate name &lt;nome&gt; vsan &lt;n&gt;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> zoneset enable</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> zone apply</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> zone commit</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> zoneset activate name &lt;nome&gt; vsan &lt;n&gt;</p>
-<p>zoneset activate distribui o zoneset ativo para o fabric. No enhanced zoning, ainda é preciso fazer o commit.</p>
-</details>
-<p><strong>3.</strong> Qual é a sequência correta de logins no Fibre Channel?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">zoneset activate distribui o zoneset ativo para o fabric. No enhanced zoning, ainda é preciso fazer o commit.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a sequência correta de logins no Fibre Channel?</p>
 <ul class="quiz-opcoes">
-<li>a) PLOGI → FLOGI → PRLI</li>
-<li>b) FLOGI → PLOGI → PRLI</li>
-<li>c) PRLI → FLOGI → PLOGI</li>
-<li>d) FLOGI → PRLI → PLOGI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> PLOGI → FLOGI → PRLI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> FLOGI → PLOGI → PRLI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> PRLI → FLOGI → PLOGI</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> FLOGI → PRLI → PLOGI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> FLOGI → PLOGI → PRLI</p>
-<p>Primeiro o login no fabric, depois o login porta a porta com o target, depois o processo FCP.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Primeiro o login no fabric, depois o login porta a porta com o target, depois o processo FCP.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -145,5 +148,6 @@ que errou.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

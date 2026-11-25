@@ -81,42 +81,45 @@ todos os domínios.</p>
 85%.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O peer-link cai. Qual peer vPC mantém as portas vPC ativas?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O peer-link cai. Qual peer vPC mantém as portas vPC ativas?</p>
 <ul class="quiz-opcoes">
-<li>a) O primário (operacional)</li>
-<li>b) Os dois</li>
-<li>c) Nenhum</li>
-<li>d) O secundário</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O primário (operacional)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Os dois</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Nenhum</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O secundário</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O primário (operacional)</p>
-<p>Se o keepalive confirmar que o primário está vivo, o secundário suspende as portas vPC.</p>
-</details>
-<p><strong>2.</strong> Qual é a sequência correta da cadeia de access policies do ACI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Se o keepalive confirmar que o primário está vivo, o secundário suspende as portas vPC.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a sequência correta da cadeia de access policies do ACI?</p>
 <ul class="quiz-opcoes">
-<li>a) AAEP → VLAN pool → domain</li>
-<li>b) VLAN pool → domain → AAEP → interface policy group</li>
-<li>c) Domain → tenant → AAEP</li>
-<li>d) Interface profile → VLAN pool → EPG</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> AAEP → VLAN pool → domain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> VLAN pool → domain → AAEP → interface policy group</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Domain → tenant → AAEP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Interface profile → VLAN pool → EPG</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> VLAN pool → domain → AAEP → interface policy group</p>
-<p>O pool entra no domain, o domain no AAEP e o AAEP no policy group, que é aplicado às portas pelos profiles.</p>
-</details>
-<p><strong>3.</strong> Qual feature do MDS é necessária para receber vários logins numa única porta F?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O pool entra no domain, o domain no AAEP e o AAEP no policy group, que é aplicado às portas pelos profiles.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual feature do MDS é necessária para receber vários logins numa única porta F?</p>
 <ul class="quiz-opcoes">
-<li>a) FSPF</li>
-<li>b) NPV</li>
-<li>c) NPIV</li>
-<li>d) CFS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> FSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> NPV</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> NPIV</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> CFS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> NPIV</p>
-<p>NPIV no core e NPV na borda.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">NPIV no core e NPV na borda.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -144,5 +147,6 @@ todos os domínios.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

@@ -86,42 +86,45 @@ exame 300-635 DCNAUTO</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual comando compara dois snapshots de estado no pyATS?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual comando compara dois snapshots de estado no pyATS?</p>
 <ul class="quiz-opcoes">
-<li>a) pyats diff</li>
-<li>b) pyats run job</li>
-<li>c) pyats validate</li>
-<li>d) pyats parse</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> pyats diff</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> pyats run job</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> pyats validate</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> pyats parse</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> pyats diff</p>
-<p>O diff mostra as diferenças entre as estruturas coletadas pelo learn.</p>
-</details>
-<p><strong>2.</strong> Qual ferramenta de linha de comando você usou para Get, Set e Subscribe via gNMI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O diff mostra as diferenças entre as estruturas coletadas pelo learn.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual ferramenta de linha de comando você usou para Get, Set e Subscribe via gNMI?</p>
 <ul class="quiz-opcoes">
-<li>a) curl</li>
-<li>b) pyang</li>
-<li>c) ncclient</li>
-<li>d) gnmic</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> curl</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> pyang</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> ncclient</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> gnmic</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> gnmic</p>
-<p>O gnmic é o cliente gNMI do projeto OpenConfig e também funciona como coletor.</p>
-</details>
-<p><strong>3.</strong> Qual é a função do Jinja2 no pipeline?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O gnmic é o cliente gNMI do projeto OpenConfig e também funciona como coletor.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a função do Jinja2 no pipeline?</p>
 <ul class="quiz-opcoes">
-<li>a) Aplicar a config</li>
-<li>b) Renderizar configurações a partir de variáveis (source of truth) e templates</li>
-<li>c) Validar o estado</li>
-<li>d) Coletar telemetria</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Aplicar a config</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Renderizar configurações a partir de variáveis (source of truth) e templates</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Validar o estado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Coletar telemetria</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Renderizar configurações a partir de variáveis (source of truth) e templates</p>
-<p>O Jinja2 gera o texto da config. Ansible, Terraform ou as APIs aplicam, e o pyATS valida.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O Jinja2 gera o texto da config. Ansible, Terraform ou as APIs aplicam, e o pyATS valida.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -148,5 +151,6 @@ exame 300-635 DCNAUTO</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

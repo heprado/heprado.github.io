@@ -82,342 +82,370 @@ vermelho/amarelo no blueprint.</p>
 dia 30.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é o tamanho do campo VNI no cabeçalho VXLAN?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é o tamanho do campo VNI no cabeçalho VXLAN?</p>
 <ul class="quiz-opcoes">
-<li>a) 12 bits</li>
-<li>b) 16 bits</li>
-<li>c) 24 bits</li>
-<li>d) 32 bits</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 12 bits</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 16 bits</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 24 bits</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 32 bits</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> 24 bits</p>
-<p>24 bits, cerca de 16 milhões de segmentos, contra os 4094 VLANs de 12 bits.</p>
-</details>
-<p><strong>2.</strong> Qual é a porta UDP de destino padrão (IANA) do VXLAN?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">24 bits, cerca de 16 milhões de segmentos, contra os 4094 VLANs de 12 bits.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a porta UDP de destino padrão (IANA) do VXLAN?</p>
 <ul class="quiz-opcoes">
-<li>a) 8472</li>
-<li>b) 4784</li>
-<li>c) 6081</li>
-<li>d) 4789</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 8472</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 4784</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 6081</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 4789</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> 4789</p>
-<p>4789 é a porta IANA. A 8472 é um padrão antigo do Linux e a 6081 é do Geneve.</p>
-</details>
-<p><strong>3.</strong> Quantos bytes o encapsulamento VXLAN acrescenta sobre IPv4, sem 802.1Q externo?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">4789 é a porta IANA. A 8472 é um padrão antigo do Linux e a 6081 é do Geneve.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Quantos bytes o encapsulamento VXLAN acrescenta sobre IPv4, sem 802.1Q externo?</p>
 <ul class="quiz-opcoes">
-<li>a) 50</li>
-<li>b) 54</li>
-<li>c) 8</li>
-<li>d) 36</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 50</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 54</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 8</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 36</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> 50</p>
-<p>14 (Ethernet externo) + 20 (IPv4) + 8 (UDP) + 8 (VXLAN) = 50 bytes. Com uma tag 802.1Q externa seriam 54.</p>
-</details>
-<p><strong>4.</strong> O que a rota EVPN tipo 3 (Inclusive Multicast Ethernet Tag) anuncia?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">14 (Ethernet externo) + 20 (IPv4) + 8 (UDP) + 8 (VXLAN) = 50 bytes. Com uma tag 802.1Q externa seriam 54.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> O que a rota EVPN tipo 3 (Inclusive Multicast Ethernet Tag) anuncia?</p>
 <ul class="quiz-opcoes">
-<li>a) Prefixo IP externo</li>
-<li>b) Que um VTEP participa de uma VNI, montando a lista de replicação de BUM</li>
-<li>c) Ethernet Segment para multihoming</li>
-<li>d) MAC/IP de um host</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Prefixo IP externo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Que um VTEP participa de uma VNI, montando a lista de replicação de BUM</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Ethernet Segment para multihoming</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> MAC/IP de um host</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Que um VTEP participa de uma VNI, montando a lista de replicação de BUM</p>
-<p>Com a tipo 3 cada VTEP diz em quais VNIs está, e os outros o colocam na lista de head-end replication.</p>
-</details>
-<p><strong>5.</strong> O que a rota EVPN tipo 5 carrega?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com a tipo 3 cada VTEP diz em quais VNIs está, e os outros o colocam na lista de head-end replication.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>5.</strong> O que a rota EVPN tipo 5 carrega?</p>
 <ul class="quiz-opcoes">
-<li>a) Estado do M-LAG</li>
-<li>b) MAC de host</li>
-<li>c) Prefixo IP (IP prefix route), usado para subnets e rotas externas</li>
-<li>d) Lista de VTEPs</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Estado do M-LAG</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> MAC de host</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Prefixo IP (IP prefix route), usado para subnets e rotas externas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Lista de VTEPs</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Prefixo IP (IP prefix route), usado para subnets e rotas externas</p>
-<p>A tipo 5 desacopla roteamento de MAC: anuncia prefixos, por exemplo o que o border leaf aprende de fora.</p>
-</details>
-<p><strong>6.</strong> O que uma rota EVPN tipo 2 pode carregar?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A tipo 5 desacopla roteamento de MAC: anuncia prefixos, por exemplo o que o border leaf aprende de fora.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>6.</strong> O que uma rota EVPN tipo 2 pode carregar?</p>
 <ul class="quiz-opcoes">
-<li>a) Só a rota default</li>
-<li>b) A topologia do underlay</li>
-<li>c) Só o IP do VTEP</li>
-<li>d) MAC e, opcionalmente, IP do host, com a L2VNI e (no IRB simétrico) a L3VNI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só a rota default</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> A topologia do underlay</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só o IP do VTEP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> MAC e, opcionalmente, IP do host, com a L2VNI e (no IRB simétrico) a L3VNI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> MAC e, opcionalmente, IP do host, com a L2VNI e (no IRB simétrico) a L3VNI</p>
-<p>A tipo 2 é MAC/IP Advertisement: MAC do host, opcionalmente o IP, e os rótulos de VNI (L2 e, com IRB simétrico, L3).</p>
-</details>
-<p><strong>7.</strong> Qual atributo decide se uma rota EVPN recebida é importada numa VNI ou VRF?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A tipo 2 é MAC/IP Advertisement: MAC do host, opcionalmente o IP, e os rótulos de VNI (L2 e, com IRB simétrico, L3).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>7.</strong> Qual atributo decide se uma rota EVPN recebida é importada numa VNI ou VRF?</p>
 <ul class="quiz-opcoes">
-<li>a) Route target</li>
-<li>b) Next hop</li>
-<li>c) Local preference</li>
-<li>d) Route distinguisher</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Route target</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Next hop</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Local preference</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Route distinguisher</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Route target</p>
-<p>O RT controla import e export. O RD só torna a rota única no BGP.</p>
-</details>
-<p><strong>8.</strong> No IRB simétrico, com qual VNI o pacote roteado entre duas subnets atravessa o fabric?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O RT controla import e export. O RD só torna a rota única no BGP.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>8.</strong> No IRB simétrico, com qual VNI o pacote roteado entre duas subnets atravessa o fabric?</p>
 <ul class="quiz-opcoes">
-<li>a) A L2VNI da subnet de destino</li>
-<li>b) A L3VNI da VRF/VPN instance</li>
-<li>c) Nenhuma, vai sem VXLAN</li>
-<li>d) A L2VNI da subnet de origem</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> A L2VNI da subnet de destino</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> A L3VNI da VRF/VPN instance</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Nenhuma, vai sem VXLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A L2VNI da subnet de origem</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> A L3VNI da VRF/VPN instance</p>
-<p>O leaf de entrada roteia e encapsula com a L3VNI; o de saída roteia de novo para a subnet do destino. Por isso os leafs não precisam ter todas as subnets.</p>
-</details>
-<p><strong>9.</strong> Qual é o requisito para o gateway anycast funcionar com hosts que migram entre leafs?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O leaf de entrada roteia e encapsula com a L3VNI; o de saída roteia de novo para a subnet do destino. Por isso os leafs não precisam ter todas as subnets.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>9.</strong> Qual é o requisito para o gateway anycast funcionar com hosts que migram entre leafs?</p>
 <ul class="quiz-opcoes">
-<li>a) Um VRRP entre todos os leafs</li>
-<li>b) IP diferente em cada leaf</li>
-<li>c) Mesmo IP e mesmo MAC de gateway em todos os leafs</li>
-<li>d) Só o mesmo IP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um VRRP entre todos os leafs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> IP diferente em cada leaf</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Mesmo IP e mesmo MAC de gateway em todos os leafs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só o mesmo IP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Mesmo IP e mesmo MAC de gateway em todos os leafs</p>
-<p>O host migra sem refazer ARP, então o gateway precisa ter o mesmo IP e o mesmo MAC em qualquer leaf (no CE, <code>mac-address</code> na Vbdif).</p>
-</details>
-<p><strong>10.</strong> Um host faz vMotion do leaf A para o leaf B. Como o fabric EVPN sabe que a rota nova de B é a válida?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O host migra sem refazer ARP, então o gateway precisa ter o mesmo IP e o mesmo MAC em qualquer leaf (no CE, <code>mac-address</code> na Vbdif).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>10.</strong> Um host faz vMotion do leaf A para o leaf B. Como o fabric EVPN sabe que a rota nova de B é a válida?</p>
 <ul class="quiz-opcoes">
-<li>a) Pelo tempo de chegada da rota</li>
-<li>b) O RR apaga a rota antiga por timer</li>
-<li>c) Pelo menor RD</li>
-<li>d) Pela extended community MAC Mobility com número de sequência maior</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Pelo tempo de chegada da rota</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O RR apaga a rota antiga por timer</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Pelo menor RD</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Pela extended community MAC Mobility com número de sequência maior</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Pela extended community MAC Mobility com número de sequência maior</p>
-<p>O leaf B anuncia a tipo 2 com sequência maior na MAC Mobility (RFC 7432), e todos passam a preferi-la.</p>
-</details>
-<p><strong>11.</strong> Qual é a vantagem da head-end replication sobre multicast no underlay para BUM?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O leaf B anuncia a tipo 2 com sequência maior na MAC Mobility (RFC 7432), e todos passam a preferi-la.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>11.</strong> Qual é a vantagem da head-end replication sobre multicast no underlay para BUM?</p>
 <ul class="quiz-opcoes">
-<li>a) Não exige PIM/multicast no underlay, ao custo de o VTEP de origem replicar uma cópia por destino</li>
-<li>b) Funciona sem BGP</li>
-<li>c) Elimina BUM</li>
-<li>d) Menos carga no VTEP de origem</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Não exige PIM/multicast no underlay, ao custo de o VTEP de origem replicar uma cópia por destino</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Funciona sem BGP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Elimina BUM</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Menos carga no VTEP de origem</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Não exige PIM/multicast no underlay, ao custo de o VTEP de origem replicar uma cópia por destino</p>
-<p>Com a peer-list (aprendida pelas tipo 3), o VTEP manda uma cópia unicast para cada vizinho. Simplifica o underlay e gasta mais na origem.</p>
-</details>
-<p><strong>12.</strong> Por que o RR de EVPN costuma ficar na spine?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com a peer-list (aprendida pelas tipo 3), o VTEP manda uma cópia unicast para cada vizinho. Simplifica o underlay e gasta mais na origem.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>12.</strong> Por que o RR de EVPN costuma ficar na spine?</p>
 <ul class="quiz-opcoes">
-<li>a) Porque a spine é mais rápida</li>
-<li>b) Para evitar o full mesh de iBGP entre todos os leafs, já que todo leaf já tem sessão com as spines</li>
-<li>c) Porque o leaf não suporta BGP</li>
-<li>d) Porque a tipo 5 exige</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Porque a spine é mais rápida</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Para evitar o full mesh de iBGP entre todos os leafs, já que todo leaf já tem sessão com as spines</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Porque o leaf não suporta BGP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Porque a tipo 5 exige</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Para evitar o full mesh de iBGP entre todos os leafs, já que todo leaf já tem sessão com as spines</p>
-<p>Com N leafs o full mesh daria N(N−1)/2 sessões. Com RR nas spines cada leaf só fala com elas.</p>
-</details>
-<p><strong>13.</strong> No M-LAG, qual componente detecta dual-active quando o peer-link falha?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com N leafs o full mesh daria N(N−1)/2 sessões. Com RR nas spines cada leaf só fala com elas.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>13.</strong> No M-LAG, qual componente detecta dual-active quando o peer-link falha?</p>
 <ul class="quiz-opcoes">
-<li>a) STP</li>
-<li>b) LACP do servidor</li>
-<li>c) Heartbeat do DFS group</li>
-<li>d) OSPF</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> STP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> LACP do servidor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Heartbeat do DFS group</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> OSPF</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Heartbeat do DFS group</p>
-<p>O heartbeat do DFS group usa um caminho separado para saber se o outro membro está vivo e decidir quem derruba as portas M-LAG.</p>
-</details>
-<p><strong>14.</strong> Num par M-LAG com VXLAN, como os outros VTEPs veem o par?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O heartbeat do DFS group usa um caminho separado para saber se o outro membro está vivo e decidir quem derruba as portas M-LAG.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>14.</strong> Num par M-LAG com VXLAN, como os outros VTEPs veem o par?</p>
 <ul class="quiz-opcoes">
-<li>a) Só o backup como VTEP</li>
-<li>b) Como hosts</li>
-<li>c) Dois VTEPs independentes</li>
-<li>d) Um único VTEP com IP compartilhado</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só o backup como VTEP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Como hosts</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Dois VTEPs independentes</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Um único VTEP com IP compartilhado</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Um único VTEP com IP compartilhado</p>
-<p>Os dois usam o mesmo IP de VTEP, como o anycast VTEP do vPC, e o underlay faz ECMP até eles.</p>
-</details>
-<p><strong>15.</strong> Qual é a principal desvantagem de um stack (iStack/CSS) no núcleo do DC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os dois usam o mesmo IP de VTEP, como o anycast VTEP do vPC, e o underlay faz ECMP até eles.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>15.</strong> Qual é a principal desvantagem de um stack (iStack/CSS) no núcleo do DC?</p>
 <ul class="quiz-opcoes">
-<li>a) Plano de controle único: falha de software ou upgrade afeta o conjunto todo</li>
-<li>b) Não suporta VXLAN</li>
-<li>c) Exige cabos de cobre</li>
-<li>d) Não suporta Eth-Trunk</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Plano de controle único: falha de software ou upgrade afeta o conjunto todo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não suporta VXLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Exige cabos de cobre</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Não suporta Eth-Trunk</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Plano de controle único: falha de software ou upgrade afeta o conjunto todo</p>
-<p>Ao virar um só lógico, os membros compartilham o destino do plano de controle. O M-LAG mantém dois independentes.</p>
-</details>
-<p><strong>16.</strong> No CloudEngine, o que é necessário para a configuração digitada entrar em vigor?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Ao virar um só lógico, os membros compartilham o destino do plano de controle. O M-LAG mantém dois independentes.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>16.</strong> No CloudEngine, o que é necessário para a configuração digitada entrar em vigor?</p>
 <ul class="quiz-opcoes">
-<li>a) save</li>
-<li>b) commit</li>
-<li>c) quit</li>
-<li>d) reboot</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> save</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> commit</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> quit</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> reboot</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> commit</p>
-<p>O CE usa configuração em duas etapas: a candidata só passa a valer com commit. O save grava a configuração para o próximo boot.</p>
-</details>
-<p><strong>17.</strong> Qual é a função do iMaster NCE-Fabric no CloudFabric?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O CE usa configuração em duas etapas: a candidata só passa a valer com commit. O save grava a configuração para o próximo boot.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>17.</strong> Qual é a função do iMaster NCE-Fabric no CloudFabric?</p>
 <ul class="quiz-opcoes">
-<li>a) Servidor de licenças</li>
-<li>b) Analisar fluxos e saúde do fabric</li>
-<li>c) Controlador SDN que provisiona e automatiza o fabric (ZTP, rede lógica, integração com nuvem/VMM)</li>
-<li>d) Firewall de borda</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Servidor de licenças</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Analisar fluxos e saúde do fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Controlador SDN que provisiona e automatiza o fabric (ZTP, rede lógica, integração com nuvem/VMM)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Firewall de borda</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Controlador SDN que provisiona e automatiza o fabric (ZTP, rede lógica, integração com nuvem/VMM)</p>
-<p>O NCE-Fabric provisiona (papel do APIC/NDFC). A análise é do NCE-FabricInsight.</p>
-</details>
-<p><strong>18.</strong> Qual papel de leaf conecta o fabric à WAN, à internet ou a outro DC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NCE-Fabric provisiona (papel do APIC/NDFC). A análise é do NCE-FabricInsight.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>18.</strong> Qual papel de leaf conecta o fabric à WAN, à internet ou a outro DC?</p>
 <ul class="quiz-opcoes">
-<li>a) Service leaf</li>
-<li>b) Spine</li>
-<li>c) Server leaf</li>
-<li>d) Border leaf</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Service leaf</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Spine</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Server leaf</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Border leaf</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Border leaf</p>
-<p>O border leaf é a saída do fabric. Normalmente aprende rotas externas e as anuncia como tipo 5.</p>
-</details>
-<p><strong>19.</strong> No host overlay, onde fica o VTEP?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O border leaf é a saída do fabric. Normalmente aprende rotas externas e as anuncia como tipo 5.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>19.</strong> No host overlay, onde fica o VTEP?</p>
 <ul class="quiz-opcoes">
-<li>a) No vSwitch do hypervisor</li>
-<li>b) Na spine</li>
-<li>c) No firewall</li>
-<li>d) No leaf físico</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> No vSwitch do hypervisor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Na spine</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> No firewall</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> No leaf físico</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> No vSwitch do hypervisor</p>
-<p>No host overlay o hypervisor encapsula e o fabric físico só transporta IP. No network overlay quem encapsula são os leafs.</p>
-</details>
-<p><strong>20.</strong> Qual opção descreve a telemetria Huawei no modo dial-out?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No host overlay o hypervisor encapsula e o fabric físico só transporta IP. No network overlay quem encapsula são os leafs.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>20.</strong> Qual opção descreve a telemetria Huawei no modo dial-out?</p>
 <ul class="quiz-opcoes">
-<li>a) O coletor faz polling SNMP a cada 5 minutos</li>
-<li>b) O CE envia os dados (por gRPC, por exemplo) para o destino configurado na subscription, em intervalos definidos</li>
-<li>c) O CE grava em syslog local</li>
-<li>d) O coletor abre SSH e roda display</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O coletor faz polling SNMP a cada 5 minutos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O CE envia os dados (por gRPC, por exemplo) para o destino configurado na subscription, em intervalos definidos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O CE grava em syslog local</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O coletor abre SSH e roda display</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O CE envia os dados (por gRPC, por exemplo) para o destino configurado na subscription, em intervalos definidos</p>
-<p>No dial-out o equipamento inicia a conexão e publica os sensor-paths para o destination-group, no intervalo da subscription.</p>
-</details>
-<p><strong>21.</strong> O NetStream da Huawei corresponde a qual tecnologia Cisco?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No dial-out o equipamento inicia a conexão e publica os sensor-paths para o destination-group, no intervalo da subscription.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>21.</strong> O NetStream da Huawei corresponde a qual tecnologia Cisco?</p>
 <ul class="quiz-opcoes">
-<li>a) NX-API</li>
-<li>b) SPAN</li>
-<li>c) NetFlow</li>
-<li>d) EEM</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> NX-API</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> SPAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> NetFlow</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> EEM</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> NetFlow</p>
-<p>Os dois exportam registros de fluxo (origem, destino, portas, bytes) para um coletor.</p>
-</details>
-<p><strong>22.</strong> Em qual transporte e porta o NETCONF roda por padrão?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os dois exportam registros de fluxo (origem, destino, portas, bytes) para um coletor.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>22.</strong> Em qual transporte e porta o NETCONF roda por padrão?</p>
 <ul class="quiz-opcoes">
-<li>a) TCP 179</li>
-<li>b) UDP 161</li>
-<li>c) HTTPS 443</li>
-<li>d) SSH 830</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> TCP 179</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> UDP 161</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> HTTPS 443</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> SSH 830</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> SSH 830</p>
-<p>O NETCONF é subsistema SSH na 830 (RFC 6242).</p>
-</details>
-<p><strong>23.</strong> Em RoCEv2, o que o ECN faz?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NETCONF é subsistema SSH na 830 (RFC 6242).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>23.</strong> Em RoCEv2, o que o ECN faz?</p>
 <ul class="quiz-opcoes">
-<li>a) Marca os pacotes no cabeçalho IP quando a fila passa do limiar; o receptor avisa o emissor (CNP), que reduz a taxa</li>
-<li>b) Pausa a porta inteira</li>
-<li>c) Prioriza o tráfego por VLAN</li>
-<li>d) Descarta o pacote quando a fila enche</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Marca os pacotes no cabeçalho IP quando a fila passa do limiar; o receptor avisa o emissor (CNP), que reduz a taxa</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Pausa a porta inteira</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Prioriza o tráfego por VLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Descarta o pacote quando a fila enche</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Marca os pacotes no cabeçalho IP quando a fila passa do limiar; o receptor avisa o emissor (CNP), que reduz a taxa</p>
-<p>É a base do DCQCN: marcação ECN, CNP de volta e redução de taxa no emissor, antes de chegar ao PFC.</p>
-</details>
-<p><strong>24.</strong> O PFC (802.1Qbb) pausa o tráfego com base em quê?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">É a base do DCQCN: marcação ECN, CNP de volta e redução de taxa no emissor, antes de chegar ao PFC.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>24.</strong> O PFC (802.1Qbb) pausa o tráfego com base em quê?</p>
 <ul class="quiz-opcoes">
-<li>a) Na VLAN</li>
-<li>b) Na classe de prioridade 802.1p (uma de 8)</li>
-<li>c) No IP de destino</li>
-<li>d) Na porta TCP</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Na VLAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Na classe de prioridade 802.1p (uma de 8)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> No IP de destino</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Na porta TCP</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Na classe de prioridade 802.1p (uma de 8)</p>
-<p>O PFC pausa só a prioridade congestionada; as outras classes continuam passando.</p>
-</details>
-<p><strong>25.</strong> Por que spine-leaf é a topologia padrão de DC?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O PFC pausa só a prioridade congestionada; as outras classes continuam passando.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>25.</strong> Por que spine-leaf é a topologia padrão de DC?</p>
 <ul class="quiz-opcoes">
-<li>a) Só funciona com Cisco</li>
-<li>b) Usa menos cabos que qualquer outra</li>
-<li>c) Qualquer leaf alcança qualquer outro em 2 saltos com ECMP entre as spines, com latência previsível e escala horizontal</li>
-<li>d) Dispensa roteamento</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só funciona com Cisco</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Usa menos cabos que qualquer outra</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Qualquer leaf alcança qualquer outro em 2 saltos com ECMP entre as spines, com latência previsível e escala horizontal</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Dispensa roteamento</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Qualquer leaf alcança qualquer outro em 2 saltos com ECMP entre as spines, com latência previsível e escala horizontal</p>
-<p>Leaf → spine → leaf sempre, com todos os caminhos de igual custo. Para crescer, você adiciona leafs (portas) ou spines (banda).</p>
-</details>
-<p><strong>26.</strong> Qual alcance típico do 100GBASE-SR4 em fibra OM4?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Leaf → spine → leaf sempre, com todos os caminhos de igual custo. Para crescer, você adiciona leafs (portas) ou spines (banda).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>26.</strong> Qual alcance típico do 100GBASE-SR4 em fibra OM4?</p>
 <ul class="quiz-opcoes">
-<li>a) 500 m</li>
-<li>b) 10 km</li>
-<li>c) 30 m</li>
-<li>d) 100 m</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 500 m</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 10 km</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 30 m</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 100 m</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> 100 m</p>
-<p>Cerca de 70 m em OM3 e 100 m em OM4. Para mais longe vai monomodo (DR 500 m, FR 2 km, LR4 10 km).</p>
-</details>
-<p><strong>27.</strong> O 400GBASE-DR4 usa qual combinação?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Cerca de 70 m em OM3 e 100 m em OM4. Para mais longe vai monomodo (DR 500 m, FR 2 km, LR4 10 km).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>27.</strong> O 400GBASE-DR4 usa qual combinação?</p>
 <ul class="quiz-opcoes">
-<li>a) SMF, 4 pares paralelos em MPO-12, 500 m, 100G PAM4 por lane</li>
-<li>b) Cobre twinax, 5 m</li>
-<li>c) SMF, LC duplex, 40 km</li>
-<li>d) MMF, LC duplex, 100 m</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> SMF, 4 pares paralelos em MPO-12, 500 m, 100G PAM4 por lane</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Cobre twinax, 5 m</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> SMF, LC duplex, 40 km</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> MMF, LC duplex, 100 m</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> SMF, 4 pares paralelos em MPO-12, 500 m, 100G PAM4 por lane</p>
-<p>DR4 = 4 lanes de 100G PAM4 em fibras paralelas monomodo (MPO-12), até 500 m. É comum com breakout para 4×100G DR.</p>
-</details>
-<p><strong>28.</strong> Com supressão de ARP habilitada no bridge domain, o que acontece com um ARP request para um host conhecido via rota tipo 2?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">DR4 = 4 lanes de 100G PAM4 em fibras paralelas monomodo (MPO-12), até 500 m. É comum com breakout para 4×100G DR.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>28.</strong> Com supressão de ARP habilitada no bridge domain, o que acontece com um ARP request para um host conhecido via rota tipo 2?</p>
 <ul class="quiz-opcoes">
-<li>a) É inundado para todos os VTEPs</li>
-<li>b) O leaf local responde em nome do host, sem inundar o fabric</li>
-<li>c) É descartado</li>
-<li>d) É enviado ao NCE-Fabric</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> É inundado para todos os VTEPs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O leaf local responde em nome do host, sem inundar o fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> É descartado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> É enviado ao NCE-Fabric</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O leaf local responde em nome do host, sem inundar o fabric</p>
-<p>O leaf já conhece o MAC/IP pela tipo 2 e responde localmente, reduzindo o BUM no fabric.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O leaf já conhece o MAC/IP pela tipo 2 e responde localmente, reduzindo o BUM no fabric.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -445,5 +473,6 @@ dia 30.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

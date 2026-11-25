@@ -91,42 +91,45 @@ On-Demand Library (gratuita com login)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Como fazer o tráfego BUM no VXLAN EVPN sem multicast no underlay?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Como fazer o tráfego BUM no VXLAN EVPN sem multicast no underlay?</p>
 <ul class="quiz-opcoes">
-<li>a) Com MSDP</li>
-<li>b) Com suppress-arp</li>
-<li>c) Com ingress replication, usando a lista de VTEPs das rotas tipo 3</li>
-<li>d) Com rota tipo 5</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Com MSDP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Com suppress-arp</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Com ingress replication, usando a lista de VTEPs das rotas tipo 3</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Com rota tipo 5</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Com ingress replication, usando a lista de VTEPs das rotas tipo 3</p>
-<p>Com ingress replication, o VTEP de origem envia uma cópia unicast para cada VTEP interessado.</p>
-</details>
-<p><strong>2.</strong> No ACI, qual configuração associa um EPG a uma VLAN numa porta física específica?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com ingress replication, o VTEP de origem envia uma cópia unicast para cada VTEP interessado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> No ACI, qual configuração associa um EPG a uma VLAN numa porta física específica?</p>
 <ul class="quiz-opcoes">
-<li>a) vzAny</li>
-<li>b) L3Out</li>
-<li>c) VMM domain</li>
-<li>d) Static path binding (static port)</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> vzAny</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> L3Out</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VMM domain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Static path binding (static port)</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Static path binding (static port)</p>
-<p>O static binding mapeia porta + VLAN encap ao EPG. Ele exige domain e AAEP coerentes.</p>
-</details>
-<p><strong>3.</strong> No UCS, qual objeto define VLANs, MTU e QoS de um vNIC de forma reutilizável?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O static binding mapeia porta + VLAN encap ao EPG. Ele exige domain e AAEP coerentes.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> No UCS, qual objeto define VLANs, MTU e QoS de um vNIC de forma reutilizável?</p>
 <ul class="quiz-opcoes">
-<li>a) vNIC template</li>
-<li>b) WWPN pool</li>
-<li>c) Server pool</li>
-<li>d) Boot policy</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> vNIC template</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> WWPN pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Server pool</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Boot policy</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> vNIC template</p>
-<p>O vNIC template padroniza os vNICs e pode ser updating para propagar mudanças.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O vNIC template padroniza os vNICs e pode ser updating para propagar mudanças.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -154,5 +157,6 @@ On-Demand Library (gratuita com login)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

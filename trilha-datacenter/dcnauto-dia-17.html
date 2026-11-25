@@ -94,42 +94,45 @@ cisco_n9kv</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a principal vantagem de aplicar a mudança primeiro num lab containerlab no pipeline?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a principal vantagem de aplicar a mudança primeiro num lab containerlab no pipeline?</p>
 <ul class="quiz-opcoes">
-<li>a) Validar a mudança automaticamente, sem risco para a produção</li>
-<li>b) Deixar a produção mais rápida</li>
-<li>c) Dispensar o git</li>
-<li>d) Licenças grátis</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Validar a mudança automaticamente, sem risco para a produção</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Deixar a produção mais rápida</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Dispensar o git</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Licenças grátis</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Validar a mudança automaticamente, sem risco para a produção</p>
-<p>O lab efêmero no CI pega erros de sintaxe e de lógica antes do deploy real.</p>
-</details>
-<p><strong>2.</strong> O que não dá para validar bem num N9Kv?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O lab efêmero no CI pega erros de sintaxe e de lógica antes do deploy real.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> O que não dá para validar bem num N9Kv?</p>
 <ul class="quiz-opcoes">
-<li>a) Sintaxe de configuração</li>
-<li>b) Adjacências de BGP/OSPF</li>
-<li>c) Desempenho e comportamento do ASIC (buffers, QoS/PFC em hardware)</li>
-<li>d) Chamadas de API</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Sintaxe de configuração</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Adjacências de BGP/OSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Desempenho e comportamento do ASIC (buffers, QoS/PFC em hardware)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Chamadas de API</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Desempenho e comportamento do ASIC (buffers, QoS/PFC em hardware)</p>
-<p>O N9Kv emula o control plane e boa parte das features, mas não o data plane de hardware.</p>
-</details>
-<p><strong>3.</strong> Qual é o ciclo de um lab efêmero no CI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O N9Kv emula o control plane e boa parte das features, mas não o data plane de hardware.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é o ciclo de um lab efêmero no CI?</p>
 <ul class="quiz-opcoes">
-<li>a) Aplicar em produção → testar no lab</li>
-<li>b) Criar → nunca destruir</li>
-<li>c) Subir o lab → aplicar a mudança → validar → destruir</li>
-<li>d) Só validar o YAML</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Aplicar em produção → testar no lab</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Criar → nunca destruir</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Subir o lab → aplicar a mudança → validar → destruir</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só validar o YAML</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Subir o lab → aplicar a mudança → validar → destruir</p>
-<p>Cada pipeline começa de um estado limpo e conhecido, o que gera resultados reprodutíveis.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Cada pipeline começa de um estado limpo e conhecido, o que gera resultados reprodutíveis.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -157,5 +160,6 @@ cisco_n9kv</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

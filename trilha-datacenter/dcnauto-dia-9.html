@@ -104,54 +104,58 @@ network automation – getting started</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a diferença entre os states 'replaced' e 'overridden' num resource module?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a diferença entre os states 'replaced' e 'overridden' num resource module?</p>
 <ul class="quiz-opcoes">
-<li>a) replaced apaga tudo</li>
-<li>b) São iguais</li>
-<li>c) replaced substitui só os itens declarados; overridden substitui o recurso inteiro e remove o que não foi declarado</li>
-<li>d) overridden só adiciona</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> replaced apaga tudo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> São iguais</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> replaced substitui só os itens declarados; overridden substitui o recurso inteiro e remove o que não foi declarado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> overridden só adiciona</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> replaced substitui só os itens declarados; overridden substitui o recurso inteiro e remove o que não foi declarado</p>
-<p>overridden é o mais destrutivo: o device fica idêntico ao declarado.</p>
-</details>
-<p><strong>2.</strong> O que fazem as opções '--check --diff' no ansible-playbook?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">overridden é o mais destrutivo: o device fica idêntico ao declarado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que fazem as opções '--check --diff' no ansible-playbook?</p>
 <ul class="quiz-opcoes">
-<li>a) Aplicam e mostram o log</li>
-<li>b) Fazem um dry-run mostrando as diferenças sem aplicar</li>
-<li>c) Só validam o YAML</li>
-<li>d) Rodam em paralelo</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Aplicam e mostram o log</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Fazem um dry-run mostrando as diferenças sem aplicar</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só validam o YAML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Rodam em paralelo</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Fazem um dry-run mostrando as diferenças sem aplicar</p>
-<p>O check mode simula, e o diff mostra o que mudaria.</p>
-</details>
-<p><strong>3.</strong> Como saber se um playbook é idempotente?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O check mode simula, e o diff mostra o que mudaria.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> Como saber se um playbook é idempotente?</p>
 <ul class="quiz-opcoes">
-<li>a) Ele não usa variáveis</li>
-<li>b) Ele usa nxos_command</li>
-<li>c) Ele roda rápido</li>
-<li>d) A segunda execução seguida reporta changed=0</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ele não usa variáveis</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Ele usa nxos_command</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Ele roda rápido</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A segunda execução seguida reporta changed=0</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> A segunda execução seguida reporta changed=0</p>
-<p>Idempotência significa que reaplicar o mesmo estado não gera mudanças.</p>
-</details>
-<p><strong>4.</strong> Quais connection plugins a coleção cisco.nxos usa?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Idempotência significa que reaplicar o mesmo estado não gera mudanças.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>4.</strong> Quais connection plugins a coleção cisco.nxos usa?</p>
 <ul class="quiz-opcoes">
-<li>a) local apenas</li>
-<li>b) ssh e winrm</li>
-<li>c) network_cli e httpapi (NX-API)</li>
-<li>d) netconf apenas</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> local apenas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> ssh e winrm</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> network_cli e httpapi (NX-API)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> netconf apenas</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> network_cli e httpapi (NX-API)</p>
-<p>A coleção suporta CLI via network_cli e NX-API via httpapi.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A coleção suporta CLI via network_cli e NX-API via httpapi.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -179,5 +183,6 @@ network automation – getting started</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

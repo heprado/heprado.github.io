@@ -99,42 +99,45 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a porta padrão do NETCONF sobre SSH?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a porta padrão do NETCONF sobre SSH?</p>
 <ul class="quiz-opcoes">
-<li>a) 830</li>
-<li>b) 443</li>
-<li>c) 57400</li>
-<li>d) 22</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 830</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 443</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 57400</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 22</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> 830</p>
-<p>A RFC 6242 define a porta 830 para NETCONF sobre SSH.</p>
-</details>
-<p><strong>2.</strong> Qual é a diferença entre get e get-config no NETCONF?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A RFC 6242 define a porta 830 para NETCONF sobre SSH.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a diferença entre get e get-config no NETCONF?</p>
 <ul class="quiz-opcoes">
-<li>a) get é só para logs</li>
-<li>b) get-config exige candidate</li>
-<li>c) Nenhuma</li>
-<li>d) get-config retorna só a configuração de um datastore; get retorna configuração e estado operacional</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> get é só para logs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> get-config exige candidate</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Nenhuma</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> get-config retorna só a configuração de um datastore; get retorna configuração e estado operacional</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> get-config retorna só a configuração de um datastore; get retorna configuração e estado operacional</p>
-<p>get-config recebe um source (running, candidate). get inclui os dados de estado.</p>
-</details>
-<p><strong>3.</strong> Qual capability é necessária para usar validate e commit?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">get-config recebe um source (running, candidate). get inclui os dados de estado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Qual capability é necessária para usar validate e commit?</p>
 <ul class="quiz-opcoes">
-<li>a) :candidate</li>
-<li>b) :startup</li>
-<li>c) :xpath</li>
-<li>d) :writable-running</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> :candidate</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> :startup</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> :xpath</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> :writable-running</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> :candidate</p>
-<p>Com :candidate, edita-se o datastore candidate e depois se faz commit para o running.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com :candidate, edita-se o datastore candidate e depois se faz commit para o running.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

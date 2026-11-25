@@ -152,90 +152,97 @@ Ethernet VPN (tipos de rota)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual tipo de rota EVPN anuncia o MAC (e opcionalmente o IP) de um host?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual tipo de rota EVPN anuncia o MAC (e opcionalmente o IP) de um host?</p>
 <ul class="quiz-opcoes">
-<li>a) Tipo 2</li>
-<li>b) Tipo 3</li>
-<li>c) Tipo 5</li>
-<li>d) Tipo 1</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Tipo 2</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Tipo 3</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Tipo 5</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Tipo 1</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Tipo 2</p>
-<p>A rota tipo 2 (MAC/IP Advertisement) anuncia MAC e IP de endpoints.</p>
-</details>
-<p><strong>2.</strong> Para que serve a rota EVPN tipo 3 (Inclusive Multicast Ethernet Tag)?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A rota tipo 2 (MAC/IP Advertisement) anuncia MAC e IP de endpoints.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Para que serve a rota EVPN tipo 3 (Inclusive Multicast Ethernet Tag)?</p>
 <ul class="quiz-opcoes">
-<li>a) Anunciar Ethernet Segments multihomed</li>
-<li>b) Sincronizar ARP</li>
-<li>c) Anunciar prefixos IP</li>
-<li>d) Descobrir VTEPs por VNI para replicar tráfego BUM</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Anunciar Ethernet Segments multihomed</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Sincronizar ARP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Anunciar prefixos IP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Descobrir VTEPs por VNI para replicar tráfego BUM</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Descobrir VTEPs por VNI para replicar tráfego BUM</p>
-<p>A tipo 3 monta a lista de VTEPs interessados em cada VNI, usada principalmente na ingress replication.</p>
-</details>
-<p><strong>3.</strong> Qual é a porta UDP padrão (IANA) do VXLAN?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A tipo 3 monta a lista de VTEPs interessados em cada VNI, usada principalmente na ingress replication.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Qual é a porta UDP padrão (IANA) do VXLAN?</p>
 <ul class="quiz-opcoes">
-<li>a) 4789</li>
-<li>b) 8472</li>
-<li>c) 4790</li>
-<li>d) 6081</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> 4789</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> 8472</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> 4790</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> 6081</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> 4789</p>
-<p>4789 é a porta IANA (RFC 7348). 8472 é o padrão antigo do Linux, e 6081 é a do Geneve.</p>
-</details>
-<p><strong>4.</strong> Num fabric EVPN típico da Cisco, qual papel a spine tem no BGP?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">4789 é a porta IANA (RFC 7348). 8472 é o padrão antigo do Linux, e 6081 é a do Geneve.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>4.</strong> Num fabric EVPN típico da Cisco, qual papel a spine tem no BGP?</p>
 <ul class="quiz-opcoes">
-<li>a) Cliente de route reflector</li>
-<li>b) Não participa do BGP</li>
-<li>c) VTEP de borda</li>
-<li>d) Route reflector para a AF l2vpn evpn</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Cliente de route reflector</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não participa do BGP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VTEP de borda</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Route reflector para a AF l2vpn evpn</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Route reflector para a AF l2vpn evpn</p>
-<p>A spine normalmente é RR do iBGP EVPN e só transporta o underlay. Ela não precisa ser VTEP.</p>
-</details>
-<p><strong>5.</strong> A sessão BGP EVPN entre o RR N9Kv e o leaf CE está Established e as rotas tipo 3 do CE chegam ao leaf Cisco, mas o túnel para essa VNI não sobe. Qual é a causa mais provável?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A spine normalmente é RR do iBGP EVPN e só transporta o underlay. Ela não precisa ser VTEP.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>5.</strong> A sessão BGP EVPN entre o RR N9Kv e o leaf CE está Established e as rotas tipo 3 do CE chegam ao leaf Cisco, mas o túnel para essa VNI não sobe. Qual é a causa mais provável?</p>
 <ul class="quiz-opcoes">
-<li>a) Route-target diferente: o NX-OS com RT auto (ASN:VNI) e o CE com outro valor</li>
-<li>b) Falta de <code>feature lacp</code></li>
-<li>c) MTU do management</li>
-<li>d) RD diferente nos dois lados</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Route-target diferente: o NX-OS com RT auto (ASN:VNI) e o CE com outro valor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Falta de <code>feature lacp</code></button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> MTU do management</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> RD diferente nos dois lados</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Route-target diferente: o NX-OS com RT auto (ASN:VNI) e o CE com outro valor</p>
-<p>A rota chega, mas só é importada se o RT casar. O RT auto do NX-OS é ASN:VNI, e o CE precisa do mesmo valor configurado à mão. O RD é local e não precisa casar.</p>
-</details>
-<p><strong>6.</strong> No CloudEngine, o que associa o domínio L2 do host à VNI?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A rota chega, mas só é importada se o RT casar. O RT auto do NX-OS é ASN:VNI, e o CE precisa do mesmo valor configurado à mão. O RD é local e não precisa casar.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>6.</strong> No CloudEngine, o que associa o domínio L2 do host à VNI?</p>
 <ul class="quiz-opcoes">
-<li>a) A VLAN, com <code>vlan 10</code> → <code>vxlan vni</code></li>
-<li>b) O bridge domain, com <code>vxlan vni</code> dentro dele; a VLAN só aparece como encapsulamento na sub-interface de acesso</li>
-<li>c) A interface Nve1 sozinha</li>
-<li>d) A VPN instance</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> A VLAN, com <code>vlan 10</code> → <code>vxlan vni</code></button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O bridge domain, com <code>vxlan vni</code> dentro dele; a VLAN só aparece como encapsulamento na sub-interface de acesso</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> A interface Nve1 sozinha</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A VPN instance</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O bridge domain, com <code>vxlan vni</code> dentro dele; a VLAN só aparece como encapsulamento na sub-interface de acesso</p>
-<p>O CE usa o modelo de bridge domain: <code>bridge-domain 10</code> → <code>vxlan vni 10010</code>. A porta do host entra no BD por uma sub-interface L2 com o dot1q da VLAN.</p>
-</details>
-<p><strong>7.</strong> Qual comando Huawei faz o papel do <code>show nve peers</code> do NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O CE usa o modelo de bridge domain: <code>bridge-domain 10</code> → <code>vxlan vni 10010</code>. A porta do host entra no BD por uma sub-interface L2 com o dot1q da VLAN.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>7.</strong> Qual comando Huawei faz o papel do <code>show nve peers</code> do NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) display mac-address</li>
-<li>b) display interface brief</li>
-<li>c) display vxlan tunnel</li>
-<li>d) display ip routing-table</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> display mac-address</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> display interface brief</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> display vxlan tunnel</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> display ip routing-table</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> display vxlan tunnel</p>
-<p><code>display vxlan tunnel</code> lista os túneis VXLAN com os VTEPs remotos, que é o que o <code>show nve peers</code> mostra no NX-OS.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao"><code>display vxlan tunnel</code> lista os túneis VXLAN com os VTEPs remotos, que é o que o <code>show nve peers</code> mostra no NX-OS.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -263,5 +270,6 @@ Ethernet VPN (tipos de rota)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

@@ -97,42 +97,45 @@ Context Protocol: especificação</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que é um prompt injection indireto numa automação com IA?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O que é um prompt injection indireto numa automação com IA?</p>
 <ul class="quiz-opcoes">
-<li>a) Instruções maliciosas embutidas em dados lidos pelo agente (por exemplo, na descrição de uma interface no NetBox)</li>
-<li>b) Uma falha de TLS</li>
-<li>c) Excesso de tokens</li>
-<li>d) O usuário digita um comando errado</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Instruções maliciosas embutidas em dados lidos pelo agente (por exemplo, na descrição de uma interface no NetBox)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Uma falha de TLS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Excesso de tokens</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O usuário digita um comando errado</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Instruções maliciosas embutidas em dados lidos pelo agente (por exemplo, na descrição de uma interface no NetBox)</p>
-<p>O modelo processa instruções e dados no mesmo contexto. Um dado envenenado pode desviar o agente.</p>
-</details>
-<p><strong>2.</strong> Qual é a mitigação principal para 'excessive agency'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O modelo processa instruções e dados no mesmo contexto. Um dado envenenado pode desviar o agente.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a mitigação principal para 'excessive agency'?</p>
 <ul class="quiz-opcoes">
-<li>a) Usar um modelo maior</li>
-<li>b) Desligar os logs</li>
-<li>c) Dar mais ferramentas ao agente</li>
-<li>d) Menor privilégio: ferramentas e permissões mínimas, read-only por padrão e aprovação humana para mudanças</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Usar um modelo maior</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Desligar os logs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Dar mais ferramentas ao agente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Menor privilégio: ferramentas e permissões mínimas, read-only por padrão e aprovação humana para mudanças</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Menor privilégio: ferramentas e permissões mínimas, read-only por padrão e aprovação humana para mudanças</p>
-<p>O OWASP recomenda limitar funcionalidade, permissões e autonomia ao mínimo necessário.</p>
-</details>
-<p><strong>3.</strong> Qual formato de mensagem o Model Context Protocol (MCP) usa?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O OWASP recomenda limitar funcionalidade, permissões e autonomia ao mínimo necessário.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> Qual formato de mensagem o Model Context Protocol (MCP) usa?</p>
 <ul class="quiz-opcoes">
-<li>a) gRPC</li>
-<li>b) SNMP</li>
-<li>c) SOAP</li>
-<li>d) JSON-RPC 2.0 entre host, client e server</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> gRPC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> SOAP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> JSON-RPC 2.0 entre host, client e server</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> JSON-RPC 2.0 entre host, client e server</p>
-<p>O MCP usa JSON-RPC 2.0. Os servers expõem tools, resources e prompts para as aplicações de LLM.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O MCP usa JSON-RPC 2.0. Os servers expõem tools, resources e prompts para as aplicações de LLM.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -160,5 +163,6 @@ Context Protocol: especificação</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

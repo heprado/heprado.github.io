@@ -34,5 +34,6 @@ ${nav}
             ${rodape()}
         </div>
         </div>
+        <script src="${raiz}trilha.js" defer></script>
     </body>
 </html>

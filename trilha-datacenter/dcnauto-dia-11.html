@@ -99,42 +99,45 @@ tutoriais de Terraform</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que faz o 'terraform plan'?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> O que faz o 'terraform plan'?</p>
 <ul class="quiz-opcoes">
-<li>a) Apaga o state</li>
-<li>b) Aplica as mudanças</li>
-<li>c) Mostra o que seria criado, alterado ou destruído, sem aplicar</li>
-<li>d) Baixa os providers</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Apaga o state</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Aplica as mudanças</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Mostra o que seria criado, alterado ou destruído, sem aplicar</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Baixa os providers</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Mostra o que seria criado, alterado ou destruído, sem aplicar</p>
-<p>O plan compara a config com o state e com a realidade e propõe as ações.</p>
-</details>
-<p><strong>2.</strong> Para que serve o 'terraform import'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O plan compara a config com o state e com a realidade e propõe as ações.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> Para que serve o 'terraform import'?</p>
 <ul class="quiz-opcoes">
-<li>a) Converter de Ansible</li>
-<li>b) Instalar providers</li>
-<li>c) Trazer um recurso existente (criado fora do Terraform) para o state</li>
-<li>d) Importar módulos</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Converter de Ansible</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Instalar providers</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Trazer um recurso existente (criado fora do Terraform) para o state</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Importar módulos</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Trazer um recurso existente (criado fora do Terraform) para o state</p>
-<p>O import associa um objeto real a um recurso declarado, para que o Terraform passe a gerenciá-lo.</p>
-</details>
-<p><strong>3.</strong> O que o state do Terraform guarda?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O import associa um objeto real a um recurso declarado, para que o Terraform passe a gerenciá-lo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> O que o state do Terraform guarda?</p>
 <ul class="quiz-opcoes">
-<li>a) Os logs</li>
-<li>b) O mapeamento entre os recursos declarados e os objetos reais, com seus atributos</li>
-<li>c) As senhas do provider</li>
-<li>d) O histórico do git</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Os logs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O mapeamento entre os recursos declarados e os objetos reais, com seus atributos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> As senhas do provider</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O histórico do git</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O mapeamento entre os recursos declarados e os objetos reais, com seus atributos</p>
-<p>O state é a memória do Terraform. Sem ele, o Terraform não sabe o que já gerencia.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O state é a memória do Terraform. Sem ele, o Terraform não sabe o que já gerencia.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ tutoriais de Terraform</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

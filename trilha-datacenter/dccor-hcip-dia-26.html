@@ -111,54 +111,58 @@ UCS PowerTool Core 3.0.6</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> No Intersight Managed Mode, qual objeto equivale ao service profile do UCSM?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> No Intersight Managed Mode, qual objeto equivale ao service profile do UCSM?</p>
 <ul class="quiz-opcoes">
-<li>a) Domain profile</li>
-<li>b) Server profile</li>
-<li>c) Chassis profile</li>
-<li>d) Policy bucket</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Domain profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Server profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Chassis profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Policy bucket</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Server profile</p>
-<p>O server profile carrega identidades e políticas do servidor. O domain profile configura os FIs, e o chassis profile configura o chassis.</p>
-</details>
-<p><strong>2.</strong> Qual é a diferença entre o Intersight Connected Virtual Appliance e o Private Virtual Appliance?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O server profile carrega identidades e políticas do servidor. O domain profile configura os FIs, e o chassis profile configura o chassis.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> Qual é a diferença entre o Intersight Connected Virtual Appliance e o Private Virtual Appliance?</p>
 <ul class="quiz-opcoes">
-<li>a) O CVA não gerencia UCS</li>
-<li>b) Não há diferença</li>
-<li>c) O CVA roda on-prem com conexão à nuvem da Cisco; o PVA roda on-prem sem conexão (air-gapped)</li>
-<li>d) O PVA é SaaS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O CVA não gerencia UCS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não há diferença</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O CVA roda on-prem com conexão à nuvem da Cisco; o PVA roda on-prem sem conexão (air-gapped)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O PVA é SaaS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> O CVA roda on-prem com conexão à nuvem da Cisco; o PVA roda on-prem sem conexão (air-gapped)</p>
-<p>Os dois rodam no seu DC. O PVA atende ambientes desconectados.</p>
-</details>
-<p><strong>3.</strong> No chassis UCS X9508, quem substitui os IOMs clássicos na conexão com os FIs?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os dois rodam no seu DC. O PVA atende ambientes desconectados.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> No chassis UCS X9508, quem substitui os IOMs clássicos na conexão com os FIs?</p>
 <ul class="quiz-opcoes">
-<li>a) IFM (Intelligent Fabric Module)</li>
-<li>b) CIMC</li>
-<li>c) X-Fabric</li>
-<li>d) FEX 2232</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> IFM (Intelligent Fabric Module)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> CIMC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> X-Fabric</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> FEX 2232</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> IFM (Intelligent Fabric Module)</p>
-<p>Os IFMs conectam os nós aos FIs. O X-Fabric é a malha PCIe para nós de expansão (por exemplo, GPUs).</p>
-</details>
-<p><strong>4.</strong> Como um script se autentica na API do Intersight?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os IFMs conectam os nós aos FIs. O X-Fabric é a malha PCIe para nós de expansão (por exemplo, GPUs).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>4.</strong> Como um script se autentica na API do Intersight?</p>
 <ul class="quiz-opcoes">
-<li>a) Usuário e senha em Basic Auth</li>
-<li>b) API key ID + chave secreta, assinando as requisições HTTP</li>
-<li>c) Certificado SNMP</li>
-<li>d) Token OAuth do Google</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Usuário e senha em Basic Auth</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> API key ID + chave secreta, assinando as requisições HTTP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Certificado SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Token OAuth do Google</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> API key ID + chave secreta, assinando as requisições HTTP</p>
-<p>A API usa API keys geradas no perfil do usuário, com assinatura HTTP. Os SDKs abstraem isso.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A API usa API keys geradas no perfil do usuário, com assinatura HTTP. Os SDKs abstraem isso.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -186,5 +190,6 @@ UCS PowerTool Core 3.0.6</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

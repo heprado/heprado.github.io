@@ -1330,26 +1330,85 @@ h1::after {
   line-height: 1.35;
 }
 
-/* O quiz fecha cada página de dia. As opções já trazem a letra no texto
-   ("a) ..."), então sem marcador de lista. A resposta é um <details> com a
-   mesma caixa de callout do resto do site. */
+/* Quiz interativo: cada opção é um botão. Ao responder, a escolha fica verde
+   (certa) ou vermelha (errada) e a certa sempre acende verde (trilha.js). */
+.quiz-q {
+  margin: 1.25rem 0;
+}
+
+.quiz-enunciado {
+  margin-bottom: 0.5rem;
+}
+
 .quiz-opcoes {
   list-style: none;
   padding-left: 0;
-  margin: 0.5rem 0 0.75rem;
+  margin: 0.5rem 0 0.5rem;
 }
 
 .quiz-opcoes li {
+  margin: 0.4rem 0;
+}
+
+.quiz-opcao {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.8rem;
+  border: 2px solid var(--superficie-variante);
+  border-radius: 0.4rem;
+  background: var(--superficie);
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.quiz-opcao:disabled {
+  opacity: 1;
+}
+
+.quiz-opcao:hover:not(:disabled) {
+  border-color: var(--primaria);
+}
+
+.quiz-opcao:disabled {
+  cursor: default;
+}
+
+.quiz-letra {
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.quiz-opcao.certa {
+  border-color: #2f9e44;
+  background: color-mix(in srgb, #2f9e44 18%, var(--superficie));
+}
+
+.quiz-opcao.errada {
+  border-color: #e03131;
+  background: color-mix(in srgb, #e03131 18%, var(--superficie));
+}
+
+.quiz-feedback {
+  margin: 0.25rem 0 0.25rem;
+}
+
+.quiz-resultado {
+  font-weight: 600;
   margin: 0.25rem 0;
 }
 
-.quiz-resposta summary {
-  cursor: pointer;
-  color: var(--texto-suave);
+.quiz-resultado.ok {
+  color: #2f9e44;
 }
 
-.quiz-resposta[open] summary {
-  margin-bottom: 0.5rem;
+.quiz-resultado.nao {
+  color: #e03131;
 }
 
 /* Barra anterior/próximo no pé de cada dia. */

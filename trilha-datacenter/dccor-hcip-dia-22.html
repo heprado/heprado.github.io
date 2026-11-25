@@ -101,42 +101,45 @@ Configure boot from SAN in UCS Manager</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que caracteriza um switch em modo NPV?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> O que caracteriza um switch em modo NPV?</p>
 <ul class="quiz-opcoes">
-<li>a) Ele consome um domain ID</li>
-<li>b) Não consome domain ID e faz proxy dos logins dos hosts para o switch upstream</li>
-<li>c) Roda FSPF</li>
-<li>d) Faz zoning local</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ele consome um domain ID</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não consome domain ID e faz proxy dos logins dos hosts para o switch upstream</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Roda FSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Faz zoning local</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Não consome domain ID e faz proxy dos logins dos hosts para o switch upstream</p>
-<p>O dispositivo NPV (como o FI em end-host mode) encaminha os logins pelo NP_Port como FDISC para o core.</p>
-</details>
-<p><strong>2.</strong> O que é preciso habilitar no MDS upstream para aceitar um FI em modo NPV?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O dispositivo NPV (como o FI em end-host mode) encaminha os logins pelo NP_Port como FDISC para o core.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> O que é preciso habilitar no MDS upstream para aceitar um FI em modo NPV?</p>
 <ul class="quiz-opcoes">
-<li>a) feature fcoe</li>
-<li>b) feature fabric-binding</li>
-<li>c) feature npv</li>
-<li>d) feature npiv</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> feature fcoe</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> feature fabric-binding</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> feature npv</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> feature npiv</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> feature npiv</p>
-<p>O NPIV permite vários logins (vários FCIDs) por uma única porta F física.</p>
-</details>
-<p><strong>3.</strong> Qual mecanismo DCB evita a perda de quadros FCoE na Ethernet?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O NPIV permite vários logins (vários FCIDs) por uma única porta F física.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Qual mecanismo DCB evita a perda de quadros FCoE na Ethernet?</p>
 <ul class="quiz-opcoes">
-<li>a) PFC (802.1Qbb)</li>
-<li>b) LLDP</li>
-<li>c) LACP</li>
-<li>d) ETS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> PFC (802.1Qbb)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> LLDP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> LACP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> ETS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> PFC (802.1Qbb)</p>
-<p>O PFC pausa apenas a classe de prioridade do FCoE, dando a ela um comportamento lossless.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O PFC pausa apenas a classe de prioridade do FCoE, dando a ela um comportamento lossless.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -164,5 +167,6 @@ Configure boot from SAN in UCS Manager</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

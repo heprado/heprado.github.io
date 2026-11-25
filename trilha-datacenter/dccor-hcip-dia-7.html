@@ -87,42 +87,45 @@ com a do NX-OS. Onde travar, volte ao dia e marque o item H no
 blueprint.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual comando lista os VTEPs remotos descobertos?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual comando lista os VTEPs remotos descobertos?</p>
 <ul class="quiz-opcoes">
-<li>a) show nve peers</li>
-<li>b) show bgp summary</li>
-<li>c) show vxlan</li>
-<li>d) show ip route vrf all</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> show nve peers</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> show bgp summary</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> show vxlan</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> show ip route vrf all</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> show nve peers</p>
-<p>show nve peers mostra os peers VTEP, o estado e há quanto tempo estão ativos.</p>
-</details>
-<p><strong>2.</strong> Uma inconsistência tipo 1 global aparece no vPC (com graceful consistency check, o padrão). O que acontece?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">show nve peers mostra os peers VTEP, o estado e há quanto tempo estão ativos.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> Uma inconsistência tipo 1 global aparece no vPC (com graceful consistency check, o padrão). O que acontece?</p>
 <ul class="quiz-opcoes">
-<li>a) Nada, é só um aviso</li>
-<li>b) As portas vPC do secundário são suspensas</li>
-<li>c) As portas dos dois peers são suspensas</li>
-<li>d) O peer-link é derrubado</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Nada, é só um aviso</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> As portas vPC do secundário são suspensas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> As portas dos dois peers são suspensas</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O peer-link é derrubado</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> As portas vPC do secundário são suspensas</p>
-<p>Com graceful consistency check, só o secundário suspende as portas vPC. O primário continua encaminhando.</p>
-</details>
-<p><strong>3.</strong> O que a autenticação do OSPF por key chain permite fazer?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com graceful consistency check, só o secundário suspende as portas vPC. O primário continua encaminhando.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> O que a autenticação do OSPF por key chain permite fazer?</p>
 <ul class="quiz-opcoes">
-<li>a) Criptografar o payload do OSPF</li>
-<li>b) Dispensar o BFD</li>
-<li>c) Autenticar o multicast PIM</li>
-<li>d) Usar várias chaves com janelas de validade para fazer a rotação</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Criptografar o payload do OSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Dispensar o BFD</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Autenticar o multicast PIM</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Usar várias chaves com janelas de validade para fazer a rotação</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Usar várias chaves com janelas de validade para fazer a rotação</p>
-<p>Key chains têm várias chaves com accept-lifetime e send-lifetime, o que permite trocar a chave sem derrubar adjacências.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Key chains têm várias chaves com accept-lifetime e send-lifetime, o que permite trocar a chave sem derrubar adjacências.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -150,5 +153,6 @@ blueprint.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

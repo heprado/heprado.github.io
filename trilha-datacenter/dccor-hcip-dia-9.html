@@ -125,78 +125,84 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O ISSU suporta downgrade de NX-OS?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O ISSU suporta downgrade de NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) Não, downgrade segue o procedimento disruptivo</li>
-<li>b) Só com EPLD</li>
-<li>c) Sim, sempre</li>
-<li>d) Só no Nexus 9500</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Não, downgrade segue o procedimento disruptivo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Só com EPLD</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Sim, sempre</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só no Nexus 9500</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Não, downgrade segue o procedimento disruptivo</p>
-<p>Segundo a matriz ISSU da Cisco, o ISSU não é suportado em downgrade, que deve seguir o procedimento disruptivo.</p>
-</details>
-<p><strong>2.</strong> O que é um upgrade de EPLD?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Segundo a matriz ISSU da Cisco, o ISSU não é suportado em downgrade, que deve seguir o procedimento disruptivo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que é um upgrade de EPLD?</p>
 <ul class="quiz-opcoes">
-<li>a) Um patch de software (SMU)</li>
-<li>b) Uma atualização de firmware programável do hardware (FPGA/CPLD), separada do ISSU</li>
-<li>c) Um upgrade de licença</li>
-<li>d) Um tipo de ISSU</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um patch de software (SMU)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Uma atualização de firmware programável do hardware (FPGA/CPLD), separada do ISSU</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um upgrade de licença</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Um tipo de ISSU</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Uma atualização de firmware programável do hardware (FPGA/CPLD), separada do ISSU</p>
-<p>EPLD atualiza a lógica programável dos módulos. É independente do ISSU e normalmente disruptivo para o módulo.</p>
-</details>
-<p><strong>3.</strong> Qual comando prevê o impacto de um upgrade antes de executá-lo?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">EPLD atualiza a lógica programável dos módulos. É independente do ISSU e normalmente disruptivo para o módulo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Qual comando prevê o impacto de um upgrade antes de executá-lo?</p>
 <ul class="quiz-opcoes">
-<li>a) show incompatibility</li>
-<li>b) show install all impact nxos bootflash:&lt;imagem&gt;</li>
-<li>c) show version upgrade</li>
-<li>d) install verify</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> show incompatibility</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> show install all impact nxos bootflash:&lt;imagem&gt;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> show version upgrade</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> install verify</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> show install all impact nxos bootflash:&lt;imagem&gt;</p>
-<p>show install all impact mostra, por módulo, se o upgrade é disruptivo e se o ISSU é possível.</p>
-</details>
-<p><strong>4.</strong> Qual é o fluxo de instalação de um SMU no NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">show install all impact mostra, por módulo, se o upgrade é disruptivo e se o ISSU é possível.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> Qual é o fluxo de instalação de um SMU no NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) install add → install activate → install commit</li>
-<li>b) copy → boot → reload</li>
-<li>c) feature smu → apply</li>
-<li>d) install all → reload</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> install add → install activate → install commit</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> copy → boot → reload</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> feature smu → apply</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> install all → reload</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> install add → install activate → install commit</p>
-<p>O pacote é adicionado, ativado e depois confirmado com commit para persistir após o reload.</p>
-</details>
-<p><strong>5.</strong> Por que um par M-LAG permite upgrade sem parada e um stack iStack não, no caso geral?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O pacote é adicionado, ativado e depois confirmado com commit para persistir após o reload.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>5.</strong> Por que um par M-LAG permite upgrade sem parada e um stack iStack não, no caso geral?</p>
 <ul class="quiz-opcoes">
-<li>a) No M-LAG cada membro tem seu plano de controle e pode ser atualizado e reiniciado sozinho enquanto o outro encaminha</li>
-<li>b) O stack não suporta arquivos .cc</li>
-<li>c) O M-LAG não precisa de reboot</li>
-<li>d) O M-LAG usa software mais novo</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> No M-LAG cada membro tem seu plano de controle e pode ser atualizado e reiniciado sozinho enquanto o outro encaminha</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O stack não suporta arquivos .cc</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O M-LAG não precisa de reboot</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O M-LAG usa software mais novo</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> No M-LAG cada membro tem seu plano de controle e pode ser atualizado e reiniciado sozinho enquanto o outro encaminha</p>
-<p>Com planos de controle independentes, você atualiza um membro, valida e passa ao outro. No stack o plano de controle é um só, então o upgrade mexe no conjunto.</p>
-</details>
-<p><strong>6.</strong> Qual comando Huawei corresponde ao <code>show tech-support</code> do NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com planos de controle independentes, você atualiza um membro, valida e passa ao outro. No stack o plano de controle é um só, então o upgrade mexe no conjunto.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>6.</strong> Qual comando Huawei corresponde ao <code>show tech-support</code> do NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) display current-configuration</li>
-<li>b) display diagnostic-information</li>
-<li>c) display logbuffer</li>
-<li>d) display version</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> display current-configuration</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> display diagnostic-information</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> display logbuffer</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> display version</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> display diagnostic-information</p>
-<p><code>display diagnostic-information</code> junta o estado geral do equipamento para análise e suporte, como o show tech.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao"><code>display diagnostic-information</code> junta o estado geral do equipamento para análise e suporte, como o show tech.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -224,5 +230,6 @@ href="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

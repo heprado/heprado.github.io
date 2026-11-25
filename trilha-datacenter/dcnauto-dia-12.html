@@ -91,42 +91,45 @@ tutoriais de Terraform</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual variável de ambiente aumenta o log do Terraform?</p>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>1.</strong> Qual variável de ambiente aumenta o log do Terraform?</p>
 <ul class="quiz-opcoes">
-<li>a) TF_TRACE=on</li>
-<li>b) TF_DEBUG=1</li>
-<li>c) TF_LOG=DEBUG</li>
-<li>d) TERRAFORM_VERBOSE=1</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> TF_TRACE=on</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> TF_DEBUG=1</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> TF_LOG=DEBUG</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> TERRAFORM_VERBOSE=1</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> TF_LOG=DEBUG</p>
-<p>TF_LOG aceita TRACE, DEBUG, INFO, WARN e ERROR, e TF_LOG_PATH grava em arquivo.</p>
-</details>
-<p><strong>2.</strong> O apply falha porque o recurso já existe no device. Qual é a correção mais adequada?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">TF_LOG aceita TRACE, DEBUG, INFO, WARN e ERROR, e TF_LOG_PATH grava em arquivo.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>2.</strong> O apply falha porque o recurso já existe no device. Qual é a correção mais adequada?</p>
 <ul class="quiz-opcoes">
-<li>a) Trocar de provider</li>
-<li>b) Apagar o state</li>
-<li>c) Fazer terraform import do recurso existente</li>
-<li>d) Rodar destroy</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Trocar de provider</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Apagar o state</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Fazer terraform import do recurso existente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Rodar destroy</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Fazer terraform import do recurso existente</p>
-<p>O objeto foi criado fora do Terraform. É preciso importá-lo para o state.</p>
-</details>
-<p><strong>3.</strong> Como aumentar o detalhe de saída do ansible-playbook?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O objeto foi criado fora do Terraform. É preciso importá-lo para o state.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Como aumentar o detalhe de saída do ansible-playbook?</p>
 <ul class="quiz-opcoes">
-<li>a) -vvv</li>
-<li>b) --trace</li>
-<li>c) --log</li>
-<li>d) --debug</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> -vvv</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> --trace</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> --log</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> --debug</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> -vvv</p>
-<p>Cada v aumenta a verbosidade. -vvvv inclui os detalhes de conexão.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Cada v aumenta a verbosidade. -vvvv inclui os detalhes de conexão.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -154,5 +157,6 @@ tutoriais de Terraform</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

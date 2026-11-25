@@ -100,42 +100,45 @@ Manager: lista de configuration guides (Storage Management)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual identificador é usado no zoning para o vHBA de um servidor?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Qual identificador é usado no zoning para o vHBA de um servidor?</p>
 <ul class="quiz-opcoes">
-<li>a) WWNN</li>
-<li>b) WWPN</li>
-<li>c) UUID</li>
-<li>d) MAC</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> WWNN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> WWPN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> UUID</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> MAC</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> WWPN</p>
-<p>O WWNN identifica o nó (servidor ou adaptador), e o WWPN identifica cada porta (vHBA). O zoning é feito por pWWN.</p>
-</details>
-<p><strong>2.</strong> Seguindo a boa prática de SAN A/B, o vHBA da fabric A deve usar...</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O WWNN identifica o nó (servidor ou adaptador), e o WWPN identifica cada porta (vHBA). O zoning é feito por pWWN.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Seguindo a boa prática de SAN A/B, o vHBA da fabric A deve usar...</p>
 <ul class="quiz-opcoes">
-<li>a) A VSAN e o WWPN pool da fabric A</li>
-<li>b) Qualquer VSAN</li>
-<li>c) A VSAN 1</li>
-<li>d) A VSAN da fabric B</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> A VSAN e o WWPN pool da fabric A</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Qualquer VSAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> A VSAN 1</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> A VSAN da fabric B</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> A VSAN e o WWPN pool da fabric A</p>
-<p>As fabrics A e B são isoladas, cada uma com VSAN e pool próprios, para dar redundância real até o storage.</p>
-</details>
-<p><strong>3.</strong> O que acontece com 'Enforce vNIC/vHBA name' marcado na boot policy?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">As fabrics A e B são isoladas, cada uma com VSAN e pool próprios, para dar redundância real até o storage.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> O que acontece com 'Enforce vNIC/vHBA name' marcado na boot policy?</p>
 <ul class="quiz-opcoes">
-<li>a) O UEFI é desativado</li>
-<li>b) O boot fica mais rápido</li>
-<li>c) O UCSM gera erro de configuração se os nomes não baterem com os do service profile</li>
-<li>d) O boot é forçado por PXE</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O UEFI é desativado</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O boot fica mais rápido</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O UCSM gera erro de configuração se os nomes não baterem com os do service profile</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O boot é forçado por PXE</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> O UCSM gera erro de configuração se os nomes não baterem com os do service profile</p>
-<p>Com Enforce, os nomes na boot order precisam existir no profile. Sem ele, o UCS usa o adaptador que houver.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Com Enforce, os nomes na boot order precisam existir no profile. Sem ele, o UCS usa o adaptador que houver.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -163,5 +166,6 @@ Manager: lista de configuration guides (Storage Management)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

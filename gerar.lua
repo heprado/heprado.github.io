@@ -612,7 +612,10 @@ local function dia_md(day)
   return table.concat(p, "\n")
 end
 
--- Quiz em HTML: cada pergunta com a resposta num <details> recolhido.
+-- Quiz interativo: cada opção é um botão. O trilha.js, ao clicar, pinta a
+-- escolha de verde (certa) ou vermelho (errada) e sempre acende a certa em
+-- verde, mostrando o aviso e a explicação. A resposta certa fica em
+-- data-correta (sem gabarito visível antes de responder).
 local function quiz_html(day)
   if not day.questions or #day.questions == 0 then return "" end
   local o = {}
@@ -620,18 +623,21 @@ local function quiz_html(day)
   w('<section class="quiz">')
   w("<h2>Quiz</h2>")
   for i, q in ipairs(day.questions) do
-    w(("<p><strong>%d.</strong> %s</p>"):format(i, inline_html(sem_emoji(q.q))))
+    w(('<div class="quiz-q" data-correta="%d">'):format(q.answer or 0))
+    w(('<p class="quiz-enunciado"><strong>%d.</strong> %s</p>'):format(i, inline_html(sem_emoji(q.q))))
     w('<ul class="quiz-opcoes">')
     for oi, opt in ipairs(q.options) do
-      w(("<li>%s) %s</li>"):format(letra(oi - 1), inline_html(sem_emoji(opt))))
+      w(('<li><button type="button" class="quiz-opcao" data-i="%d"><span class="quiz-letra">%s)</span> %s</button></li>')
+        :format(oi - 1, letra(oi - 1), inline_html(sem_emoji(opt))))
     end
     w("</ul>")
-    local ans = q.options[(q.answer or 0) + 1] or "?"
-    w('<details class="callout callout-success quiz-resposta">')
-    w("<summary><strong>Resposta</strong></summary>")
-    w(("<p><strong>%s)</strong> %s</p>"):format(letra(q.answer or 0), inline_html(sem_emoji(ans))))
-    if q.explain and q.explain:match("%S") then w("<p>" .. inline_html(sem_emoji(q.explain)) .. "</p>") end
-    w("</details>")
+    w('<div class="quiz-feedback" hidden>')
+    w('<p class="quiz-resultado"></p>')
+    if q.explain and q.explain:match("%S") then
+      w('<p class="quiz-explicacao">' .. inline_html(sem_emoji(q.explain)) .. "</p>")
+    end
+    w("</div>")
+    w("</div>")
   end
   w("</section>")
   return table.concat(o, "\n")

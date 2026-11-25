@@ -103,54 +103,58 @@ href="https://www.cisco.com/c/en/us/support/storage-networking/mds-9000-nx-os-sa
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a diferença entre device-alias e fcalias?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a diferença entre device-alias e fcalias?</p>
 <ul class="quiz-opcoes">
-<li>a) Nenhuma</li>
-<li>b) O device-alias vale para o fabric todo (distribuído via CFS, independente de VSAN); o fcalias vale por VSAN</li>
-<li>c) O fcalias é distribuído por CFS</li>
-<li>d) O device-alias só funciona no zoning básico</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Nenhuma</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O device-alias vale para o fabric todo (distribuído via CFS, independente de VSAN); o fcalias vale por VSAN</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O fcalias é distribuído por CFS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O device-alias só funciona no zoning básico</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> O device-alias vale para o fabric todo (distribuído via CFS, independente de VSAN); o fcalias vale por VSAN</p>
-<p>O device-alias é global e só suporta pWWN. O fcalias pertence ao zoning da VSAN.</p>
-</details>
-<p><strong>2.</strong> O que o enhanced zoning acrescenta em relação ao basic?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O device-alias é global e só suporta pWWN. O fcalias pertence ao zoning da VSAN.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que o enhanced zoning acrescenta em relação ao basic?</p>
 <ul class="quiz-opcoes">
-<li>a) Zonas por porta</li>
-<li>b) Lock da sessão de zona no fabric e commit explícito</li>
-<li>c) Mais VSANs</li>
-<li>d) Zoning automático</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Zonas por porta</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Lock da sessão de zona no fabric e commit explícito</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Mais VSANs</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Zoning automático</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Lock da sessão de zona no fabric e commit explícito</p>
-<p>O enhanced zoning trava a configuração no fabric durante a edição e exige commit, evitando alterações concorrentes.</p>
-</details>
-<p><strong>3.</strong> Por padrão, dispositivos que não estão em nenhuma zona ativa se comunicam?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O enhanced zoning trava a configuração no fabric durante a edição e exige commit, evitando alterações concorrentes.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Por padrão, dispositivos que não estão em nenhuma zona ativa se comunicam?</p>
 <ul class="quiz-opcoes">
-<li>a) Sim</li>
-<li>b) Não, a default zone nega</li>
-<li>c) Só na VSAN 1</li>
-<li>d) Só iniciadores entre si</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Sim</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não, a default zone nega</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Só na VSAN 1</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Só iniciadores entre si</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Não, a default zone nega</p>
-<p>A política padrão da default zone é deny, e a boa prática é manter assim.</p>
-</details>
-<p><strong>4.</strong> Quantos zonesets podem estar ativos ao mesmo tempo em uma VSAN?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">A política padrão da default zone é deny, e a boa prática é manter assim.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>4.</strong> Quantos zonesets podem estar ativos ao mesmo tempo em uma VSAN?</p>
 <ul class="quiz-opcoes">
-<li>a) Até 8</li>
-<li>b) Ilimitados</li>
-<li>c) Um</li>
-<li>d) Dois</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Até 8</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Ilimitados</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Dois</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Um</p>
-<p>Só um zoneset fica ativo por VSAN. Ativar outro substitui o atual.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Só um zoneset fica ativo por VSAN. Ativar outro substitui o atual.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -178,5 +182,6 @@ href="https://www.cisco.com/c/en/us/support/storage-networking/mds-9000-nx-os-sa
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

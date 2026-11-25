@@ -99,42 +99,45 @@ Blog: OpenConfig telemetry no NX-OS com gNMI e Telegraf</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual é a diferença entre telemetria por sample e on-change?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual é a diferença entre telemetria por sample e on-change?</p>
 <ul class="quiz-opcoes">
-<li>a) Sample envia em intervalos fixos; on-change envia só quando o valor muda</li>
-<li>b) On-change é mais lento</li>
-<li>c) Sample só funciona com SNMP</li>
-<li>d) Nenhuma</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Sample envia em intervalos fixos; on-change envia só quando o valor muda</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> On-change é mais lento</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Sample só funciona com SNMP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Nenhuma</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Sample envia em intervalos fixos; on-change envia só quando o valor muda</p>
-<p>On-change é ideal para estado (vizinho BGP), e sample para contadores.</p>
-</details>
-<p><strong>2.</strong> Na telemetria dial-out, quem inicia a conexão?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">On-change é ideal para estado (vizinho BGP), e sample para contadores.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> Na telemetria dial-out, quem inicia a conexão?</p>
 <ul class="quiz-opcoes">
-<li>a) O switch, em direção ao coletor</li>
-<li>b) O NDFC</li>
-<li>c) O DNS</li>
-<li>d) O coletor</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> O switch, em direção ao coletor</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> O NDFC</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O DNS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> O coletor</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> O switch, em direção ao coletor</p>
-<p>No dial-out, o switch empurra os dados para o destination-group configurado.</p>
-</details>
-<p><strong>3.</strong> Qual codificação compacta é comum na telemetria do NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">No dial-out, o switch empurra os dados para o destination-group configurado.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Qual codificação compacta é comum na telemetria do NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) GPB (Protocol Buffers)</li>
-<li>b) YAML</li>
-<li>c) ASN.1 BER</li>
-<li>d) CSV</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> GPB (Protocol Buffers)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> YAML</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> ASN.1 BER</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> CSV</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> GPB (Protocol Buffers)</p>
-<p>GPB é binário e eficiente. JSON também é suportado, mas é mais verboso.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">GPB é binário e eficiente. JSON também é suportado, mas é mais verboso.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ Blog: OpenConfig telemetry no NX-OS com gNMI e Telegraf</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

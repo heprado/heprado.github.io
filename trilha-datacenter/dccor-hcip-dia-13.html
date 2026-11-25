@@ -83,42 +83,45 @@ que errou.</p>
 o controlador automatiza.</p>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> No ACI, qual objeto equivale ao L2VNI de um fabric VXLAN EVPN NX-OS?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> No ACI, qual objeto equivale ao L2VNI de um fabric VXLAN EVPN NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) EPG</li>
-<li>b) Bridge Domain</li>
-<li>c) VRF</li>
-<li>d) Application Profile</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> EPG</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Bridge Domain</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> VRF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Application Profile</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Bridge Domain</p>
-<p>O BD é o domínio L2 (VNI de BD dentro do fabric). A VRF equivale ao L3VNI, e o EPG é um grupo de política.</p>
-</details>
-<p><strong>2.</strong> Qual protocolo de roteamento roda no underlay do fabric ACI entre leafs e spines?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O BD é o domínio L2 (VNI de BD dentro do fabric). A VRF equivale ao L3VNI, e o EPG é um grupo de política.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual protocolo de roteamento roda no underlay do fabric ACI entre leafs e spines?</p>
 <ul class="quiz-opcoes">
-<li>a) EIGRP</li>
-<li>b) RIP</li>
-<li>c) OSPF</li>
-<li>d) IS-IS</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> EIGRP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> RIP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> OSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> IS-IS</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> IS-IS</p>
-<p>O ACI usa IS-IS no underlay, COOP para o banco de endpoints nas spines e MP-BGP para distribuir rotas externas.</p>
-</details>
-<p><strong>3.</strong> Como fazer upgrade de um par vPC sem derrubar hosts com dual-homing?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O ACI usa IS-IS no underlay, COOP para o banco de endpoints nas spines e MP-BGP para distribuir rotas externas.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>3.</strong> Como fazer upgrade de um par vPC sem derrubar hosts com dual-homing?</p>
 <ul class="quiz-opcoes">
-<li>a) Desligar o peer-link antes</li>
-<li>b) Não é possível</li>
-<li>c) Atualizar os dois peers ao mesmo tempo</li>
-<li>d) Atualizar um peer por vez, verificando o vPC entre as etapas</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Desligar o peer-link antes</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Não é possível</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Atualizar os dois peers ao mesmo tempo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Atualizar um peer por vez, verificando o vPC entre as etapas</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> Atualizar um peer por vez, verificando o vPC entre as etapas</p>
-<p>Enquanto um peer atualiza, o outro carrega o tráfego dos port-channels vPC.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Enquanto um peer atualiza, o outro carrega o tráfego dos port-channels vPC.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -146,5 +149,6 @@ o controlador automatiza.</p>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

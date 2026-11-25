@@ -99,42 +99,45 @@ Lab Guide (Code Exchange)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que o testbed file do pyATS descreve?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O que o testbed file do pyATS descreve?</p>
 <ul class="quiz-opcoes">
-<li>a) Os dispositivos, credenciais e conexões do ambiente</li>
-<li>b) Os parsers</li>
-<li>c) O relatório</li>
-<li>d) Os casos de teste</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Os dispositivos, credenciais e conexões do ambiente</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Os parsers</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> O relatório</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Os casos de teste</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Os dispositivos, credenciais e conexões do ambiente</p>
-<p>O testbed YAML é a base para conectar e executar learn, parse e testes.</p>
-</details>
-<p><strong>2.</strong> O que faz o 'pyats learn ospf'?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O testbed YAML é a base para conectar e executar learn, parse e testes.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>2.</strong> O que faz o 'pyats learn ospf'?</p>
 <ul class="quiz-opcoes">
-<li>a) Configura OSPF</li>
-<li>b) Coleta o estado da feature OSPF em uma estrutura independente de plataforma</li>
-<li>c) Ensina comandos</li>
-<li>d) Gera um diagrama</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Configura OSPF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Coleta o estado da feature OSPF em uma estrutura independente de plataforma</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Ensina comandos</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Gera um diagrama</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Coleta o estado da feature OSPF em uma estrutura independente de plataforma</p>
-<p>O learn usa os ops models do Genie, que juntam vários show e devolvem uma estrutura normalizada.</p>
-</details>
-<p><strong>3.</strong> Como validar uma mudança com pyATS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O learn usa os ops models do Genie, que juntam vários show e devolvem uma estrutura normalizada.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>3.</strong> Como validar uma mudança com pyATS?</p>
 <ul class="quiz-opcoes">
-<li>a) Ler o syslog</li>
-<li>b) Rodar parse uma vez</li>
-<li>c) Fazer learn antes e depois e comparar com pyats diff</li>
-<li>d) Rodar ping</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Ler o syslog</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Rodar parse uma vez</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Fazer learn antes e depois e comparar com pyats diff</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Rodar ping</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> Fazer learn antes e depois e comparar com pyats diff</p>
-<p>O diff de snapshots estruturados mostra exatamente o que mudou no estado operacional.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O diff de snapshots estruturados mostra exatamente o que mudou no estado operacional.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -162,5 +165,6 @@ Lab Guide (Code Exchange)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

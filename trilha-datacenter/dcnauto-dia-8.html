@@ -94,42 +94,45 @@ gratuito)</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> Qual destes não é um princípio do OpenGitOps?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> Qual destes não é um princípio do OpenGitOps?</p>
 <ul class="quiz-opcoes">
-<li>a) Aplicado imperativamente por scripts manuais</li>
-<li>b) Declarativo</li>
-<li>c) Versionado e imutável</li>
-<li>d) Reconciliado continuamente</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Aplicado imperativamente por scripts manuais</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Declarativo</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Versionado e imutável</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Reconciliado continuamente</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Aplicado imperativamente por scripts manuais</p>
-<p>Os 4 princípios são: declarativo, versionado e imutável, puxado automaticamente e reconciliado continuamente.</p>
-</details>
-<p><strong>2.</strong> O que é drift de configuração?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Os 4 princípios são: declarativo, versionado e imutável, puxado automaticamente e reconciliado continuamente.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>2.</strong> O que é drift de configuração?</p>
 <ul class="quiz-opcoes">
-<li>a) Diferença entre o estado desejado (no git) e o estado real do equipamento</li>
-<li>b) Atraso na telemetria</li>
-<li>c) Uma versão antiga do Ansible</li>
-<li>d) Uma falha de hardware</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Diferença entre o estado desejado (no git) e o estado real do equipamento</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Atraso na telemetria</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Uma versão antiga do Ansible</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Uma falha de hardware</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Diferença entre o estado desejado (no git) e o estado real do equipamento</p>
-<p>Ocorre, por exemplo, quando alguém altera o switch à mão. A reconciliação contínua detecta e corrige.</p>
-</details>
-<p><strong>3.</strong> Por que mudanças de rede passam por PR e review no GitOps?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Ocorre, por exemplo, quando alguém altera o switch à mão. A reconciliação contínua detecta e corrige.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>3.</strong> Por que mudanças de rede passam por PR e review no GitOps?</p>
 <ul class="quiz-opcoes">
-<li>a) Porque o git exige</li>
-<li>b) Para ter revisão por pares, CI automatizado e histórico auditável</li>
-<li>c) Para deixar o deploy mais lento</li>
-<li>d) Para gerar licenças</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Porque o git exige</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Para ter revisão por pares, CI automatizado e histórico auditável</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Para deixar o deploy mais lento</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Para gerar licenças</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Para ter revisão por pares, CI automatizado e histórico auditável</p>
-<p>O PR é o ponto de controle: lint, testes, aprovação e registro de quem mudou o quê.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O PR é o ponto de controle: lint, testes, aprovação e registro de quem mudou o quê.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -157,5 +160,6 @@ gratuito)</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

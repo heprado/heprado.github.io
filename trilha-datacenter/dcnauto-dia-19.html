@@ -99,54 +99,58 @@ lab de VLAN com bridge</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que é um par veth?</p>
+<div class="quiz-q" data-correta="1">
+<p class="quiz-enunciado"><strong>1.</strong> O que é um par veth?</p>
 <ul class="quiz-opcoes">
-<li>a) Uma interface física dupla</li>
-<li>b) Duas interfaces virtuais ligadas como um cabo: o que entra numa sai na outra</li>
-<li>c) Um bond</li>
-<li>d) Uma VLAN</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Uma interface física dupla</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Duas interfaces virtuais ligadas como um cabo: o que entra numa sai na outra</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um bond</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Uma VLAN</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>b)</strong> Duas interfaces virtuais ligadas como um cabo: o que entra numa sai na outra</p>
-<p>O veth conecta namespaces ou containers a bridges ou entre si.</p>
-</details>
-<p><strong>2.</strong> Qual comando cria a subinterface VLAN 10 em eth0?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O veth conecta namespaces ou containers a bridges ou entre si.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Qual comando cria a subinterface VLAN 10 em eth0?</p>
 <ul class="quiz-opcoes">
-<li>a) vconfig eth0 10 up</li>
-<li>b) bridge vlan add dev eth0 vid 10</li>
-<li>c) ip vlan add eth0 10</li>
-<li>d) ip link add link eth0 name eth0.10 type vlan id 10</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> vconfig eth0 10 up</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> bridge vlan add dev eth0 vid 10</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> ip vlan add eth0 10</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> ip link add link eth0 name eth0.10 type vlan id 10</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> ip link add link eth0 name eth0.10 type vlan id 10</p>
-<p>O 'ip link add ... type vlan' cria a subinterface 802.1Q. O 'bridge vlan' é para bridges vlan-aware.</p>
-</details>
-<p><strong>3.</strong> Num bond em modo active-backup, como os membros se comportam?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O 'ip link add ... type vlan' cria a subinterface 802.1Q. O 'bridge vlan' é para bridges vlan-aware.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Num bond em modo active-backup, como os membros se comportam?</p>
 <ul class="quiz-opcoes">
-<li>a) Só um membro fica ativo, e o outro assume na falha</li>
-<li>b) Exige LACP</li>
-<li>c) Balanceia por hash</li>
-<li>d) Todos transmitem</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Só um membro fica ativo, e o outro assume na falha</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Exige LACP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Balanceia por hash</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Todos transmitem</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Só um membro fica ativo, e o outro assume na falha</p>
-<p>O active-backup não precisa de suporte do switch. Para LACP, usa-se o modo 802.3ad.</p>
-</details>
-<p><strong>4.</strong> Em que estado ficam as interfaces recém-movidas para um namespace?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O active-backup não precisa de suporte do switch. Para LACP, usa-se o modo 802.3ad.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>4.</strong> Em que estado ficam as interfaces recém-movidas para um namespace?</p>
 <ul class="quiz-opcoes">
-<li>a) Em bridge</li>
-<li>b) UP com IP</li>
-<li>c) DOWN e sem IP: é preciso subir a interface (e o lo)</li>
-<li>d) Em promiscuous</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Em bridge</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> UP com IP</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> DOWN e sem IP: é preciso subir a interface (e o lo)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Em promiscuous</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> DOWN e sem IP: é preciso subir a interface (e o lo)</p>
-<p>É preciso configurar o IP e dar 'ip link set ... up', inclusive no loopback do namespace.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">É preciso configurar o IP e dar 'ip link set ... up', inclusive no loopback do namespace.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -174,5 +178,6 @@ lab de VLAN com bridge</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>

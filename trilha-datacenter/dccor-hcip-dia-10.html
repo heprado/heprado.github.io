@@ -125,66 +125,71 @@ What Is OPS?</a></li>
 </ul>
 <section class="quiz">
 <h2>Quiz</h2>
-<p><strong>1.</strong> O que é o Guest Shell no NX-OS?</p>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>1.</strong> O que é o Guest Shell no NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) Um container Linux (LXC) isolado para rodar aplicações e Python</li>
-<li>b) Uma VM KVM com IOS</li>
-<li>c) Um shell só para o root do NX-OS</li>
-<li>d) Um modo de configuração da CLI</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um container Linux (LXC) isolado para rodar aplicações e Python</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Uma VM KVM com IOS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um shell só para o root do NX-OS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Um modo de configuração da CLI</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Um container Linux (LXC) isolado para rodar aplicações e Python</p>
-<p>O Guest Shell é um ambiente LXC desacoplado do NX-OS, com acesso à rede, ao bootflash e à CLI.</p>
-</details>
-<p><strong>2.</strong> Como executar um comando da CLI do NX-OS a partir do Guest Shell?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O Guest Shell é um ambiente LXC desacoplado do NX-OS, com acesso à rede, ao bootflash e à CLI.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="3">
+<p class="quiz-enunciado"><strong>2.</strong> Como executar um comando da CLI do NX-OS a partir do Guest Shell?</p>
 <ul class="quiz-opcoes">
-<li>a) vsh -c &quot;cmd&quot;</li>
-<li>b) exec &quot;cmd&quot;</li>
-<li>c) nxcli &quot;cmd&quot;</li>
-<li>d) dohost &quot;cmd&quot;</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> vsh -c &quot;cmd&quot;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> exec &quot;cmd&quot;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> nxcli &quot;cmd&quot;</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> dohost &quot;cmd&quot;</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>d)</strong> dohost &quot;cmd&quot;</p>
-<p>dohost encaminha o comando para a CLI do NX-OS (dentro do Python há também o módulo cli).</p>
-</details>
-<p><strong>3.</strong> Quais são as partes de um applet EEM?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">dohost encaminha o comando para a CLI do NX-OS (dentro do Python há também o módulo cli).</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>3.</strong> Quais são as partes de um applet EEM?</p>
 <ul class="quiz-opcoes">
-<li>a) Um evento (event) e uma ou mais ações (action)</li>
-<li>b) Um sensor-group e uma subscription</li>
-<li>c) Um job e um schedule</li>
-<li>d) Trigger e script Tcl obrigatório</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> Um evento (event) e uma ou mais ações (action)</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> Um sensor-group e uma subscription</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> Um job e um schedule</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> Trigger e script Tcl obrigatório</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> Um evento (event) e uma ou mais ações (action)</p>
-<p>Um applet associa um detector de evento (syslog, CLI, contador...) a uma sequência de ações.</p>
-</details>
-<p><strong>4.</strong> O que é preciso habilitar para usar o NX-API?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">Um applet associa um detector de evento (syslog, CLI, contador...) a uma sequência de ações.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="0">
+<p class="quiz-enunciado"><strong>4.</strong> O que é preciso habilitar para usar o NX-API?</p>
 <ul class="quiz-opcoes">
-<li>a) feature nxapi</li>
-<li>b) feature restconf</li>
-<li>c) feature grpc</li>
-<li>d) feature bash-shell</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> feature nxapi</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> feature restconf</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> feature grpc</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> feature bash-shell</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>a)</strong> feature nxapi</p>
-<p>feature nxapi habilita o servidor HTTP(S) do NX-API, incluindo o sandbox web.</p>
-</details>
-<p><strong>5.</strong> Qual recurso do CloudEngine faz o papel do EEM + Python on-box do NX-OS?</p>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">feature nxapi habilita o servidor HTTP(S) do NX-API, incluindo o sandbox web.</p>
+</div>
+</div>
+<div class="quiz-q" data-correta="2">
+<p class="quiz-enunciado"><strong>5.</strong> Qual recurso do CloudEngine faz o papel do EEM + Python on-box do NX-OS?</p>
 <ul class="quiz-opcoes">
-<li>a) HWTACACS</li>
-<li>b) NETCONF</li>
-<li>c) OPS (Open Programmability System), com scripts Python disparados por evento</li>
-<li>d) iMaster NCE-Fabric</li>
+<li><button type="button" class="quiz-opcao" data-i="0"><span class="quiz-letra">a)</span> HWTACACS</button></li>
+<li><button type="button" class="quiz-opcao" data-i="1"><span class="quiz-letra">b)</span> NETCONF</button></li>
+<li><button type="button" class="quiz-opcao" data-i="2"><span class="quiz-letra">c)</span> OPS (Open Programmability System), com scripts Python disparados por evento</button></li>
+<li><button type="button" class="quiz-opcao" data-i="3"><span class="quiz-letra">d)</span> iMaster NCE-Fabric</button></li>
 </ul>
-<details class="callout callout-success quiz-resposta">
-<summary><strong>Resposta</strong></summary>
-<p><strong>c)</strong> OPS (Open Programmability System), com scripts Python disparados por evento</p>
-<p>O OPS roda scripts Python no switch e pode reagir a eventos, que é o que EEM + Python fazem no NX-OS. NETCONF e o NCE são automação off-box.</p>
-</details>
+<div class="quiz-feedback" hidden>
+<p class="quiz-resultado"></p>
+<p class="quiz-explicacao">O OPS roda scripts Python no switch e pode reagir a eventos, que é o que EEM + Python fazem no NX-OS. NETCONF e o NCE são automação off-box.</p>
+</div>
+</div>
 </section>
                     </div>
 <nav class="trilha-nav">
@@ -212,5 +217,6 @@ What Is OPS?</a></li>
             </footer>
         </div>
         </div>
+        <script src="../trilha.js" defer></script>
     </body>
 </html>
