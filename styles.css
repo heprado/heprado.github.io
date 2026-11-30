@@ -330,13 +330,12 @@ h2 {
 
 /* Aba ativa: a do :target, ou "Sobre mim" quando não há âncora. Nas
    páginas de cada anotação (body.nota), a ativa é Anotações. */
-body:not(.nota):not(.trilha):not(:has(.aba:target)) .nav-sobre,
+body:not(.nota):not(:has(.aba:target)) .nav-sobre,
 body:has(#sobre:target) .nav-sobre,
 body:has(#experiencias:target) .nav-experiencias,
 body:has(#projetos:target) .nav-projetos,
 body:has(#anotacoes:target) .nav-anotacoes,
 body.nota .nav-anotacoes,
-body.trilha .nav-projetos,
 body:has(#diversoes:target) .nav-diversoes {
   background-color: var(--primaria);
   color: var(--superficie);
@@ -435,7 +434,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 2)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 2)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 2)) > .nav-mais,
-  body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 2)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 2)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 2)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 2)) > .nav-mais {
@@ -453,7 +451,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 3)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 3)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 3)) > .nav-mais,
-  body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 3)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 3)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 3)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 3)) > .nav-mais {
@@ -471,7 +468,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 4)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 4)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 4)) > .nav-mais,
-  body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 4)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 4)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais {
@@ -489,7 +485,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 5)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 5)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 5)) > .nav-mais,
-  body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 5)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 5)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais {
@@ -1254,153 +1249,4 @@ h1::after {
 @media (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) {
   :root { --fundo-datacenter: url("icones/fundo/datacenter-escuro-estatico.svg"); }
   :root:has(#tema:checked) { --fundo-datacenter: url("icones/fundo/datacenter-claro-estatico.svg"); }
-}
-
-/* ---------- Trilha Datacenter: lista de dias, quiz e navegação ---------- */
-
-/* Lista de dias: grade de cards enxutos (número + título resumido). */
-.trilha-prova + .trilha-prova {
-  margin-top: 2rem;
-}
-
-.trilha-prova-nome {
-  font-size: 0.8rem;
-  font-weight: 400;
-  color: var(--texto-suave);
-}
-
-.trilha-semana {
-  margin: 1.25rem 0 0.5rem;
-}
-
-.grade-trilha {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 0.6rem;
-}
-
-.trilha-dia {
-  display: block;
-  padding: 0.65rem 0.9rem;
-  text-decoration: none;
-  color: inherit;
-  height: 100%;
-}
-
-.trilha-dia:hover {
-  border-color: var(--primaria);
-}
-
-.trilha-dia-num {
-  display: block;
-  font-weight: 600;
-  font-size: 0.82rem;
-  color: var(--primaria);
-}
-
-.trilha-dia-titulo {
-  display: block;
-  margin-top: 0.15rem;
-  line-height: 1.35;
-}
-
-/* Quiz interativo: cada opção é um botão. Ao responder, a escolha fica verde
-   (certa) ou vermelha (errada) e a certa sempre acende verde (trilha.js). */
-.quiz-q {
-  margin: 1.25rem 0;
-}
-
-.quiz-enunciado {
-  margin-bottom: 0.5rem;
-}
-
-.quiz-opcoes {
-  list-style: none;
-  padding-left: 0;
-  margin: 0.5rem 0 0.5rem;
-}
-
-.quiz-opcoes li {
-  margin: 0.4rem 0;
-}
-
-.quiz-opcao {
-  appearance: none;
-  -webkit-appearance: none;
-  display: block;
-  width: 100%;
-  text-align: left;
-  padding: 0.55rem 0.8rem;
-  border: 2px solid var(--superficie-variante);
-  border-radius: 0.4rem;
-  background: var(--superficie);
-  color: inherit;
-  font: inherit;
-  line-height: 1.4;
-  cursor: pointer;
-  transition: border-color 0.12s ease, background-color 0.12s ease;
-}
-
-.quiz-opcao:disabled {
-  opacity: 1;
-}
-
-.quiz-opcao:hover:not(:disabled) {
-  border-color: var(--primaria);
-}
-
-.quiz-opcao:disabled {
-  cursor: default;
-}
-
-.quiz-letra {
-  font-weight: 600;
-  margin-right: 0.25rem;
-}
-
-.quiz-opcao.certa {
-  border-color: #2f9e44;
-  background: color-mix(in srgb, #2f9e44 18%, var(--superficie));
-}
-
-.quiz-opcao.errada {
-  border-color: #e03131;
-  background: color-mix(in srgb, #e03131 18%, var(--superficie));
-}
-
-.quiz-feedback {
-  margin: 0.25rem 0 0.25rem;
-}
-
-.quiz-resultado {
-  font-weight: 600;
-  margin: 0.25rem 0;
-}
-
-.quiz-resultado.ok {
-  color: #2f9e44;
-}
-
-.quiz-resultado.nao {
-  color: #e03131;
-}
-
-/* Barra anterior/próximo no pé de cada dia. */
-.trilha-nav {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 2.5rem;
-}
-
-.trilha-nav a {
-  font-weight: 500;
-}
-
-.trilha-nav .proximo {
-  margin-left: auto;
-  text-align: right;
 }
