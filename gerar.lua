@@ -15,7 +15,7 @@
 --
 -- Modelos (_modelos/): index.tpl e nota.tpl são as páginas; o resto são
 -- partials. cabeca, controles, topo e rodape entram nas duas páginas, como
--- ${topo()}; experiencia, projeto e pensamento são os cartões do index, um
+-- ${topo()}; experiencia e projeto são os cartões do index, um
 -- por item de _dados/conteudo.lua. As pastas que começam com "_" (_modelos,
 -- _anotacoes, _dados) o GitHub Pages não publica.
 --
@@ -34,7 +34,7 @@ local SAIDA = "anotacoes"
 local IMG = path.join({ SAIDA, "img" })
 local DADOS = "_anotacoes"
 local MODELOS = "_modelos"
--- Experiências, projetos e pensamentos do index (cartões em _modelos/).
+-- Experiências e projetos do index (cartões em _modelos/).
 local CONTEUDO = "_dados/conteudo.lua"
 
 -- Abas do topo, na ordem em que aparecem (a linha e o painel do "Mais").
@@ -45,7 +45,6 @@ local ABAS = {
   { id = "projetos", nome = "Projetos" },
   { id = "anotacoes", nome = "Anotações" },
   { id = "diversoes", nome = "Diversões" },
-  { id = "pensamentos", nome = "Pensamentos" },
 }
 
 -- Pastas da vault que entram, e o nome de cada categoria na aba.
@@ -481,7 +480,6 @@ local function montar_site(notas)
   end
 
   local conteudo = dofile(CONTEUDO)
-  for _, p in ipairs(conteudo.pensamentos) do p["data-br"] = data_br(p.data) end
   local lista, n_categorias = lista_anotacoes(notas)
   escrever("index.html", aplicar(modelo("index"), {
     raiz = "",
@@ -489,7 +487,6 @@ local function montar_site(notas)
     abas = ABAS,
     experiencias = conteudo.experiencias,
     projetos = conteudo.projetos,
-    pensamentos = conteudo.pensamentos,
     anotacoes = lista,
   }))
   print(("%d notas, %d categorias"):format(#notas, n_categorias))

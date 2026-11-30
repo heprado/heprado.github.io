@@ -1,6 +1,6 @@
 -- Conteúdo das listas do index.html, lido pelo gerar.lua. Cada item vira um
 -- cartão pelo modelo de mesmo nome em _modelos/ (experiencia.tpl,
--- projeto.tpl, pensamento.tpl). Os textos entram como HTML, do jeito que
+-- projeto.tpl). Os textos entram como HTML, do jeito que
 -- estão: dá para usar <br>, <a>, <strong>..., e um "&" solto se escreve "&amp;".
 --
 -- Depois de mexer aqui: pandoc lua gerar.lua --gerar
@@ -122,47 +122,4 @@ return {
     },
   },
 
-  -- Pensamentos, do mais recente para o mais antigo.
-  -- data: AAAA-MM-DD (vira DD/MM/AAAA na página); titulo; texto: um parágrafo.
-  pensamentos = {
-    {
-      data = "2026-10-19",
-      titulo = "Máquina",
-      texto = "A máquina só serve para criar outra máquina, que vai criar outra e assim por diante, até o final.",
-    },
-    {
-      data = "2025-06-30",
-      titulo = "Confusão",
-      texto = "Gosto de ficar sozinho mas não 80% do meu tempo aqui.",
-    },
-    {
-      data = "2025-06-13",
-      titulo = "Sentir",
-      texto = [[Desde que me inseri no mercado de trabalho, eu só trabalhei com computadores,
-no início era um rack com alguns servidores,switches e um firewall que fazia roteamento de tudo,
-porque mesmo o switch tendo SVI ninguem sabia usar, eu no momento trabalho com data centers
-e não sei se isso é mais correto, como um humano. Eu não acho que as aplicações que estão sendo
-criadas e as que estão sendo somente mantidas estão ajudando a humanidade. Talvez seja a hora de parar.
-Bom, um dia eu ainda vou adicionar outras entidades rodopiantes, só não hoje que eu estou mal (quando que não né Henrique).]],
-    },
-    {
-      data = "2025-04-04",
-      titulo = "Com TI",
-      texto = [[- Você trabalha com oquê?<br>
-- Com TI.<br>
-- Comigo?<br>
-- Ahn?<br>
-- Nunca te vi lá no meu trabalho.]],
-    },
-    {
-      data = "2025-03-31",
-      titulo = "Convívio social",
-      texto = "Algumas pessoas só querem ser gentis com as outras e isso não tem nada a ver com amor.",
-    },
-    {
-      data = "2025-03-21",
-      titulo = "Início",
-      texto = "Vou começar a usar isso aqui pra jogar pensamentos.",
-    },
-  },
 }

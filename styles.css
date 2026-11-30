@@ -337,7 +337,6 @@ body:has(#projetos:target) .nav-projetos,
 body:has(#anotacoes:target) .nav-anotacoes,
 body.nota .nav-anotacoes,
 body.trilha .nav-projetos,
-body:has(#pensamentos:target) .nav-pensamentos,
 body:has(#diversoes:target) .nav-diversoes {
   background-color: var(--primaria);
   color: var(--superficie);
@@ -400,7 +399,7 @@ body:has(#diversoes:target) .nav-diversoes {
   }
 }
 
-/* No computador, menu e botões numa linha só: com seis abas, o
+/* No computador, menu e botões numa linha só: com cinco abas, o
    espaçamento é um pouco mais justo para caber em 60rem. */
 @media (min-width: 48rem) {
   .topo {
@@ -439,7 +438,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 2)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 2)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 2)) > .nav-mais,
-  body:has(#pensamentos:target) .abas-nav:has(> .nav-pensamentos:nth-of-type(n + 2)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 2)) > .nav-mais {
     background-color: var(--primaria);
     color: var(--superficie);
@@ -458,7 +456,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 3)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 3)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 3)) > .nav-mais,
-  body:has(#pensamentos:target) .abas-nav:has(> .nav-pensamentos:nth-of-type(n + 3)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 3)) > .nav-mais {
     background-color: var(--primaria);
     color: var(--superficie);
@@ -477,7 +474,6 @@ body:has(#diversoes:target) .nav-diversoes {
   body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 4)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 4)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais,
-  body:has(#pensamentos:target) .abas-nav:has(> .nav-pensamentos:nth-of-type(n + 4)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais {
     background-color: var(--primaria);
     color: var(--superficie);
@@ -496,31 +492,12 @@ body:has(#diversoes:target) .nav-diversoes {
   body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 5)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 5)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#pensamentos:target) .abas-nav:has(> .nav-pensamentos:nth-of-type(n + 5)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais {
     background-color: var(--primaria);
     color: var(--superficie);
   }
 }
 
-@media (41rem <= width < 45rem), (59rem <= width < 62.75rem) {
-  .abas-nav > a:nth-of-type(n + 6) { display: none; }
-  .nav-mais-lista a:nth-of-type(n + 6) { display: block; }
-  .nav-mais { display: block; }
-
-  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-sobre:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 6)) > .nav-mais,
-  body.trilha .abas-nav:has(> .nav-projetos:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 6)) > .nav-mais,
-  body:has(#pensamentos:target) .abas-nav:has(> .nav-pensamentos:nth-of-type(n + 6)) > .nav-mais,
-  body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 6)) > .nav-mais {
-    background-color: var(--primaria);
-    color: var(--superficie);
-  }
-}
 
 /* ---------- Botão de tema ---------- */
 

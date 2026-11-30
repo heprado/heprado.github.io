@@ -22,7 +22,6 @@
         <meta property="og:image:height" content="630">
         <meta property="og:image:alt" content="Hieróglifo nfr ao lado do nome Henrique Prado">
         <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:creator" content="@hepraga">
 
         <!-- Dados estruturados para buscadores (não é JavaScript executável) -->
         <script type="application/ld+json">
@@ -43,9 +42,7 @@
             "knowsAbout": ["Datacenter", "Redes de computadores", "Cisco ACI", "AWS", "Azure", "GCP", "Terraform", "C#", "Python", "TypeScript"],
             "sameAs": [
                 "https://github.com/heprado",
-                "https://linkedin.com/in/heprado",
-                "https://x.com/hepraga",
-                "https://www.last.fm/user/tidebinder"
+                "https://linkedin.com/in/heprado"
             ]
         }
         </script>
@@ -149,13 +146,6 @@ $-- A lista já vem indentada do gerar.lua; por isso a variável fica na coluna 
 ${anotacoes}
                 </section>
 
-                <!-- PENSAMENTOS (antiga texto.html) -->
-                <section id="pensamentos" class="aba">
-                    <h1>Pensamentos</h1>
-$for(pensamentos)$
-                    ${pensamentos:pensamento()}
-$endfor$
-                </section>
             </main>
 
             ${rodape()}
