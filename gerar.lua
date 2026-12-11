@@ -40,7 +40,6 @@ local CONTEUDO = "_dados/conteudo.lua"
 -- Abas do topo, na ordem em que aparecem (a linha e o painel do "Mais").
 -- Mudou nome ou ordem? Meça de novo os breakpoints do "Mais" no styles.css.
 local ABAS = {
-  { id = "sobre", nome = "Sobre mim" },
   { id = "experiencias", nome = "Experiências" },
   { id = "projetos", nome = "Projetos" },
   { id = "anotacoes", nome = "Anotações" },
