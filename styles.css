@@ -328,10 +328,9 @@ h2 {
   color: var(--texto);
 }
 
-/* Aba ativa: a do :target, ou "Sobre mim" quando não há âncora. Nas
+/* Aba ativa: a do :target, ou "Experiências" quando não há âncora. Nas
    páginas de cada anotação (body.nota), a ativa é Anotações. */
-body:not(.nota):not(:has(.aba:target)) .nav-sobre,
-body:has(#sobre:target) .nav-sobre,
+body:not(.nota):not(:has(.aba:target)) .nav-experiencias,
 body:has(#experiencias:target) .nav-experiencias,
 body:has(#projetos:target) .nav-projetos,
 body:has(#anotacoes:target) .nav-anotacoes,
@@ -398,7 +397,7 @@ body:has(#diversoes:target) .nav-diversoes {
   }
 }
 
-/* No computador, menu e botões numa linha só: com cinco abas, o
+/* No computador, menu e botões numa linha só: com quatro abas, o
    espaçamento é um pouco mais justo para caber em 60rem. */
 @media (min-width: 48rem) {
   .topo {
@@ -419,19 +418,18 @@ body:has(#diversoes:target) .nav-diversoes {
 /* Quantas abas vão para o "Mais", por largura. Cada faixa é a largura
    mínima em que as abas restantes e o botão cabem sem quebrar o topo, com a
    fonte mais larga (Plex ou reserva) e 8px de folga. Até 48rem as abas têm
-   a linha de baixo inteira; acima, dividem a linha com a marca e os botões,
-   por isso a contagem volta a subir em 48rem. Mudou o nome de uma aba, a
+   a linha de baixo inteira; acima, dividem a linha com a marca e os botões
+   e, com quatro abas, cabem todas. Mudou o nome de uma aba, a
    ordem delas, a fonte ou o tamanho dos botões? Meça de novo.
    As abas saem sempre do fim, por posição; o "Mais" acende quando a aba
    ativa está numa dessas posições, então reordenar o HTML (as duas listas
    iguais) não quebra o destaque. */
-@media (width < 21.75rem) {
+@media (width < 20.75rem) {
   .abas-nav > a:nth-of-type(n + 2) { display: none; }
   .nav-mais-lista a:nth-of-type(n + 2) { display: block; }
   .nav-mais { display: block; }
 
-  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-sobre:nth-of-type(n + 2)) > .nav-mais,
-  body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 2)) > .nav-mais,
+  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 2)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 2)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 2)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 2)) > .nav-mais,
@@ -442,13 +440,12 @@ body:has(#diversoes:target) .nav-diversoes {
   }
 }
 
-@media (21.75rem <= width < 27.5rem), (48rem < width < 48.5rem) {
+@media (20.75rem <= width < 27.625rem) {
   .abas-nav > a:nth-of-type(n + 3) { display: none; }
   .nav-mais-lista a:nth-of-type(n + 3) { display: block; }
   .nav-mais { display: block; }
 
-  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-sobre:nth-of-type(n + 3)) > .nav-mais,
-  body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 3)) > .nav-mais,
+  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 3)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 3)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 3)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 3)) > .nav-mais,
@@ -459,35 +456,17 @@ body:has(#diversoes:target) .nav-diversoes {
   }
 }
 
-@media (27.5rem <= width < 34.5rem), (48.5rem <= width < 52.5rem) {
+@media (27.625rem <= width < 29.5rem) {
   .abas-nav > a:nth-of-type(n + 4) { display: none; }
   .nav-mais-lista a:nth-of-type(n + 4) { display: block; }
   .nav-mais { display: block; }
 
-  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-sobre:nth-of-type(n + 4)) > .nav-mais,
-  body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 4)) > .nav-mais,
+  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 4)) > .nav-mais,
   body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 4)) > .nav-mais,
   body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 4)) > .nav-mais,
   body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 4)) > .nav-mais,
   body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais,
   body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 4)) > .nav-mais {
-    background-color: var(--primaria);
-    color: var(--superficie);
-  }
-}
-
-@media (34.5rem <= width < 41rem), (52.5rem <= width < 59rem) {
-  .abas-nav > a:nth-of-type(n + 5) { display: none; }
-  .nav-mais-lista a:nth-of-type(n + 5) { display: block; }
-  .nav-mais { display: block; }
-
-  body:not(.nota):not(:has(.aba:target)) .abas-nav:has(> .nav-sobre:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#sobre:target) .abas-nav:has(> .nav-sobre:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#experiencias:target) .abas-nav:has(> .nav-experiencias:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#projetos:target) .abas-nav:has(> .nav-projetos:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#diversoes:target) .abas-nav:has(> .nav-diversoes:nth-of-type(n + 5)) > .nav-mais,
-  body:has(#anotacoes:target) .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais,
-  body.nota .abas-nav:has(> .nav-anotacoes:nth-of-type(n + 5)) > .nav-mais {
     background-color: var(--primaria);
     color: var(--superficie);
   }
@@ -608,7 +587,7 @@ body:has(#diversoes:target) .nav-diversoes {
 }
 
 .aba:target,
-.abas:not(:has(.aba:target)) #sobre {
+.abas:not(:has(.aba:target)) #experiencias {
   display: block;
 }
 
@@ -628,11 +607,6 @@ body:has(#diversoes:target) .nav-diversoes {
 
 .cartao p:last-child {
   margin-bottom: 0;
-}
-
-.rascunho {
-  color: var(--texto-suave);
-  font-style: italic;
 }
 
 /* ---------- Experiências ---------- */

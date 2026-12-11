@@ -58,15 +58,6 @@
             ${topo()}
 
             <main class="abas">
-                <!-- SOBRE MIM -->
-                <section id="sobre" class="aba">
-                    <h1>Sobre mim</h1>
-                    <div class="cartao">
-                        <!-- TODO(Henrique): escrever o texto do "Sobre mim" aqui. -->
-                        <p class="rascunho">Em breve.</p>
-                    </div>
-                </section>
-
                 <!-- EXPERIÊNCIAS -->
                 <section id="experiencias" class="aba">
                     <h1>Experiências</h1>
